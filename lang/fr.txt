@@ -2,7 +2,7 @@
 
 # ---- numbers and units --------------------------------------------------------
 number.decimal = ,
-unit.percent = {n} %
+unit.percent = {n} %
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
@@ -45,90 +45,90 @@ LunarOrbit.direction.2 = Gauche
 LunarOrbit.direction.3 = Droite
 LunarOrbit.mix.contours = Contours
 LunarOrbit.mix.photo = Photo
-LunarOrbit.mix.both = {n} % les deux
+LunarOrbit.mix.both = {n} % les deux
 
-LunarOrbit.credit = Données : NASA Lunar Reconnaissance Orbiter. Altitudes : LOLA, NASA / GSFC / LOLA Science Team. Photographies : LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Merci à la NASA !
+LunarOrbit.credit = Données : NASA Lunar Reconnaissance Orbiter. Altitudes : LOLA, NASA / GSFC / LOLA Science Team. Photographies : LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Merci à la NASA !
 
-LunarOrbit.note.no_heights = Aucune donnée d'altitude lunaire - affichage de la grille seule
-LunarOrbit.note.no_photo = Aucune photographie lunaire - affichage des contours seuls
-LunarOrbit.note.looked_for = Fichier recherché : {file}
+LunarOrbit.note.no_heights = Aucune donnée d'altitude lunaire – affichage de la grille seule
+LunarOrbit.note.no_photo = Aucune photographie lunaire – affichage des contours seuls
+LunarOrbit.note.looked_for = Fichier recherché : {file}
 LunarOrbit.note.where = à côté de l'économiseur d'écran et dans {folder}
 LunarOrbit.note.not_found = {file} introuvable
 
 LunarOrbit.help <<<
-# Lunar Orbit : le rôle de chaque réglage
-L'économiseur d'écran fait défiler lentement sous vos yeux la véritable surface de la Lune, comme si vous étiez en orbite au-dessus d'elle : des courbes de niveau tracées à partir des altitudes mesurées par l'altimètre laser de la NASA, sur une grille de latitudes et de longitudes qui se déplace avec le sol, et qui laissent place de temps à autre aux photographies du même terrain prises par la NASA, avant de revenir.
+# Lunar Orbit : le rôle de chaque réglage
+L'économiseur d'écran fait défiler lentement sous vos yeux la véritable surface de la Lune, comme si vous étiez en orbite au-dessus d'elle : des courbes de niveau tracées à partir des altitudes mesurées par l'altimètre laser de la NASA, sur une grille de latitudes et de longitudes qui se déplace avec le sol. De temps à autre, l'image passe en fondu aux photographies du même terrain prises par la NASA, puis revient aux courbes.
 
-## Vitesse | 10 % à 400 %, 100 % par défaut
-La vitesse de défilement du sol. À 100 %, vous parcourez environ 8 km de Lune par seconde, et un tour complet de la Lune prend environ 23 minutes ; à 50 %, il en prend 46, à 200 % environ 11.
-La vitesse correspond au terrain parcouru : avec un zoom plus fort, la même vitesse fait défiler l'image plus vite à l'écran, comme depuis une orbite plus basse.
+## Vitesse | 10 % à 400 %, 100 % par défaut
+La vitesse de défilement du sol. À 100 %, vous parcourez environ 8 km de Lune par seconde, et un tour complet de la Lune prend environ 23 minutes ; à 50 %, il en prend 46, à 200 % environ 11.
+La vitesse correspond au terrain parcouru : avec un zoom plus fort, la même vitesse fait défiler l'image plus vite à l'écran, comme depuis une orbite plus basse.
 
 ## Zoom (km par point) | 0,9 à 10, 1,9 par défaut
-La distance à laquelle vous vous trouvez. L'indicateur affiche le zoom et la surface de sol couverte par un point de l'écran : 1,00 km à 1,9. (Un point vaut 1/96 de pouce ; sur un écran à 125 % de mise à l'échelle, il fait 1,25 pixel.) Plus la valeur est élevée, plus vous êtes près : plus de détails, et le sol traverse l'écran plus vite.
-L'espacement des courbes de niveau suit le zoom :
-- Sous 1,3: une courbe tous les 500 m d'altitude.
-- À partir de 1,3: une courbe tous les 250 m.
-- À partir de 3,4: une courbe tous les 100 m, l'espacement des véritables cartes lunaires de l'époque Apollo.
+La distance à laquelle vous vous trouvez. L'indicateur affiche le zoom et la surface de sol couverte par un point de l'écran : 1,00 km à 1,9. (Un point vaut 1/96 de pouce ; sur un écran à 125 % de mise à l'échelle, il fait 1,25 pixel.) Plus la valeur est élevée, plus vous êtes près : plus de détails, et le sol traverse l'écran plus vite.
+L'espacement des courbes de niveau suit le zoom :
+- Sous 1,3 : une courbe tous les 500 m d'altitude.
+- À partir de 1,3 : une courbe tous les 250 m.
+- À partir de 3,4 : une courbe tous les 100 m, l'espacement des véritables cartes lunaires de l'époque Apollo.
 Une courbe sur cinq est tracée plus épaisse.
-Si le zoom choisi laissait voir le bord de la carte sur un écran, cet écran zoome juste assez pour le masquer. Sur un écran large, avec le sol qui défile vers le haut ou vers le bas, cela peut arriver en dessous d'environ 1,8.
+Si le zoom choisi fait apparaître le bord de la carte sur un écran, cet écran zoome juste assez pour le masquer. Sur un écran large, avec le sol qui défile vers le haut ou vers le bas, cela peut arriver en dessous d'environ 1,8.
 
 ## Défilement du sol | Bas, Haut, Gauche ou Droite, Bas par défaut
 Le sens dans lequel le sol traverse l'écran.
-- Bas: vol vers l'est, le nord à gauche.
-- Haut: vol vers l'ouest, le nord à gauche.
-- Gauche: vol vers l'est, sur une carte orientée nord en haut.
-- Droite: vol vers l'ouest, sur une carte orientée nord en haut.
-La carte est tournée, jamais inversée en miroir : c'est toujours une vraie vue de dessus.
-Elle s'étend de 70 degrés nord à 70 degrés sud et, comme toute carte plane d'un globe, elle s'étire d'est en ouest vers ces bords ; en mode Bas ou Haut, cela se voit sur les côtés gauche et droit d'un écran large.
+- Bas : vol vers l'est, le nord à gauche.
+- Haut : vol vers l'ouest, le nord à gauche.
+- Gauche : vol vers l'est, sur une carte orientée nord en haut.
+- Droite : vol vers l'ouest, sur une carte orientée nord en haut.
+La carte est tournée, jamais inversée en miroir : c'est toujours une vraie vue de dessus.
+Elle s'étend de 70 degrés nord à 70 degrés sud et, comme toute carte plane d'un globe, elle s'étire d'est en ouest vers ces bords ; avec « Bas » ou « Haut », cela se voit sur les côtés gauche et droit d'un écran large.
 
-## Luminosité | 20 % à 300 %, 100 % par défaut
-L'intensité des traits : les courbes de niveau, la teinte uniforme là où elles se resserrent, et la grille. Ce réglage ne modifie ni les photographies, ni le léger éclaircissement des reliefs élevés, ni le fond sombre.
+## Luminosité | 20 % à 300 %, 100 % par défaut
+L'intensité des traits : les courbes de niveau, la teinte uniforme là où elles se resserrent, et la grille. Ce réglage ne modifie ni les photographies, ni le léger éclaircissement des reliefs élevés, ni le fond sombre.
 
 ## Mélange photo | Contours à Photo, Contours par défaut
-Utilisé uniquement quand le Fondu programmé est désactivé : il fixe la vue affichée en permanence.
-- Contours: la carte des courbes de niveau seule.
-- 1 % à 50 % les deux: la photographie apparaît progressivement sous les courbes, jusqu'à ce que les deux soient à pleine intensité à 50 %.
-- 51 % à 99 % les deux: les courbes s'estompent au-dessus de la photographie.
-- Photo: la photographie seule.
+Utilisé uniquement quand « Fondu programmé » est désactivé : il fixe la vue affichée en permanence.
+- Contours : la carte des courbes de niveau seule.
+- 1 % à 50 % les deux : la photographie apparaît progressivement sous les courbes, jusqu'à ce que les deux soient à pleine intensité à 50 %.
+- 51 % à 99 % les deux : les courbes s'estompent au-dessus de la photographie.
+- Photo : la photographie seule.
 La grille reste visible quel que soit le réglage.
 
 ## Fondu programmé | activé ou désactivé, activé par défaut
-- Activé: la vue change d'elle-même, en boucle. Elle garde les courbes de niveau, passe en fondu à la photographie, garde la photographie, puis revient en fondu. Tous les écrans passent en fondu au même moment, et le Mélange photo n'est pas utilisé.
-- Désactivé: la vue reste celle choisie par le Mélange photo.
+- Activé : la vue change d'elle-même, en boucle. Elle garde les courbes de niveau, passe en fondu à la photographie, garde la photographie, puis revient en fondu. Tous les écrans passent en fondu au même moment, et « Mélange photo » n'est pas utilisé.
+- Désactivé : la vue reste celle choisie avec « Mélange photo ».
 
 ## Pause du fondu | 2 à 120 secondes, 40 par défaut
-Avec le Fondu programmé activé : la durée pendant laquelle chaque vue reste affichée avant le fondu suivant.
+Avec « Fondu programmé » activé : la durée pendant laquelle chaque vue reste affichée avant le fondu suivant.
 
 ## Durée du fondu | 1 à 40 secondes, 10 par défaut
-Avec le Fondu programmé activé : la durée de chaque fondu.
-Un cycle complet, des courbes à la photographie et retour, dure deux fois la pause plus deux fois le fondu : 100 secondes avec les valeurs par défaut.
+Avec « Fondu programmé » activé : la durée de chaque fondu.
+Un cycle complet, des courbes à la photographie et retour, dure deux fois la pause plus deux fois le fondu : 100 secondes avec les valeurs par défaut.
 
 ## Survols de l'atterrisseur | activé ou désactivé, activé par défaut
-De temps à autre, un atterrisseur lunaire passe sous vous : il traverse l'écran à contre-sens du sol. Il change avec la vue : rendu complet quand les photographies s'affichent, dessin façon plan quand les courbes de niveau s'affichent, avec un fondu entre les deux en même temps que la carte. Au-dessus des photographies, il pivote, s'incline et se décale un peu différemment à chaque fois, ses propulseurs d'attitude tirant par brèves impulsions pour lancer et arrêter chaque manœuvre. À chaque survol, il passe aussi sur une orbite plus basse comme un vrai engin spatial : il pivote moteur principal en avant et l'allume contre son mouvement, vers le haut de l'écran, descend loin vers la surface (jusqu'à un tiers de sa taille), rallume le moteur dans la même position pour se placer sur l'orbite basse, puis se redresse.
+De temps à autre, un atterrisseur lunaire passe sous vous : il traverse l'écran à contre-sens du sol. Il change avec la vue : rendu complet quand les photographies s'affichent, plan technique quand les courbes de niveau s'affichent, avec un fondu entre les deux en même temps que la carte. Au-dessus des photographies, il pivote, s'incline et se décale un peu différemment à chaque fois, ses propulseurs d'orientation s'allumant par brèves impulsions pour lancer et arrêter chaque mouvement. À chaque survol, il passe aussi sur une orbite plus basse comme un vrai engin spatial : il pivote moteur principal en avant et l'allume contre son mouvement, vers le haut de l'écran, descend loin vers la surface (jusqu'à ne plus paraître qu'au tiers de sa taille), rallume le moteur dans la même position pour se placer sur l'orbite basse, puis se redresse.
 
 ## Atterrisseur toutes les | 1 à 20 minutes, 3 par défaut
-La fréquence de passage de l'atterrisseur : le temps entre le début d'un survol et le début du suivant. Chaque survol dure environ 50 secondes ; avec le fondu programmé activé, chacun est calé pour passer pendant que les photographies s'affichent ; le premier arrive donc au bout d'environ 45 secondes.
+La fréquence de passage de l'atterrisseur : le temps entre le début d'un survol et le début du suivant. Chaque survol dure environ 50 secondes ; avec « Fondu programmé » activé, chacun est calé pour passer pendant que les photographies s'affichent ; le premier arrive donc au bout d'environ 45 secondes.
 
 ## Les boutons
-- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
-- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
-- Annuler: ferme sans enregistrer.
+- Par défaut : remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK : enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler : ferme sans enregistrer.
 
 ## S'il manque quelque chose
-Les altitudes et les photographies sont deux fichiers de données installés avec l'économiseur d'écran, lola_strip_2240x5760_i16.bin et wac_strip_2240x5760_u8.bin, dans C:\ProgramData\RetroSaver. Si l'un d'eux manque, l'économiseur d'écran fonctionne quand même et l'indique à l'écran :
-- Pas d'altitudes: vous voyez la grille seule.
-- Pas de photographies: vous voyez les courbes de niveau seules.
+Les altitudes et les photographies sont deux fichiers de données installés avec l'économiseur d'écran, lola_strip_2240x5760_i16.bin et wac_strip_2240x5760_u8.bin, dans C:\ProgramData\RetroSaver. Si l'un d'eux manque, l'économiseur d'écran fonctionne quand même et l'indique à l'écran :
+- Pas d'altitudes : vous voyez la grille seule.
+- Pas de photographies : vous voyez les courbes de niveau seules.
 
-## Merci à la NASA !
-Chaque altitude et chaque photographie de cet économiseur d'écran a été mesurée depuis l'orbite lunaire par la sonde Lunar Reconnaissance Orbiter de la NASA, qui tourne autour de la Lune depuis 2009, et la NASA offre gratuitement ces données à tous ceux qui les veulent. Un immense merci à la NASA ! Et merci à toutes les personnes qui ont rendu cela possible :
-- La LOLA Science Team: au Goddard Space Flight Center de la NASA, qui a construit l'altimètre laser et cartographié les altitudes.
-- L'équipe LROC: à l'Arizona State University, qui a construit la caméra et assemblé les photographies.
-- Le Planetary Data System de la NASA: qui rend tout cela accessible au monde entier, les altitudes via son Geosciences Node à la Washington University in St. Louis et les photographies via le nœud de données LROC à l'Arizona State University.
+## Merci à la NASA !
+Chaque altitude et chaque photographie de cet économiseur d'écran a été mesurée depuis l'orbite lunaire par la sonde Lunar Reconnaissance Orbiter de la NASA, qui tourne autour de la Lune depuis 2009, et la NASA offre gratuitement ces données à tous ceux qui les veulent. Un immense merci à la NASA ! Et merci à toutes les personnes qui ont rendu cela possible :
+- La LOLA Science Team : au Goddard Space Flight Center de la NASA, qui a construit l'altimètre laser et cartographié les altitudes.
+- L'équipe LROC : à l'Arizona State University, qui a construit la caméra et assemblé les photographies.
+- Le Planetary Data System de la NASA : qui rend tout cela accessible au monde entier, les altitudes via son Geosciences Node à la Washington University in St. Louis et les photographies via le nœud de données LROC à l'Arizona State University.
 
 ## Crédits
-- Altitudes: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), jeu de données maillées LDEM_16. NASA / GSFC / LOLA Science Team.
-- Photographies: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaïque globale de la Wide Angle Camera. NASA / GSFC / Arizona State University.
-- Atterrisseur: modèle de John M. Knight.
+- Altitudes : NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), jeu de données maillées LDEM_16. NASA / GSFC / LOLA Science Team.
+- Photographies : NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaïque globale de la Wide Angle Camera. NASA / GSFC / Arizona State University.
+- Atterrisseur : modèle de John M. Knight.
 >>>
 
 # ---- Skyline --------------------------------------------------------------------
@@ -145,23 +145,23 @@ Skyline.label.Sound = Son de la ville
 Skyline.label.Volume = Volume
 
 Skyline.help <<<
-# Skyline : le rôle de chaque réglage
-L'économiseur d'écran dessine la silhouette d'une ville la nuit, en gros pixels carrés : les immeubles sortent de l'obscurité un par un, leurs fenêtres s'allument quelques-unes à la fois, les étoiles apparaissent au-dessus d'eux et, de temps en temps, une étoile filante traverse le ciel. Au bout d'un moment, la ville s'efface et une nouvelle prend sa place.
+# Skyline : le rôle de chaque réglage
+L'économiseur d'écran dessine la silhouette d'une ville la nuit, en gros pixels carrés : les immeubles sortent de l'obscurité un par un, leurs fenêtres s'allument quelques-unes à la fois, les étoiles apparaissent au-dessus d'eux et, de temps en temps, une étoile filante traverse le ciel. Au bout d'un moment, la ville s'efface et une nouvelle prend sa place.
 
-## Vitesse | 10 % à 300 %, 100 % par défaut
-La vitesse à laquelle la scène se met en place. À 100 %, une ville met environ trois minutes à surgir du noir. Ce réglage ne change pas le remplissage final de la ville.
+## Vitesse | 10 % à 300 %, 100 % par défaut
+La vitesse à laquelle la scène se met en place. À 100 %, une ville met environ trois minutes à surgir du noir. Ce réglage ne change rien à l'aspect de la ville une fois terminée.
 
-## Hauteur des immeubles | 10 % à 90 %, 35 % par défaut
+## Hauteur des immeubles | 10 % à 90 %, 35 % par défaut
 La hauteur maximale d'un immeuble, en proportion de la hauteur de l'écran.
 
 ## Immeubles | 10 à 300, 70 par défaut
-Le nombre d'immeubles le long de la ligne d'horizon, pour 1920 cellules de largeur d'image : plus il y en a, plus la ville est dense.
+Le nombre d'immeubles le long de la ligne d'horizon, pour 1920 cellules de largeur d'image : plus il y en a, plus la ville est dense.
 
-## Fenêtres éclairées | Aucun à 300 %, 100 % par défaut
-Le nombre de fenêtres allumées au final. Avec Aucun, la ville reste dans le noir.
+## Fenêtres éclairées | Aucun à 300 %, 100 % par défaut
+Le nombre de fenêtres allumées au final. Avec « Aucun », la ville reste dans le noir.
 
-## Étoiles | Aucun à 300 %, 100 % par défaut
-Le remplissage final du ciel. Avec Aucun, il reste vide.
+## Étoiles | Aucun à 300 %, 100 % par défaut
+La quantité d'étoiles dans le ciel, une fois toutes apparues. Avec « Aucun », il reste vide.
 
 ## Étoiles filantes | Aucun à 20 par minute, 5 par défaut
 Le nombre moyen d'étoiles filantes qui traversent le ciel chaque minute.
@@ -171,24 +171,24 @@ Un feu rouge clignotant au sommet de l'immeuble le plus haut.
 
 ## Taille des pixels | Auto à 8 px, Auto par défaut
 Le nombre de pixels de l'écran occupés par chaque pixel dessiné. Plus la taille est grande, plus l'image est pixelisée et rétro.
-- Auto: 2 sur un écran 1080p, 4 sur un écran 4K.
+- Auto : 2 sur un écran 1080p, 4 sur un écran 4K.
 
 ## Nouvelle ville toutes les | Jamais à 60 minutes, 20 par défaut
-Combien de temps une ville reste affichée avant de s'effacer pour laisser place à une nouvelle. Avec Jamais, la ville reste la même.
+Combien de temps une ville reste affichée avant de s'effacer pour laisser place à une nouvelle. Avec « Jamais », la ville reste la même.
 
 ## Son de la ville | activé ou désactivé, désactivé par défaut
-Diffuse en boucle un enregistrement de cinq minutes de la ville la nuit, tant que l'économiseur d'écran est affiché : la circulation et la rumeur lointaine de Brooklyn, avec de temps en temps une sirène de police au loin. Il est désactivé au départ, pour qu'un économiseur d'écran ne surprenne jamais personne avec du bruit. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
+Diffuse en boucle un enregistrement de cinq minutes de la ville la nuit, tant que l'économiseur d'écran est affiché : la circulation et la rumeur lointaine de Brooklyn, avec de temps en temps une sirène de police au loin. Il est désactivé au départ, pour qu'un économiseur d'écran ne surprenne jamais personne avec du bruit. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
 
-## Volume | Muet à 100 %, 40 % par défaut
+## Volume | Muet à 100 %, 40 % par défaut
 Le volume du son de la ville.
 
 ## Les boutons
-- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
-- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
-- Annuler: ferme sans enregistrer.
+- Par défaut : remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK : enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler : ferme sans enregistrer.
 
 ## Crédits
-- Son de la ville: un enregistrement nocturne réalisé sur un toit de Brooklyn par SpliceSound, et une sirène de police lointaine par kyles, tous deux issus de Freesound et libres d'utilisation pour tous (CC0).
+- Son de la ville : un enregistrement nocturne réalisé sur un toit de Brooklyn par SpliceSound, et une sirène de police lointaine par kyles, tous deux issus de Freesound et libres d'utilisation pour tous (CC0).
 >>>
 
 # ---- Flying Orions ---------------------------------------------------------------
@@ -202,43 +202,43 @@ FlyingOrions.label.ThrusterSound = Son des propulseurs
 FlyingOrions.label.Volume = Volume
 
 FlyingOrions.help <<<
-# Flying Orions : le rôle de chaque réglage
+# Flying Orions : le rôle de chaque réglage
 L'économiseur d'écran montre un ciel rempli de vaisseaux spatiaux qui passent devant les étoiles, dessinés en pixel art. De temps en temps, chacun replie ses panneaux solaires puis les déploie à nouveau, et un vaisseau sur le point d'en percuter un autre s'écarte de sa route d'un coup de propulseurs.
 
 ## Vaisseaux | 1 à 40, 10 par défaut
 Le nombre de vaisseaux en vol sur chaque écran.
 
-## Vitesse | 25 % à 300 %, 100 % par défaut
+## Vitesse | 25 % à 300 %, 100 % par défaut
 La vitesse de vol. Chaque vaisseau a sa propre vitesse dans une certaine plage, si bien que les plus rapides dépassent les plus lents.
 
-## Repliage des panneaux | Désactivé à 300 %, 100 % par défaut
-La fréquence à laquelle les panneaux solaires se replient puis se déploient à nouveau : environ toutes les sept secondes à 100 %. Avec Désactivé, ils restent déployés.
+## Repliage des panneaux | Désactivé à 300 %, 100 % par défaut
+La fréquence à laquelle les panneaux solaires se replient puis se déploient à nouveau : environ toutes les sept secondes à 100 %. Avec « Désactivé », ils restent déployés.
 
-## Étoiles | Aucun à 300 %, 100 % par défaut
-Le nombre d'étoiles à l'arrière-plan. Avec Aucun, le ciel reste noir.
+## Étoiles | Aucun à 300 %, 100 % par défaut
+Le nombre d'étoiles à l'arrière-plan. Avec « Aucun », le ciel reste noir.
 
 ## Taille des pixels | Auto à 6 px, Auto par défaut
 Le nombre de pixels de l'écran occupés par chaque pixel des vaisseaux.
-- Auto: 1 sur un écran 1080p, 2 sur un écran 1440p ou 4K.
+- Auto : 1 sur un écran 1080p, 2 sur un écran 1440p ou 4K.
 
 ## Évitement mutuel | activé ou désactivé, activé par défaut
-- Activé: un vaisseau sur le point d'en heurter un autre replie ses panneaux, s'écarte d'une poussée de ses propulseurs, puis les déploie à nouveau dans son nouveau couloir.
-- Désactivé: ils se traversent les uns les autres.
+- Activé : un vaisseau sur le point d'en heurter un autre replie ses panneaux, s'écarte d'une poussée de ses propulseurs, puis les déploie à nouveau dans son nouveau couloir.
+- Désactivé : ils se traversent les uns les autres.
 
 ## Son des propulseurs | activé ou désactivé, activé par défaut
-Un bref sifflement à chaque allumage des propulseurs : deux pour chaque écart, un pour démarrer et un pour s'arrêter. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
+Un bref sifflement à chaque allumage des propulseurs : deux pour chaque écart, un pour démarrer et un pour s'arrêter. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
 
-## Volume | Muet à 100 %, 40 % par défaut
+## Volume | Muet à 100 %, 40 % par défaut
 Le volume du son des propulseurs.
 
 ## Les boutons
-- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
-- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
-- Annuler: ferme sans enregistrer.
+- Par défaut : remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK : enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler : ferme sans enregistrer.
 
 ## Crédits
-- Vaisseaux: dessinés pour cet économiseur d'écran ; leur design s'inspire du vaisseau Orion de la NASA.
-- Son des propulseurs: créé pour cet économiseur d'écran à partir d'un bruit façonné.
+- Vaisseaux : dessinés pour cet économiseur d'écran ; leur design s'inspire du vaisseau Orion de la NASA.
+- Son des propulseurs : créé pour cet économiseur d'écran à partir d'un bruit façonné.
 >>>
 
 # ---- Storm -------------------------------------------------------------------------
@@ -252,43 +252,43 @@ Storm.label.Sound = Son de l'orage
 Storm.label.Volume = Volume
 
 Storm.help <<<
-# Storm : le rôle de chaque réglage
-L'économiseur d'écran montre un orage la nuit : une pluie qui tombe en profondeur, poussée par des rafales de vent, et des éclairs qui illuminent les nuages, synchronisés avec le tonnerre d'un véritable orage.
+# Storm : le rôle de chaque réglage
+L'économiseur d'écran montre un orage la nuit : une pluie qui tombe sur plusieurs plans de profondeur, poussée par des rafales de vent, et des éclairs qui illuminent les nuages, synchronisés avec le tonnerre d'un véritable orage.
 
-## Pluie | 10 % à 300 %, 100 % par défaut
+## Pluie | 10 % à 300 %, 100 % par défaut
 Le nombre de gouttes de pluie qui tombent au plus fort de l'orage.
 
-## Vent | Calme à 300 %, 100 % par défaut
-L'inclinaison de la pluie et la force des rafales. Avec Calme, elle tombe tout droit.
+## Vent | Calme à 300 %, 100 % par défaut
+L'inclinaison de la pluie et la force des rafales. Avec « Calme », elle tombe tout droit.
 
-## Éclairs | Aucun à 300 %, 100 % par défaut
-La fréquence des éclairs : environ toutes les six secondes à 100 %, au plus fort de l'orage. Avec Aucun, il n'y a plus d'éclairs.
+## Éclairs | Aucun à 300 %, 100 % par défaut
+La fréquence des éclairs : environ toutes les six secondes à 100 %, au plus fort de l'orage. Avec « Aucun », il n'y a plus d'éclairs.
 
 ## Montée et déclin de l'orage | activé ou désactivé, activé par défaut
-- Activé: la pluie, les rafales et les éclairs montent et retombent ensemble sur environ cinq minutes, comme un véritable orage qui passe.
-- Désactivé: l'orage reste à pleine puissance.
+- Activé : la pluie, les rafales et les éclairs montent et retombent ensemble sur environ cinq minutes, comme un véritable orage qui passe.
+- Désactivé : l'orage reste à pleine puissance.
 
 ## Éclairs atténués | activé ou désactivé, activé par défaut
-- Activé: chaque éclair compte au plus deux impulsions, espacées d'au moins un cinquième de seconde et à moins de la moitié de la luminosité, avec au moins une seconde entre deux éclairs. Les flashs rapides et intenses sont désagréables pour tout le monde et représentent un réel danger pour les personnes atteintes d'épilepsie photosensible.
-- Désactivé: un éclair peut compter jusqu'à quatre impulsions rapides à pleine luminosité.
+- Activé : chaque éclair compte au plus deux impulsions, espacées d'au moins un cinquième de seconde et à moins de la moitié de la luminosité, avec au moins une seconde entre deux éclairs. Les flashs rapides et intenses sont désagréables pour tout le monde et représentent un réel danger pour les personnes atteintes d'épilepsie photosensible.
+- Désactivé : un éclair peut compter jusqu'à quatre impulsions rapides à pleine luminosité.
 
 ## Taille des pixels | Auto à 6 px, Auto par défaut
 Le nombre de pixels de l'écran occupés par chaque pixel dessiné.
-- Auto: 2 sur un écran 1080p ou 1440p, 4 sur un écran 4K.
+- Auto : 2 sur un écran 1080p ou 1440p, 4 sur un écran 4K.
 
 ## Son de l'orage | activé ou désactivé, activé par défaut
 Diffuse un enregistrement de 17 minutes d'un véritable orage, et synchronise les éclairs avec son tonnerre. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
 
-## Volume | Muet à 100 %, 40 % par défaut
+## Volume | Muet à 100 %, 40 % par défaut
 Le volume du son de l'orage.
 
 ## Les boutons
-- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
-- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
-- Annuler: ferme sans enregistrer.
+- Par défaut : remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK : enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler : ferme sans enregistrer.
 
 ## Crédits
-- Son de l'orage: « Thunderstorm after hot summer day » par stephan, issu de Wikimedia Commons, dans le domaine public.
+- Son de l'orage : « Thunderstorm after hot summer day » par stephan, issu de Wikimedia Commons, dans le domaine public.
 >>>
 
 # ---- Gotham Skyline --------------------------------------------------------------
@@ -312,23 +312,23 @@ GothamSkyline.label.Ships = Paquebot et cargo
 GothamSkyline.label.Traffic = Trains et circulation
 
 GothamSkyline.help <<<
-# Gotham Skyline : le rôle de chaque réglage
-L'économiseur d'écran montre une ville Art déco sous un ciel nocturne rouge, construite en trois dimensions au bord d'un port. Elle grandit tour après tour, d'abord le front de mer puis chaque rangée derrière, jusqu'à ce que cinq rangées se dressent l'une derrière l'autre ; elle reste alors affichée, avec l'eau qui ondule, des dirigeables qui fouillent les rues de leurs projecteurs et des navires qui traversent le port, avant de s'effacer pour laisser place à une nouvelle ville.
+# Gotham Skyline : le rôle de chaque réglage
+L'économiseur d'écran montre une ville Art déco sous un ciel nocturne rouge, construite en trois dimensions au bord d'un port. Elle grandit tour après tour, d'abord le front de mer puis chaque rangée derrière, jusqu'à ce que cinq rangées se dressent l'une derrière l'autre ; elle reste alors affichée, avec l'eau qui ondule, des dirigeables qui fouillent les rues de leurs projecteurs et des navires qui traversent le port, avant de s'effacer pour laisser place à une nouvelle ville.
 
-## Vitesse de construction | 10 % à 400 %, 100 % par défaut
-La vitesse à laquelle la ville se remplit. À 100 %, une ville entière prend environ trois minutes et demie.
+## Vitesse de construction | 10 % à 400 %, 100 % par défaut
+La vitesse à laquelle la ville se remplit. À 100 %, une ville entière prend environ trois minutes et demie.
 
-## Hauteur des immeubles | 40 % à 120 %, 100 % par défaut
+## Hauteur des immeubles | 40 % à 120 %, 100 % par défaut
 Rend toutes les tours plus hautes ou plus basses.
 
-## Immeubles | 40 % à 250 %, 100 % par défaut
+## Immeubles | 40 % à 250 %, 100 % par défaut
 La densité des tours dans chaque rangée.
 
 ## Dirigeables | Aucun à 8, 3 par défaut
-Le nombre de dirigeables de police dans les airs. Avec Aucun, il n'y en a pas.
+Le nombre de dirigeables de police dans les airs. Avec « Aucun », il n'y en a pas.
 
-## Vitesse des dirigeables | 10 % à 400 %, 100 % par défaut
-La vitesse de vol des dirigeables. À 100 %, il faut à chacun entre deux et presque cinq minutes pour traverser l'image.
+## Vitesse des dirigeables | 10 % à 400 %, 100 % par défaut
+La vitesse de vol des dirigeables. À 100 %, il faut à chacun entre deux et presque cinq minutes pour traverser l'image.
 
 ## Projecteurs | activé ou désactivé, activé par défaut
 Indique si les projecteurs des dirigeables, et celui de la vedette, s'allument.
@@ -337,28 +337,28 @@ Indique si les projecteurs des dirigeables, et celui de la vedette, s'allument.
 Des feux rouges clignotants au sommet des tours les plus hautes.
 
 ## Taille des pixels | Auto à 8 px, Auto par défaut
-Le nombre de pixels de l'écran occupés par chaque cellule de l'image. Une taille plus grande donne un aspect plus pixelisé et demande moins de travail pour dessiner l'image.
-- Auto: 1 sur un écran 1080p ou 1440p, soit tout le détail de l'écran ; 2 sur un écran 4K.
+Le nombre de pixels de l'écran occupés par chaque cellule de l'image. Une taille plus grande donne un aspect plus pixelisé et demande moins de calcul pour dessiner l'image.
+- Auto : 1 sur un écran 1080p ou 1440p, soit tout le détail de l'écran ; 2 sur un écran 4K.
 
 ## Durée de la ville achevée | Toujours à 60 minutes, 5 par défaut
-Combien de temps une ville achevée reste affichée avant de s'effacer pour laisser place à une nouvelle. Avec Toujours, elle reste affichée.
+Combien de temps une ville achevée reste affichée avant de s'effacer pour laisser place à une nouvelle. Avec « Toujours », elle reste affichée indéfiniment.
 
-## Dérive des nuages | Immobile à 400 %, 100 % par défaut
-La vitesse à laquelle les nuages glissent dans le ciel, de gauche à droite. À 100 %, un nuage met environ cinq minutes à traverser un écran 1080p. Avec Immobile, ils ne bougent plus.
+## Dérive des nuages | Immobile à 400 %, 100 % par défaut
+La vitesse à laquelle les nuages glissent dans le ciel, de gauche à droite. À 100 %, un nuage met environ cinq minutes à traverser un écran 1080p. Avec « Immobile », ils ne bougent plus.
 
 ## Fumée des cheminées | activé ou désactivé, activé par défaut
-De la fumée qui s'élève des cheminées de l'usine chimique et s'en va vers la droite.
+De la fumée qui s'élève des cheminées de l'usine chimique et que le vent emporte vers la droite.
 
 ## Utiliser la carte graphique | activé ou désactivé, activé par défaut
-- Activé: le ciel, l'eau et la fumée sont dessinés par la carte graphique (Direct3D 11).
-- Désactivé: tout est dessiné par le processeur. L'image est la même, simplement plus lente à dessiner.
+- Activé : le ciel, l'eau et la fumée sont dessinés par la carte graphique (Direct3D 11).
+- Désactivé : tout est dessiné par le processeur. L'image est la même, simplement plus lente à dessiner.
 Si la carte graphique rencontre un problème, l'économiseur d'écran passe de lui-même au processeur et en indique la raison dans C:\ProgramData\RetroSaver\gotham-gpu.log.
 
 ## Lissage des contours | activé ou désactivé, activé par défaut
-Supprime l'effet d'escalier sur les bords en biais. Ce réglage nécessite la carte graphique : si Utiliser la carte graphique est désactivé, il est sans effet.
+Supprime l'effet d'escalier sur les bords en biais. Ce réglage nécessite la carte graphique : si « Utiliser la carte graphique » est désactivé, il est sans effet.
 
 ## Vedette de police du port | activé ou désactivé, activé par défaut
-Une petite vedette de police, à l'échelle, qui patrouille d'un bout à l'autre du port en balayant de son projecteur l'eau et le front de mer. Sa lumière suit le réglage Projecteurs.
+Une petite vedette de police, à l'échelle, qui patrouille d'un bout à l'autre du port en balayant de son projecteur l'eau et le front de mer. Sa lumière suit le réglage « Projecteurs ».
 
 ## Lune | activé ou désactivé, activé par défaut
 Une pleine lune qui traverse le ciel une fois par heure, derrière les tours et les nuages, et se reflète dans le port.
@@ -373,10 +373,10 @@ Un paquebot des années 1930 et un cargo, à l'échelle, qui traversent chacun l
 Les trains sur la voie ferrée aérienne et les voitures sur la voie express surélevée. Les viaducs eux-mêmes sont toujours construits.
 
 ## Les boutons
-- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
-- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
-- Annuler: ferme sans enregistrer.
+- Par défaut : remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK : enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler : ferme sans enregistrer.
 
 ## À propos
-Gotham Skyline est un hommage au style des décors urbains des films d'animation des années 1990. Chaque immeuble, chaque pont et chaque nuage est créé par l'économiseur d'écran lui-même. Il n'est ni affilié à DC Comics ou Warner Bros., ni approuvé par eux.
+Gotham Skyline est un hommage au style des décors urbains des films d'animation des années 1990. Chaque immeuble, chaque pont et chaque nuage est créé par l'économiseur d'écran lui-même. Il n'est affilié ni à DC Comics ni à Warner Bros., et n'est pas approuvé par eux.
 >>>

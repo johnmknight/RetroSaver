@@ -2,7 +2,7 @@
 
 # ---- numbers and units --------------------------------------------------------
 number.decimal = ,
-unit.percent = {n} %
+unit.percent = {n} %
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
@@ -29,12 +29,12 @@ dialog.close = Schließen
 # ---- Lunar Orbit ----------------------------------------------------------------
 LunarOrbit.label.Speed = Tempo
 LunarOrbit.label.Zoom = Zoom (km je Punkt)
-LunarOrbit.label.Direction = Bodenrichtung
+LunarOrbit.label.Direction = Boden bewegt sich
 LunarOrbit.label.Brightness = Helligkeit
 LunarOrbit.label.PhotoMix = Fotomix
 LunarOrbit.label.Crossfade = Auto-Überblendung
 LunarOrbit.label.HoldSeconds = Haltedauer
-LunarOrbit.label.FadeSeconds = Blenddauer
+LunarOrbit.label.FadeSeconds = Überblenddauer
 LunarOrbit.label.Lander = Lander-Überflüge
 LunarOrbit.label.LanderMinutes = Lander alle
 
@@ -45,7 +45,7 @@ LunarOrbit.direction.2 = Nach links
 LunarOrbit.direction.3 = Nach rechts
 LunarOrbit.mix.contours = Konturen
 LunarOrbit.mix.photo = Foto
-LunarOrbit.mix.both = {n} % beides
+LunarOrbit.mix.both = {n} % beides
 
 LunarOrbit.credit = Daten: NASA Lunar Reconnaissance Orbiter. Höhen: LOLA, NASA / GSFC / LOLA Science Team. Fotos: LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Danke, NASA!
 
@@ -59,12 +59,12 @@ LunarOrbit.help <<<
 # Lunar Orbit: was jede Einstellung bewirkt
 Der Bildschirmschoner zeigt die echte Oberfläche des Mondes, die langsam unter Ihnen vorüberzieht, als wären Sie in einer Umlaufbahn darüber: Höhenlinien aus den Messungen des NASA-Laserhöhenmessers, über einem Gitter aus Breiten- und Längengraden, das mit dem Boden mitwandert, und ab und zu eine Überblendung zu NASA-Fotos desselben Geländes und wieder zurück.
 
-## Tempo | 10 % bis 400 %, Standard 100 %
-Wie schnell der Boden vorüberzieht. Bei 100 % legen Sie etwa 8 km Mond pro Sekunde zurück, und eine Runde um den ganzen Mond dauert etwa 23 Minuten; bei 50 % sind es 46, bei 200 % etwa 11.
-Tempo meint zurückgelegten Boden: Bei stärkerem Zoom bewegt sich dasselbe Tempo daher schneller über den Bildschirm, so wie aus einer niedrigeren Umlaufbahn.
+## Tempo | 10 % bis 400 %, Standard 100 %
+Wie schnell der Boden vorüberzieht. Bei 100 % legen Sie etwa 8 km Mond pro Sekunde zurück, und eine Runde um den ganzen Mond dauert etwa 23 Minuten; bei 50 % sind es 46, bei 200 % etwa 11.
+Das Tempo bezieht sich auf den zurückgelegten Boden: Bei stärkerem Zoom bewegt sich dasselbe Tempo daher schneller über den Bildschirm, so wie aus einer niedrigeren Umlaufbahn.
 
 ## Zoom (km je Punkt) | 0,9 bis 10, Standard 1,9
-Wie nah Sie sind. Die Anzeige nennt den Zoom und wie viel Boden ein Punkt des Bildschirms abdeckt: 1,00 km bei 1,9. (Ein Punkt ist 1/96 Zoll; auf einem Monitor mit 125 % Skalierung sind das 1,25 Pixel.) Höher ist näher: mehr Details, und der Boden quert den Bildschirm schneller.
+Wie nah Sie sind. Die Anzeige nennt den Zoom und wie viel Boden ein Punkt des Bildschirms abdeckt: 1,00 km bei 1,9. (Ein Punkt ist 1/96 Zoll; auf einem Monitor mit 125 % Skalierung sind das 1,25 Pixel.) Ein höherer Wert ist näher: mehr Details, und der Boden quert den Bildschirm schneller.
 Der Abstand der Höhenlinien richtet sich nach dem Zoom:
 - Unter 1,3: eine Linie alle 500 Höhenmeter.
 - Ab 1,3: eine Linie alle 250 m.
@@ -72,7 +72,7 @@ Der Abstand der Höhenlinien richtet sich nach dem Zoom:
 Jede fünfte Linie ist kräftiger gezeichnet.
 Würde der gewählte Zoom auf einem Monitor den Kartenrand zeigen, zoomt dieser Monitor gerade so weit hinein, dass der Rand verborgen bleibt. Auf einem Breitbildschirm mit Bodenbewegung nach oben oder unten kann das unterhalb von etwa 1,8 passieren.
 
-## Bodenrichtung | Nach unten, nach oben, nach links oder nach rechts, Standard nach unten
+## Boden bewegt sich | Nach unten, nach oben, nach links oder nach rechts, Standard nach unten
 In welche Richtung der Boden über den Bildschirm wandert.
 - Nach unten: Flug nach Osten, Norden links.
 - Nach oben: Flug nach Westen, Norden links.
@@ -81,14 +81,14 @@ In welche Richtung der Boden über den Bildschirm wandert.
 Die Karte wird gedreht, nie gespiegelt, und ist daher immer eine echte Ansicht von oben.
 Sie reicht von 70 Grad Nord bis 70 Grad Süd und wird, wie jede flache Karte eines Globus, zu diesen Rändern hin in Ost-West-Richtung gedehnt; bei „Nach unten“ oder „Nach oben“ sieht man das am linken und rechten Rand eines Breitbildschirms.
 
-## Helligkeit | 20 % bis 300 %, Standard 100 %
+## Helligkeit | 20 % bis 300 %, Standard 100 %
 Wie kräftig die Linien sind: die Höhenlinien, der gleichmäßige Ton, wo sie sich drängen, und das Gitter. Die Fotos, die leichte Aufhellung hoch gelegener Gebiete und der dunkle Hintergrund bleiben unverändert.
 
 ## Fotomix | Konturen bis Foto, Standard Konturen
 Nur wirksam, wenn die Auto-Überblendung aus ist: Er legt die Ansicht fest, die bleibt.
 - Konturen: nur die Höhenlinienkarte.
-- 1 % bis 50 % beides: Das Foto wird unter den Höhenlinien eingeblendet, bis bei 50 % beide voll sichtbar sind.
-- 51 % bis 99 % beides: Die Höhenlinien verblassen über dem Foto.
+- 1 % bis 50 % beides: Das Foto wird unter den Höhenlinien eingeblendet, bis bei 50 % beide voll sichtbar sind.
+- 51 % bis 99 % beides: Die Höhenlinien verblassen über dem Foto.
 - Foto: nur das Foto.
 Das Gitter bleibt bei jeder Einstellung sichtbar.
 
@@ -99,15 +99,15 @@ Das Gitter bleibt bei jeder Einstellung sichtbar.
 ## Haltedauer | 2 bis 120 Sekunden, Standard 40
 Bei eingeschalteter Auto-Überblendung: wie lange jede Ansicht stehen bleibt, bevor die nächste Überblendung beginnt.
 
-## Blenddauer | 1 bis 40 Sekunden, Standard 10
+## Überblenddauer | 1 bis 40 Sekunden, Standard 10
 Bei eingeschalteter Auto-Überblendung: wie lange jede Überblendung dauert.
-Ein voller Zyklus, von den Konturen zum Foto und zurück, dauert zweimal die Haltedauer plus zweimal die Blenddauer: 100 Sekunden bei den Standardwerten.
+Ein voller Zyklus, von den Konturen zum Foto und zurück, dauert zweimal die Haltedauer plus zweimal die Überblenddauer: 100 Sekunden bei den Standardwerten.
 
-## Lander-Überflüge | ein oder aus, Standard ein
+## Lander-Überflüge | Ein oder Aus, Standard Ein
 Ab und zu fliegt eine Mondlandefähre unter Ihnen vorbei: Sie quert den Bildschirm entgegen der Bewegung des Bodens. Sie wechselt mit der Ansicht: voll gerendert, solange die Fotos zu sehen sind, als Blaupause, solange die Konturen zu sehen sind, und blendet mit der Karte zwischen beiden über. Über den Fotos dreht, neigt und versetzt sie sich jedes Mal ein wenig anders; ihre Lagetriebwerke zünden in kurzen Stößen, um jede Bewegung zu beginnen und zu beenden. Bei jedem Überflug wechselt sie außerdem wie ein echtes Raumfahrzeug in eine niedrigere Umlaufbahn: Sie dreht das Haupttriebwerk in Flugrichtung und zündet es gegen ihre Bewegung, den Bildschirm hinauf, sinkt weit zur Oberfläche hinab (bis auf ein Drittel ihrer Größe), zündet noch einmal in derselben Lage, um in die niedrigere Bahn einzuschwenken, und richtet sich dann wieder auf.
 
 ## Lander alle | 1 bis 20 Minuten, Standard 3
-Wie oft die Landefähre kommt: die Zeit vom Beginn eines Überflugs bis zum Beginn des nächsten. Jeder Überflug dauert etwa 50 Sekunden; bei eingeschalteter Überblendung ist jeder so getimt, dass er über die Fotos fliegt; der erste kommt daher nach etwa 45 Sekunden.
+Wie oft die Landefähre kommt: die Zeit vom Beginn eines Überflugs bis zum Beginn des nächsten. Jeder Überflug dauert etwa 50 Sekunden. Bei eingeschalteter Auto-Überblendung ist jeder so abgestimmt, dass er kommt, während die Fotos zu sehen sind; der erste kommt daher nach etwa 45 Sekunden.
 
 ## Die Schaltflächen
 - Standard: setzt jedes Steuerelement auf seinen Standardwert zurück. Gespeichert wird erst, wenn Sie OK drücken.
@@ -148,19 +148,19 @@ Skyline.help <<<
 # Skyline: was jede Einstellung bewirkt
 Der Bildschirmschoner zeigt die Silhouette einer Stadt bei Nacht, gezeichnet in großen quadratischen Pixeln: Gebäude wachsen eines nach dem anderen aus der Dunkelheit, ihre Fenster leuchten nach und nach auf, darüber gehen die Sterne auf, und ab und zu zieht eine Sternschnuppe über den Himmel. Nach einer Weile verblasst die Stadt, und eine neue entsteht.
 
-## Tempo | 10 % bis 300 %, Standard 100 %
-Wie schnell die Szene entsteht. Bei 100 % braucht eine Stadt etwa drei Minuten, um aus dem Schwarz aufzutauchen. Wie voll die Stadt am Ende wird, ändert sich dadurch nicht.
+## Tempo | 10 % bis 300 %, Standard 100 %
+Wie schnell die Szene entsteht. Bei 100 % braucht eine Stadt etwa drei Minuten, um aus dem Schwarz aufzutauchen. Wie voll die Stadt am Ende wird, ändert sich dadurch nicht.
 
-## Gebäudehöhe | 10 % bis 90 %, Standard 35 %
+## Gebäudehöhe | 10 % bis 90 %, Standard 35 %
 Wie hoch ein Gebäude höchstens werden kann, als Anteil an der Höhe des Bildschirms.
 
 ## Gebäude | 10 bis 300, Standard 70
 Wie viele Gebäude entlang der Skyline stehen, je 1920 Zellen Bildbreite: Mehr ergibt eine dichtere Stadt.
 
-## Fensterlichter | Keine bis 300 %, Standard 100 %
+## Fensterlichter | Keine bis 300 %, Standard 100 %
 Wie viele Fenster am Ende erleuchtet sind. Bei „Keine“ bleibt die Stadt dunkel.
 
-## Sterne | Keine bis 300 %, Standard 100 %
+## Sterne | Keine bis 300 %, Standard 100 %
 Wie voll der Himmel am Ende wird. Bei „Keine“ bleibt er leer.
 
 ## Sternschnuppen | Keine bis 20 pro Minute, Standard 5
@@ -179,7 +179,7 @@ Wie lange eine Stadt stehen bleibt, bevor sie verblasst und eine neue Skyline en
 ## Stadtgeräusche | Ein oder Aus, Standard Aus
 Spielt in Dauerschleife eine fünfminütige Aufnahme der Stadt bei Nacht ab, solange der Bildschirmschoner läuft: Verkehr und das ferne Summen von Brooklyn, ab und zu mit einer weit entfernten Polizeisirene. Anfangs ist das ausgeschaltet, damit ein Bildschirmschoner niemanden mit Geräuschen überrascht. In der kleinen Vorschau der Bildschirmschonereinstellungen wird nie etwas abgespielt.
 
-## Lautstärke | Stumm bis 100 %, Standard 40 %
+## Lautstärke | Stumm bis 100 %, Standard 40 %
 Wie laut die Stadtgeräusche sind.
 
 ## Die Schaltflächen
@@ -198,7 +198,7 @@ FlyingOrions.label.Folding = Solarflügel falten
 FlyingOrions.label.Stars = Sterne
 FlyingOrions.label.PixelSize = Pixelgröße
 FlyingOrions.label.Avoidance = Einander ausweichen
-FlyingOrions.label.ThrusterSound = Triebwerksgeräusch
+FlyingOrions.label.ThrusterSound = Düsengeräusch
 FlyingOrions.label.Volume = Lautstärke
 
 FlyingOrions.help <<<
@@ -208,13 +208,13 @@ Der Bildschirmschoner zeigt einen Himmel voller Raumschiffe, die vor den Sternen
 ## Raumschiffe | 1 bis 40, Standard 10
 Wie viele Raumschiffe auf jedem Monitor unterwegs sind.
 
-## Tempo | 25 % bis 300 %, Standard 100 %
+## Tempo | 25 % bis 300 %, Standard 100 %
 Wie schnell sie fliegen. Jedes Raumschiff hat sein eigenes Tempo innerhalb einer gewissen Spanne, sodass die schnelleren die langsameren überholen.
 
-## Solarflügel falten | Aus bis 300 %, Standard 100 %
-Wie oft die Solarflügel eingefaltet und wieder geöffnet werden: bei 100 % etwa alle sieben Sekunden. Bei „Aus“ bleiben sie offen.
+## Solarflügel falten | Aus bis 300 %, Standard 100 %
+Wie oft die Solarflügel eingefaltet und wieder geöffnet werden: bei 100 % etwa alle sieben Sekunden. Bei „Aus“ bleiben sie offen.
 
-## Sterne | Keine bis 300 %, Standard 100 %
+## Sterne | Keine bis 300 %, Standard 100 %
 Wie viele Sterne im Hintergrund stehen. Bei „Keine“ bleibt der Himmel schwarz.
 
 ## Pixelgröße | Auto bis 6 px, Standard Auto
@@ -225,11 +225,11 @@ Wie viele Bildschirmpixel jedes Pixel der Raumschiffe einnimmt.
 - Ein: Ein Raumschiff, das mit einem anderen zusammenzustoßen droht, faltet seine Solarflügel ein, weicht mit einem Schub seiner Steuerdüsen zur Seite aus und öffnet sie in seiner neuen Bahn wieder.
 - Aus: Sie fliegen durcheinander hindurch.
 
-## Triebwerksgeräusch | Ein oder Aus, Standard Ein
+## Düsengeräusch | Ein oder Aus, Standard Ein
 Ein kurzes Zischen bei jeder Zündung der Steuerdüsen: zwei bei jedem Ausweichmanöver, eines zum Losfliegen und eines zum Anhalten. In der kleinen Vorschau der Bildschirmschonereinstellungen wird es nie abgespielt.
 
-## Lautstärke | Stumm bis 100 %, Standard 40 %
-Wie laut das Triebwerksgeräusch ist.
+## Lautstärke | Stumm bis 100 %, Standard 40 %
+Wie laut das Düsengeräusch ist.
 
 ## Die Schaltflächen
 - Standard: setzt jedes Steuerelement auf seinen Standardwert zurück. Gespeichert wird erst, wenn Sie OK drücken.
@@ -238,7 +238,7 @@ Wie laut das Triebwerksgeräusch ist.
 
 ## Quellenangaben
 - Raumschiffe: für diesen Bildschirmschoner gezeichnet; das Design ist vom Orion-Raumschiff der NASA inspiriert.
-- Triebwerksgeräusch: für diesen Bildschirmschoner aus geformtem Rauschen erzeugt.
+- Düsengeräusch: für diesen Bildschirmschoner aus geformtem Rauschen erzeugt.
 >>>
 
 # ---- Storm -------------------------------------------------------------------------
@@ -255,14 +255,14 @@ Storm.help <<<
 # Storm: was jede Einstellung bewirkt
 Der Bildschirmschoner zeigt ein Gewitter bei Nacht: Regen, der in die Tiefe gestaffelt fällt und von Windböen verweht wird, und Blitze, die die Wolken erhellen, abgestimmt auf den Donner eines echten Gewitters.
 
-## Regen | 10 % bis 300 %, Standard 100 %
+## Regen | 10 % bis 300 %, Standard 100 %
 Wie viele Regentropfen auf dem Höhepunkt des Gewitters fallen.
 
-## Wind | Ruhig bis 300 %, Standard 100 %
+## Wind | Ruhig bis 300 %, Standard 100 %
 Wie schräg der Regen fällt und wie stark der Wind in Böen weht. Bei „Ruhig“ fällt er senkrecht herab.
 
-## Blitze | Keine bis 300 %, Standard 100 %
-Wie oft es blitzt: bei 100 % etwa alle sechs Sekunden, auf dem Höhepunkt des Gewitters. Bei „Keine“ gibt es keine Blitze.
+## Blitze | Keine bis 300 %, Standard 100 %
+Wie oft es blitzt: bei 100 % etwa alle sechs Sekunden, auf dem Höhepunkt des Gewitters. Bei „Keine“ gibt es keine Blitze.
 
 ## Gewitter schwillt an und ab | Ein oder Aus, Standard Ein
 - Ein: Regen, Böen und Blitze nehmen über etwa fünf Minuten gemeinsam zu und wieder ab, wie bei einem echten Gewitter, das vorüberzieht.
@@ -279,7 +279,7 @@ Wie viele Bildschirmpixel jedes gezeichnete Pixel einnimmt.
 ## Gewittergeräusch | Ein oder Aus, Standard Ein
 Spielt eine 17-minütige Aufnahme eines echten Gewitters ab und stimmt die Blitze auf dessen Donner ab. In der kleinen Vorschau der Bildschirmschonereinstellungen wird es nie abgespielt.
 
-## Lautstärke | Stumm bis 100 %, Standard 40 %
+## Lautstärke | Stumm bis 100 %, Standard 40 %
 Wie laut das Gewittergeräusch ist.
 
 ## Die Schaltflächen
@@ -288,7 +288,7 @@ Wie laut das Gewittergeräusch ist.
 - Abbrechen: schließt, ohne zu speichern.
 
 ## Quellenangaben
-- Gewittergeräusch: „Thunderstorm after hot summer day“ von stephan, von Wikimedia Commons, gemeinfrei.
+- Gewittergeräusch: „Thunderstorm after hot summer day“ von stephan, aus Wikimedia Commons, gemeinfrei.
 >>>
 
 # ---- Gotham Skyline --------------------------------------------------------------
@@ -315,20 +315,20 @@ GothamSkyline.help <<<
 # Gotham Skyline: was jede Einstellung bewirkt
 Der Bildschirmschoner zeigt eine Art-déco-Stadt unter einem roten Nachthimmel, dreidimensional an einem Hafen erbaut. Sie wächst Turm für Turm, zuerst die Uferfront und danach jede Reihe dahinter, bis fünf Reihen hintereinander stehen; dann verweilt sie, während sich das Wasser kräuselt, Luftschiffe die Straßen mit ihren Scheinwerfern absuchen und Schiffe den Hafen queren, bevor sie verblasst und eine neue Stadt beginnt.
 
-## Bautempo | 10 % bis 400 %, Standard 100 %
-Wie schnell sich die Stadt füllt. Bei 100 % braucht eine ganze Stadt etwa dreieinhalb Minuten.
+## Bautempo | 10 % bis 400 %, Standard 100 %
+Wie schnell sich die Stadt füllt. Bei 100 % braucht eine ganze Stadt etwa dreieinhalb Minuten.
 
-## Gebäudehöhe | 40 % bis 120 %, Standard 100 %
+## Gebäudehöhe | 40 % bis 120 %, Standard 100 %
 Macht jeden Turm höher oder niedriger.
 
-## Gebäude | 40 % bis 250 %, Standard 100 %
+## Gebäude | 40 % bis 250 %, Standard 100 %
 Wie dicht die Türme in jeder Reihe stehen.
 
 ## Luftschiffe | Keine bis 8, Standard 3
-Wie viele Polizei-Luftschiffe in der Luft sind. Bei „Keine“ gibt es keine.
+Wie viele Polizei-Luftschiffe in der Luft sind. Bei „Keine“ gibt es keine Luftschiffe.
 
-## Luftschiff-Tempo | 10 % bis 400 %, Standard 100 %
-Wie schnell die Luftschiffe fliegen. Bei 100 % braucht eines zwischen zwei und knapp fünf Minuten, um das Bild zu durchqueren.
+## Luftschiff-Tempo | 10 % bis 400 %, Standard 100 %
+Wie schnell die Luftschiffe fliegen. Bei 100 % braucht eines zwischen zwei und knapp fünf Minuten, um das Bild zu durchqueren.
 
 ## Suchscheinwerfer | Ein oder Aus, Standard Ein
 Ob die Suchscheinwerfer der Luftschiffe und des Patrouillenboots eingeschaltet werden.
@@ -343,8 +343,8 @@ Wie viele Bildschirmpixel jede Zelle des Bildes einnimmt. Ein größerer Wert wi
 ## Fertige Stadt behalten | Endlos bis 60 Minuten, Standard 5
 Wie lange eine fertige Stadt stehen bleibt, bevor sie verblasst und eine neue beginnt. Bei „Endlos“ bleibt sie für immer.
 
-## Wolkenzug | Stillstand bis 400 %, Standard 100 %
-Wie schnell die Wolken von links nach rechts über den Himmel gleiten. Bei 100 % braucht eine Wolke etwa fünf Minuten, um einen 1080p-Bildschirm zu überqueren. Bei „Stillstand“ stehen sie still.
+## Wolkenzug | Stillstand bis 400 %, Standard 100 %
+Wie schnell die Wolken von links nach rechts über den Himmel gleiten. Bei 100 % braucht eine Wolke etwa fünf Minuten, um einen 1080p-Bildschirm zu überqueren. Bei „Stillstand“ stehen sie still.
 
 ## Schornsteinrauch | Ein oder Aus, Standard Ein
 Rauch, der aus den Schornsteinen des Chemiewerks aufsteigt und nach rechts davonweht.

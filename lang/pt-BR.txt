@@ -57,11 +57,11 @@ LunarOrbit.note.not_found = {file} não encontrado
 
 LunarOrbit.help <<<
 # Lunar Orbit: o que cada opção faz
-A proteção de tela mostra a superfície real da Lua passando devagar lá embaixo, como se você estivesse em órbita sobre ela: curvas de nível traçadas a partir das altitudes medidas pelo altímetro a laser da NASA, sobre uma grade de latitude e longitude que se move com o solo, de vez em quando se transformando em fotografias da NASA do mesmo terreno, e voltando.
+A proteção de tela mostra a superfície real da Lua passando devagar lá embaixo, como se você estivesse em órbita sobre ela: curvas de nível traçadas a partir das altitudes medidas pelo altímetro a laser da NASA, sobre uma grade de latitude e longitude que se move com o solo; de vez em quando a imagem passa gradualmente para fotografias da NASA do mesmo terreno e depois volta.
 
 ## Velocidade | 10% a 400%, padrão 100%
 A rapidez com que o solo passa. Em 100% você percorre cerca de 8 km de Lua por segundo, e uma volta completa na Lua leva uns 23 minutos; em 50% leva 46, e em 200%, uns 11.
-A velocidade é terreno percorrido, então com mais zoom a mesma velocidade atravessa a tela mais rápido, como aconteceria numa órbita mais baixa.
+A velocidade mede o terreno percorrido, então com mais zoom a mesma velocidade atravessa a tela mais rápido, como aconteceria numa órbita mais baixa.
 
 ## Zoom (km por ponto) | 0,9 a 10, padrão 1,9
 O quanto você está perto. O indicador mostra o zoom e quanto terreno um ponto da tela cobre: 1,00 km em 1,9. (Um ponto é 1/96 de polegada; num monitor com escala de 125% equivale a 1,25 pixel.) Valores maiores aproximam mais: mais detalhes, e o solo atravessa a tela mais rápido.
@@ -69,7 +69,7 @@ O espaçamento das curvas de nível acompanha o zoom:
 - Abaixo de 1,3: uma curva a cada 500 m de altitude.
 - A partir de 1,3: uma curva a cada 250 m.
 - A partir de 3,4: uma curva a cada 100 m, o espaçamento dos mapas lunares reais da era Apollo.
-Cada quinta curva é desenhada mais grossa.
+A cada cinco curvas, uma é desenhada mais grossa.
 Se o zoom escolhido deixar aparecer a borda do mapa em algum monitor, esse monitor aproxima só o suficiente para escondê-la. Numa tela larga com o solo se movendo para cima ou para baixo, isso pode acontecer abaixo de 1,8, mais ou menos.
 
 ## Movimento do solo | Para baixo, Para cima, Esquerda ou Direita, padrão Para baixo
@@ -101,13 +101,13 @@ Com a Transição automática ativada: quanto tempo cada vista fica antes da pr�
 
 ## Duração da transição | 1 a 40 segundos, padrão 10
 Com a Transição automática ativada: quanto tempo cada transição leva.
-Um ciclo completo, das curvas à fotografia e de volta, leva duas vezes a pausa mais duas vezes a transição: 100 segundos nos valores padrão.
+Um ciclo completo, das curvas à fotografia e de volta, leva o dobro da pausa mais o dobro da duração da transição: 100 segundos nos valores padrão.
 
 ## Passagens do módulo | ativado ou desativado, padrão ativado
 De vez em quando um módulo lunar passa abaixo de você: cruza a tela no sentido contrário ao do solo. Ele muda com a vista: totalmente renderizado enquanto as fotografias aparecem e como desenho técnico enquanto as curvas de nível aparecem, com uma transição entre os dois junto com o mapa. Sobre as fotografias ele gira, se inclina e se desloca de um jeito um pouco diferente a cada vez, com os propulsores de atitude disparando em pulsos curtos para iniciar e parar cada manobra. A cada passagem ele também desce para uma órbita mais baixa como uma nave de verdade: vira com o motor principal para a frente e o aciona contra o movimento, para o alto da tela, desce bastante em direção à superfície (chegando a um terço do tamanho), aciona o motor de novo na mesma posição para se acomodar na órbita mais baixa e depois volta a ficar em pé.
 
 ## Módulo a cada | 1 a 20 minutos, padrão 3
-Com que frequência o módulo aparece: o tempo entre o início de uma passagem e o início da seguinte. Cada passagem leva cerca de 50 segundos; com a transição temporizada ligada, cada uma é sincronizada para cruzar enquanto as fotografias aparecem, então a primeira vem depois de uns 45 segundos.
+Com que frequência o módulo aparece: o tempo entre o início de uma passagem e o início da seguinte. Cada passagem leva cerca de 50 segundos; com a Transição automática ativada, cada uma é sincronizada para cruzar enquanto as fotografias aparecem, então a primeira vem depois de uns 45 segundos.
 
 ## Os botões
 - Padrões: volta todos os controles ao valor padrão. Nada é salvo até você clicar em OK.
@@ -155,7 +155,7 @@ A rapidez com que a cena se forma. Em 100% uma cidade leva cerca de três minuto
 A altura máxima de um prédio, como fração da altura da tela.
 
 ## Prédios | 10 a 300, padrão 70
-Quantos prédios ficam ao longo do horizonte, a cada 1920 células de largura da imagem: mais deixa a cidade mais densa.
+Quantos prédios ficam ao longo do horizonte, a cada 1920 células de largura da imagem: mais prédios deixam a cidade mais densa.
 
 ## Luzes das janelas | Nenhum a 300%, padrão 100%
 Quantas janelas acabam acesas. Nenhum deixa a cidade apagada.
@@ -170,7 +170,7 @@ Quantas estrelas cadentes cruzam o céu, em média, a cada minuto.
 Uma luz vermelha que pisca no topo do prédio mais alto.
 
 ## Tamanho do pixel | Auto a 8 px, padrão Auto
-Quantos pixels da tela cada pixel desenhado ocupa. Maior fica mais quadriculado e com cara de antigamente.
+Quantos pixels da tela cada pixel desenhado ocupa. Um tamanho maior fica mais quadriculado e com cara de antigo.
 - Auto: 2 numa tela 1080p, 4 numa tela 4K.
 
 ## Nova cidade a cada | Nunca a 60 minutos, padrão 20
@@ -253,7 +253,7 @@ Storm.label.Volume = Volume
 
 Storm.help <<<
 # Storm: o que cada opção faz
-A proteção de tela mostra uma tempestade à noite: chuva caindo em profundidade, levada por rajadas de vento, e raios que iluminam as nuvens, sincronizados com os trovões de uma tempestade de verdade.
+A proteção de tela mostra uma tempestade à noite: chuva caindo em várias camadas de profundidade, levada por rajadas de vento, e raios que iluminam as nuvens, sincronizados com os trovões de uma tempestade de verdade.
 
 ## Chuva | 10% a 300%, padrão 100%
 Quantas gotas de chuva caem no auge da tempestade.
@@ -351,7 +351,7 @@ Fumaça subindo das chaminés da fábrica de produtos químicos e sendo levada p
 
 ## Usar placa de vídeo | ativado ou desativado, padrão ativado
 - Ativado: o céu, a água e a fumaça são desenhados pela placa de vídeo (Direct3D 11).
-- Desativado: tudo é desenhado pelo processador. A imagem é a mesma, só que mais lenta para desenhar.
+- Desativado: tudo é desenhado pelo processador. A imagem é a mesma, só que demora mais para ser desenhada.
 Se a placa de vídeo falhar, a proteção de tela passa sozinha para o processador e anota o motivo em C:\ProgramData\RetroSaver\gotham-gpu.log.
 
 ## Suavizar bordas | ativado ou desativado, padrão ativado

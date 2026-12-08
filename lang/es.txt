@@ -57,7 +57,7 @@ LunarOrbit.note.not_found = No se encontró {file}
 
 LunarOrbit.help <<<
 # Lunar Orbit: qué hace cada opción
-El protector de pantalla muestra la superficie real de la Luna pasando lentamente por debajo, como si estuvieras en órbita sobre ella: curvas de nivel trazadas a partir de las alturas medidas por el altímetro láser de la NASA, sobre una cuadrícula de latitud y longitud que se mueve con el suelo, y de vez en cuando un fundido a fotografías de la NASA del mismo terreno, y de vuelta.
+El protector de pantalla muestra la superficie real de la Luna pasando lentamente por debajo, como si estuvieras en órbita sobre ella: curvas de nivel trazadas a partir de las alturas medidas por el altímetro láser de la NASA, sobre una cuadrícula de latitud y longitud que se mueve con el suelo, que de vez en cuando se funden con fotografías de la NASA del mismo terreno y luego vuelven.
 
 ## Velocidad | 10 % a 400 %, predeterminado 100 %
 Qué tan rápido pasa el suelo. Al 100 % recorres unos 8 km de Luna por segundo, y una vuelta completa a la Luna dura unos 23 minutos; al 50 % dura 46, y al 200 %, unos 11.
@@ -69,7 +69,7 @@ La separación de las curvas de nivel depende del zoom:
 - Por debajo de 1,3: una curva cada 500 m de altura.
 - Desde 1,3: una curva cada 250 m.
 - Desde 3,4: una curva cada 100 m, la separación de los mapas lunares reales de la época Apolo.
-Cada quinta curva se dibuja más gruesa.
+Una de cada cinco curvas se dibuja más gruesa.
 Si el zoom elegido dejara ver el borde del mapa en un monitor, ese monitor se acerca lo justo para ocultarlo. En una pantalla ancha con el suelo moviéndose hacia arriba o hacia abajo, esto puede ocurrir por debajo de 1,8 aproximadamente.
 
 ## Movimiento del suelo | Abajo, Arriba, Izquierda o Derecha, predeterminado Abajo
@@ -103,11 +103,11 @@ Con el Fundido automático activado: cuánto tiempo se mantiene cada vista antes
 Con el Fundido automático activado: cuánto dura cada fundido.
 Un ciclo completo, de las curvas a la fotografía y de vuelta, dura el doble de la pausa más el doble del fundido: 100 segundos con los valores predeterminados.
 
-## Pasadas del módulo | activado o desactivado, activado por defecto
-De vez en cuando pasa un módulo de aterrizaje lunar por debajo de ti: cruza la pantalla en sentido contrario al suelo. Cambia con la vista: totalmente renderizado mientras se ven las fotografías y como plano técnico mientras se ven las curvas de nivel, con un fundido entre ambos al ritmo del mapa. Sobre las fotografías gira, se inclina y se desplaza de forma algo distinta cada vez, y sus propulsores de control de actitud disparan en pulsos cortos para iniciar y detener cada maniobra. En cada pasada además baja a una órbita más baja como una nave real: gira con el motor principal hacia delante y lo enciende contra su movimiento, hacia arriba en la pantalla, desciende mucho hacia la superficie (hasta un tercio de su tamaño), lo enciende otra vez en la misma posición para asentarse en la órbita más baja y luego se endereza.
+## Pasadas del módulo | activado o desactivado, predeterminado activado
+De vez en cuando pasa un módulo de aterrizaje lunar por debajo de ti: cruza la pantalla en sentido contrario al suelo. Cambia con la vista: totalmente renderizado mientras se ven las fotografías y como plano técnico mientras se ven las curvas de nivel, con un fundido entre ambos al ritmo del mapa. Sobre las fotografías gira, se inclina y se desplaza de forma algo distinta cada vez, y sus propulsores de control de actitud disparan en pulsos cortos para iniciar y detener cada maniobra. En cada pasada además baja a una órbita más baja como una nave real: gira con el motor principal hacia delante y lo enciende contra su movimiento, hacia arriba en la pantalla, desciende mucho hacia la superficie (encogiéndose hasta un tercio de su tamaño), lo enciende otra vez en la misma posición para asentarse en la órbita más baja y luego se endereza.
 
-## Módulo cada | de 1 a 20 minutos, predeterminado 3
-Cada cuánto pasa el módulo: el tiempo entre el inicio de una pasada y el de la siguiente. Cada pasada dura unos 50 segundos; con el fundido programado activado, cada una se sincroniza para cruzar mientras se ven las fotografías, así que la primera llega a los 45 segundos aproximadamente.
+## Módulo cada | 1 a 20 minutos, predeterminado 3
+Cada cuánto pasa el módulo: el tiempo entre el inicio de una pasada y el de la siguiente. Cada pasada dura unos 50 segundos; con el Fundido automático activado, cada una se sincroniza para cruzar mientras se ven las fotografías, así que la primera llega a los 45 segundos aproximadamente.
 
 ## Los botones
 - Predeterminados: devuelve cada control a su valor predeterminado. No se guarda nada hasta que presiones Aceptar.
@@ -253,7 +253,7 @@ Storm.label.Volume = Volumen
 
 Storm.help <<<
 # Storm: qué hace cada opción
-El protector de pantalla muestra una tormenta de noche: lluvia que cae en profundidad, empujada por ráfagas de viento, y relámpagos que iluminan las nubes, sincronizados con los truenos de una tormenta real.
+El protector de pantalla muestra una tormenta de noche: lluvia que cae a distintas profundidades, empujada por ráfagas de viento, y relámpagos que iluminan las nubes, sincronizados con los truenos de una tormenta real.
 
 ## Lluvia | 10 % a 300 %, predeterminado 100 %
 Cuántas gotas de lluvia caen en el momento más intenso de la tormenta.

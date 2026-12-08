@@ -43,14 +43,14 @@ LunarOrbit.direction.0 = Giù
 LunarOrbit.direction.1 = Su
 LunarOrbit.direction.2 = Sinistra
 LunarOrbit.direction.3 = Destra
-LunarOrbit.mix.contours = Isoipse
+LunarOrbit.mix.contours = Curve di livello
 LunarOrbit.mix.photo = Foto
 LunarOrbit.mix.both = {n}% entrambe
 
 LunarOrbit.credit = Dati: NASA Lunar Reconnaissance Orbiter. Altitudini: LOLA, NASA / GSFC / LOLA Science Team. Fotografie: LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Grazie, NASA!
 
-LunarOrbit.note.no_heights = Nessun dato di altitudine lunare - viene mostrata solo la griglia
-LunarOrbit.note.no_photo = Nessuna fotografia lunare - vengono mostrate solo le isoipse
+LunarOrbit.note.no_heights = Nessun dato di altitudine lunare: viene mostrata solo la griglia
+LunarOrbit.note.no_photo = Nessuna fotografia lunare: vengono mostrate solo le curve di livello
 LunarOrbit.note.looked_for = Cercato {file}
 LunarOrbit.note.where = accanto al salvaschermo e in {folder}
 LunarOrbit.note.not_found = {file} non trovato
@@ -70,7 +70,7 @@ La spaziatura delle curve di livello segue lo zoom:
 - Da 1,3: una curva ogni 250 m.
 - Da 3,4: una curva ogni 100 m, la spaziatura delle vere carte lunari dell'epoca Apollo.
 Una curva ogni cinque è tracciata più spessa.
-Se lo zoom scelto mostrerebbe il bordo della mappa su un monitor, quel monitor ingrandisce quanto basta per nasconderlo. Su uno schermo largo, con il suolo che scorre in su o in giù, può succedere sotto circa 1,8.
+Se lo zoom scelto mostrasse il bordo della mappa su un monitor, quel monitor ingrandisce quanto basta per nasconderlo. Su uno schermo largo, con il suolo che scorre in su o in giù, può succedere sotto circa 1,8.
 
 ## Il suolo scorre | Giù, Su, Sinistra o Destra, predefinito Giù
 In quale direzione il suolo attraversa lo schermo.
@@ -79,14 +79,14 @@ In quale direzione il suolo attraversa lo schermo.
 - Sinistra: volo verso est, su una mappa con il nord in alto.
 - Destra: volo verso ovest, su una mappa con il nord in alto.
 La mappa viene ruotata, mai specchiata, quindi è sempre una vera vista dall'alto.
-Copre da 70 gradi nord a 70 gradi sud e, come ogni mappa piana di un globo, si allunga in senso est-ovest verso quei bordi; con Giù o Su lo si nota ai lati sinistro e destro di uno schermo largo.
+Copre dai 70 gradi nord ai 70 gradi sud e, come ogni mappa piana di un globo, si allunga in senso est-ovest verso quei bordi; con Giù o Su lo si nota ai lati sinistro e destro di uno schermo largo.
 
 ## Luminosità | da 20% a 300%, predefinito 100%
 L'intensità delle linee: le curve di livello, il tono uniforme dove si addensano e la griglia. Non modifica le fotografie, il leggero schiarimento dei rilievi né lo sfondo scuro.
 
-## Mix foto | da Isoipse a Foto, predefinito Isoipse
+## Mix foto | da Curve di livello a Foto, predefinito Curve di livello
 Usato solo quando la Dissolvenza a tempo è disattivata: stabilisce la vista fissa.
-- Isoipse: solo la mappa delle curve di livello.
+- Curve di livello: solo la mappa a curve di livello.
 - Da 1% a 50% entrambe: la fotografia compare gradualmente sotto le curve, finché al 50% entrambe sono a piena intensità.
 - Da 51% a 99% entrambe: le curve svaniscono sopra la fotografia.
 - Foto: solo la fotografia.
@@ -104,10 +104,10 @@ Con la Dissolvenza a tempo attiva: quanto dura ogni dissolvenza.
 Un ciclo completo, dalle curve alla fotografia e ritorno, dura due volte la pausa più due volte la dissolvenza: 100 secondi con i valori predefiniti.
 
 ## Passaggi del lander | attivo o disattivo, predefinito attivo
-Ogni tanto un lander lunare passa sotto di te: attraversa lo schermo in senso contrario al suolo. Cambia con la vista: renderizzato per intero mentre si vedono le fotografie, come disegno tecnico mentre si vedono le isoipse, con una dissolvenza tra i due insieme alla mappa. Sopra le fotografie ruota, si inclina e si sposta in modo un po' diverso ogni volta, con i propulsori di assetto che sparano brevi impulsi per avviare e fermare ogni manovra. A ogni passaggio scende anche su un'orbita più bassa come un vero veicolo spaziale: si gira con il motore principale in avanti e lo accende contro il suo moto, verso l'alto dello schermo, scende molto verso la superficie (fino a un terzo delle sue dimensioni), lo riaccende nella stessa posizione per stabilizzarsi sull'orbita bassa e poi si raddrizza.
+Ogni tanto un lander lunare passa sotto di te: attraversa lo schermo in senso contrario al suolo. Cambia con la vista: renderizzato per intero mentre si vedono le fotografie, come disegno tecnico mentre si vedono le curve di livello, con una dissolvenza tra i due insieme alla mappa. Sopra le fotografie ruota, si inclina e si sposta in modo un po' diverso ogni volta, con i propulsori di assetto che si accendono a brevi impulsi per avviare e fermare ogni manovra. A ogni passaggio scende anche su un'orbita più bassa come un vero veicolo spaziale: si gira con il motore principale in avanti e lo accende contro il suo moto, verso l'alto dello schermo, scende molto verso la superficie (rimpicciolendo fino a un terzo delle sue dimensioni), lo riaccende nella stessa posizione per stabilizzarsi sull'orbita bassa e poi si raddrizza.
 
 ## Lander ogni | da 1 a 20 minuti, predefinito 3
-Ogni quanto passa il lander: il tempo tra l'inizio di un passaggio e l'inizio del successivo. Ogni passaggio dura circa 50 secondi; con la dissolvenza a tempo attiva, ognuno è sincronizzato per passare mentre si vedono le fotografie, quindi il primo arriva dopo circa 45 secondi.
+Ogni quanto passa il lander: il tempo tra l'inizio di un passaggio e l'inizio del successivo. Ogni passaggio dura circa 50 secondi; con la Dissolvenza a tempo attiva, ognuno è sincronizzato per passare mentre si vedono le fotografie, quindi il primo arriva dopo circa 45 secondi.
 
 ## I pulsanti
 - Predefiniti: riporta ogni controllo al valore predefinito. Nulla viene salvato finché non premi OK.
@@ -253,7 +253,7 @@ Storm.label.Volume = Volume
 
 Storm.help <<<
 # Storm: a cosa serve ogni impostazione
-Il salvaschermo mostra un temporale notturno: pioggia che cade in profondità, spinta da raffiche di vento, e fulmini che illuminano le nuvole, sincronizzati con i tuoni di un vero temporale.
+Il salvaschermo mostra un temporale notturno: pioggia che cade a diverse profondità, spinta da raffiche di vento, e fulmini che illuminano le nuvole, sincronizzati con i tuoni di un vero temporale.
 
 ## Pioggia | da 10% a 300%, predefinito 100%
 Quante gocce di pioggia cadono nel momento più intenso del temporale.
@@ -269,7 +269,7 @@ Ogni quanto cade un fulmine: circa ogni sei secondi al 100%, nel momento più in
 - Disattivo: il temporale resta sempre alla massima intensità.
 
 ## Lampi attenuati | attivo o disattivo, predefinito attivo
-- Attivo: ogni lampo è composto al massimo da due impulsi, distanti almeno un quinto di secondo e sotto metà luminosità, con almeno un secondo tra un lampo e l'altro. I lampi rapidi e intensi sono fastidiosi per chiunque e un pericolo reale per chi soffre di epilessia fotosensibile.
+- Attivo: ogni lampo è composto al massimo da due impulsi, distanti almeno un quinto di secondo e sotto la metà della luminosità, con almeno un secondo tra un lampo e l'altro. I lampi rapidi e intensi sono fastidiosi per chiunque e un pericolo reale per chi soffre di epilessia fotosensibile.
 - Disattivo: un lampo può avere fino a quattro impulsi rapidi alla massima luminosità.
 
 ## Dimensione pixel | da Auto a 6 px, predefinito Auto
@@ -313,7 +313,7 @@ GothamSkyline.label.Traffic = Treni e traffico
 
 GothamSkyline.help <<<
 # Gotham Skyline: a cosa serve ogni impostazione
-Il salvaschermo mostra una città art déco sotto un cielo notturno rosso, costruita in tre dimensioni su un porto. Cresce una torre alla volta, prima il lungomare e poi ogni fila dietro, finché cinque file si ergono una dietro l'altra; poi resta così, con l'acqua che si increspa, i dirigibili che perlustrano le strade con i loro fari e le navi che attraversano il porto, prima di svanire e lasciare il posto a una nuova città.
+Il salvaschermo mostra una città art déco sotto un cielo notturno rosso, costruita in tre dimensioni su un porto. Cresce una torre alla volta, prima il lungomare e poi ogni fila dietro, finché cinque file si ergono una dietro l'altra; poi resta così, con l'acqua che si increspa, i dirigibili che perlustrano le strade con i loro riflettori e le navi che attraversano il porto, prima di svanire e lasciare il posto a una nuova città.
 
 ## Velocità di costruzione | da 10% a 400%, predefinito 100%
 Quanto velocemente si riempie la città. Al 100% una città intera richiede circa tre minuti e mezzo.
@@ -358,7 +358,7 @@ Se la scheda grafica non funziona, il salvaschermo passa da solo al processore e
 Elimina l'effetto a gradini dai bordi inclinati. Richiede la scheda grafica: con Usa la scheda grafica disattivo non ha alcun effetto.
 
 ## Motovedetta del porto | attiva o disattiva, predefinito attiva
-Una piccola lancia della polizia, in scala, che pattuglia il porto avanti e indietro, passando il riflettore sull'acqua e sul lungomare. La luce segue l'impostazione Riflettori.
+Una piccola motovedetta della polizia, in scala, che pattuglia il porto avanti e indietro, passando il riflettore sull'acqua e sul lungomare. La luce segue l'impostazione Riflettori.
 
 ## Luna | attiva o disattiva, predefinito attiva
 Una luna piena che attraversa il cielo una volta all'ora, dietro le torri e le nuvole, riflessa nel porto.

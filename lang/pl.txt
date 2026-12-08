@@ -13,7 +13,7 @@ word.Auto = Auto
 word.Forever = Bez końca
 word.Still = Bezruch
 word.None = Brak
-word.Calm = Spokojnie
+word.Calm = Bez wiatru
 word.Mute = Wyciszone
 word.Never = Nigdy
 
@@ -32,7 +32,7 @@ LunarOrbit.label.Zoom = Zoom (km na punkt)
 LunarOrbit.label.Direction = Ruch terenu
 LunarOrbit.label.Brightness = Jasność
 LunarOrbit.label.PhotoMix = Udział zdjęć
-LunarOrbit.label.Crossfade = Auto-przenikanie
+LunarOrbit.label.Crossfade = Automatyczne przenikanie
 LunarOrbit.label.HoldSeconds = Czas widoku
 LunarOrbit.label.FadeSeconds = Czas przenikania
 LunarOrbit.label.Lander = Przeloty lądownika
@@ -85,29 +85,29 @@ Obejmuje obszar od 70 stopni szerokości północnej do 70 stopni południowej i
 Jak wyraźne są linie: poziomice, jednolity odcień tam, gdzie się zagęszczają, oraz siatka. Nie zmienia zdjęć, lekkiego rozjaśnienia wyżej położonego terenu ani ciemnego tła.
 
 ## Udział zdjęć | od Kontury do Zdjęcie, domyślnie Kontury
-Używany tylko wtedy, gdy Auto-przenikanie jest wyłączone: ustala widok, który pozostaje na ekranie.
+Używany tylko wtedy, gdy Automatyczne przenikanie jest wyłączone: ustala widok, który pozostaje na ekranie.
 - Kontury: sama mapa poziomic.
 - Od 1% do 50% razem: zdjęcie pojawia się pod poziomicami, aż przy 50% oba są w pełni widoczne.
 - Od 51% do 99% razem: poziomice stopniowo znikają nad zdjęciem.
 - Zdjęcie: samo zdjęcie.
 Siatka pozostaje przy każdym ustawieniu.
 
-## Auto-przenikanie | włączone lub wyłączone, domyślnie włączone
-- Włączone: widok zmienia się sam, w kółko. Najpierw widać kontury, potem obraz przechodzi w zdjęcie, zdjęcie zostaje na chwilę, po czym obraz wraca do konturów. Wszystkie monitory przenikają w tej samej chwili, a Udział zdjęć nie jest używany.
+## Automatyczne przenikanie | włączone lub wyłączone, domyślnie włączone
+- Włączone: widok zmienia się sam, w kółko. Najpierw widać kontury, potem obraz przechodzi w zdjęcie, zdjęcie zostaje na chwilę, po czym obraz wraca do konturów. Na wszystkich monitorach przenikanie następuje w tej samej chwili, a Udział zdjęć nie jest używany.
 - Wyłączone: widok pozostaje taki, jak ustawia go Udział zdjęć.
 
 ## Czas widoku | od 2 do 120 sekund, domyślnie 40
-Przy włączonym Auto-przenikaniu: jak długo każdy widok pozostaje na ekranie przed kolejnym przenikaniem.
+Przy włączonym Automatycznym przenikaniu: jak długo każdy widok pozostaje na ekranie przed kolejnym przenikaniem.
 
 ## Czas przenikania | od 1 do 40 sekund, domyślnie 10
-Przy włączonym Auto-przenikaniu: jak długo trwa każde przenikanie.
+Przy włączonym Automatycznym przenikaniu: jak długo trwa każde przenikanie.
 Pełny cykl, od konturów do zdjęcia i z powrotem, trwa dwa razy Czas widoku plus dwa razy Czas przenikania: 100 sekund przy ustawieniach domyślnych.
 
 ## Przeloty lądownika | włączone lub wyłączone, domyślnie włączone
-Od czasu do czasu pod tobą przelatuje lądownik księżycowy: przecina ekran w kierunku przeciwnym do ruchu terenu. Zmienia się razem z widokiem: w pełni wyrenderowany, gdy widać zdjęcia, jako rysunek techniczny, gdy widać poziomice, z przenikaniem między nimi razem z mapą. Nad zdjęciami obraca się, przechyla i przesuwa za każdym razem trochę inaczej, a jego silniczki orientacji odpalają krótkimi impulsami, by zacząć i zakończyć każdy manewr. Przy każdym przelocie przechodzi też na niższą orbitę jak prawdziwy statek kosmiczny: obraca się silnikiem głównym do przodu i odpala go przeciwnie do ruchu, w górę ekranu, opada daleko ku powierzchni (malejąc nawet do jednej trzeciej rozmiaru), odpala silnik jeszcze raz w tym samym położeniu, by ustabilizować się na niższej orbicie, a potem się prostuje.
+Od czasu do czasu pod tobą przelatuje lądownik księżycowy: przecina ekran w kierunku przeciwnym do ruchu terenu. Zmienia się razem z widokiem: w pełni wyrenderowany, gdy widać zdjęcia, jako rysunek techniczny, gdy widać poziomice, z przenikaniem między nimi razem z mapą. Nad zdjęciami obraca się, przechyla i przesuwa za każdym razem trochę inaczej, a jego silniczki orientacji pracują krótkimi impulsami, by zacząć i zakończyć każdy manewr. Przy każdym przelocie przechodzi też na niższą orbitę jak prawdziwy statek kosmiczny: obraca się silnikiem głównym do przodu i odpala go przeciwnie do ruchu, w górę ekranu, opada daleko ku powierzchni (malejąc nawet do jednej trzeciej rozmiaru), odpala silnik jeszcze raz w tym samym położeniu, by ustabilizować się na niższej orbicie, a potem się prostuje.
 
 ## Lądownik co | od 1 do 20 minut, domyślnie 3
-Jak często pojawia się lądownik: czas od początku jednego przelotu do początku następnego. Każdy przelot trwa około 50 sekund; przy włączonym przenikaniu czasowym każdy jest zgrany tak, by przelatywał, gdy widać zdjęcia, więc pierwszy pojawia się po około 45 sekundach.
+Jak często pojawia się lądownik: czas od początku jednego przelotu do początku następnego. Każdy przelot trwa około 50 sekund; przy włączonym Automatycznym przenikaniu każdy jest zgrany tak, by przelatywał, gdy widać zdjęcia, więc pierwszy pojawia się po około 45 sekundach.
 
 ## Przyciski
 - Domyślne: przywraca wszystkie kontrolki do wartości domyślnych. Nic nie zostanie zapisane, dopóki nie naciśniesz OK.
@@ -174,7 +174,7 @@ Ile pikseli ekranu zajmuje każdy rysowany piksel. Większy wygląda bardziej ka
 - Auto: 2 na ekranie 1080p, 4 na ekranie 4K.
 
 ## Nowe miasto co | od Nigdy do 60 minut, domyślnie 20
-Jak długo miasto pozostaje na ekranie, zanim zniknie i powstanie nowa panorama. Nigdy zostawia wciąż to samo miasto.
+Jak długo miasto pozostaje na ekranie, zanim zniknie i powstanie nowa panorama. Nigdy oznacza, że miasto się nie zmienia.
 
 ## Dźwięk miasta | włączony lub wyłączony, domyślnie wyłączony
 Odtwarza w kółko pięciominutowe nagranie nocnego miasta, dopóki działa wygaszacz: ruch uliczny i odległy szum Brooklynu, a od czasu do czasu daleka syrena policyjna. Na początku jest wyłączony, żeby wygaszacz nigdy nikogo nie zaskoczył hałasem. Nigdy nie gra w małym podglądzie w oknie Ustawienia wygaszacza ekranu.
@@ -253,13 +253,13 @@ Storm.label.Volume = Głośność
 
 Storm.help <<<
 # Storm: co robi każde ustawienie
-Wygaszacz pokazuje nocną burzę: deszcz padający w głąb obrazu, niesiony porywami wiatru, i błyskawice rozświetlające chmury, zgrane z grzmotami prawdziwej burzy.
+Wygaszacz pokazuje nocną burzę: deszcz padający na wielu planach, w głębi obrazu, niesiony porywami wiatru, i błyskawice rozświetlające chmury, zgrane z grzmotami prawdziwej burzy.
 
 ## Deszcz | od 10% do 300%, domyślnie 100%
 Ile kropli deszczu spada w szczytowym momencie burzy.
 
-## Wiatr | od Spokojnie do 300%, domyślnie 100%
-Jak bardzo ukośnie pada deszcz i jak silne są porywy wiatru. Spokojnie sprawia, że deszcz pada prosto w dół.
+## Wiatr | od Bez wiatru do 300%, domyślnie 100%
+Jak bardzo ukośnie pada deszcz i jak silne są porywy wiatru. Ustawienie Bez wiatru sprawia, że deszcz pada prosto w dół.
 
 ## Błyskawice | od Brak do 300%, domyślnie 100%
 Jak często uderzają pioruny: przy 100% mniej więcej co sześć sekund, w szczytowym momencie burzy. Brak wyłącza błyskawice.
