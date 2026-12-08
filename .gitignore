@@ -20,3 +20,6 @@ Thumbs.db
 # kept in the repository.
 docs/screenshots/
 docs/video/
+
+# The built installer (scripts/make-installer.ps1).
+installer/Output/

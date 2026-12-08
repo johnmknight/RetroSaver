@@ -83,11 +83,31 @@ This produces both `.scr` files in `dist\`.
 
 ## Install
 
+**With the installer:** run `RetroSaver-Setup-<version>.exe` (from the
+repository's Releases, or built as below). It asks for administrator rights,
+installs all five screensavers so they appear in Screen Saver Settings, puts
+their data and audio in `C:\ProgramData\RetroSaver`, and can set Lunar Orbit
+as your screensaver. Uninstall it from Settings > Apps like any program; that
+removes everything it installed. It is not code-signed yet, so Windows
+SmartScreen may warn before running it ("More info", then "Run anyway").
+
+To build the installer (needs [Inno Setup 6](https://jrsoftware.org/isinfo.php),
+`winget install JRSoftware.InnoSetup`):
+
+```powershell
+powershell -File scripts\make-installer.ps1
+```
+
+It builds the screensavers, then writes
+`installer\Output\RetroSaver-Setup-<version>.exe` from `installer\RetroSaver.iss`.
+
+**From a build, without the installer** (for development):
+
 ```powershell
 powershell -File scripts\install.ps1 -System -Saver skyline
 ```
 
-Copies both `.scr` files into `C:\Windows\System32` (Windows shows a UAC
+Copies the `.scr` files into `C:\Windows\System32` (Windows shows a UAC
 prompt), puts the audio in `C:\ProgramData\RetroSaver`, then selects the one
 named and opens Screen Saver Settings so you can set the wait time.
 
@@ -736,6 +756,7 @@ scripts/
   test-languages.ps1  Lunar Orbit's dialog, Help page and notes in every language
   make-lunar-strip.py  NASA's originals -> the elevation and photo strips
 docs/screenshots/   output of capture.ps1 and the test scripts (ignored by git)
+installer/          the Windows installer (RetroSaver.iss; built by scripts/make-installer.ps1)
 static/             the earlier browser prototype of the skyline (see below)
 ```
 
