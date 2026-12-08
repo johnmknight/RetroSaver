@@ -88,7 +88,7 @@ repository's Releases, or built as below). It asks for administrator rights,
 installs all five screensavers so they appear in Screen Saver Settings, puts
 their data and audio in `C:\ProgramData\RetroSaver`, and can set Lunar Orbit
 as your screensaver. Uninstall it from Settings > Apps like any program; that
-removes everything it installed. It is not code-signed yet, so Windows
+removes everything it installed. It is not code-signed, so Windows
 SmartScreen may warn before running it ("More info", then "Run anyway").
 
 To build the installer (needs [Inno Setup 6](https://jrsoftware.org/isinfo.php),
