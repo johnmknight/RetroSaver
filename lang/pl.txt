@@ -6,6 +6,7 @@ unit.percent = {n}%
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
+unit.per_minute = {n} / min
 word.On = Włączone
 word.Off = Wyłączone
 word.Auto = Auto
@@ -128,4 +129,254 @@ Każda wysokość i każde zdjęcie w tym wygaszaczu zostały zmierzone z orbity
 - Wysokości: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), siatkowy zbiór danych LDEM_16. NASA / GSFC / LOLA Science Team.
 - Zdjęcia: NASA Lunar Reconnaissance Orbiter Camera (LROC), globalna mozaika Wide Angle Camera. NASA / GSFC / Arizona State University.
 - Lądownik: model autorstwa Johna M. Knighta.
+>>>
+
+# ---- Skyline --------------------------------------------------------------------
+Skyline.label.Speed = Prędkość
+Skyline.label.BuildingHeight = Wysokość budynków
+Skyline.label.Buildings = Budynki
+Skyline.label.Lights = Światła w oknach
+Skyline.label.Stars = Gwiazdy
+Skyline.label.ShootingStars = Spadające gwiazdy
+Skyline.label.Flasher = Światło na dachu
+Skyline.label.PixelSize = Rozmiar piksela
+Skyline.label.NewCityMinutes = Nowe miasto co
+Skyline.label.Sound = Dźwięk miasta
+Skyline.label.Volume = Głośność
+
+Skyline.help <<<
+# Skyline: co robi każde ustawienie
+Wygaszacz pokazuje panoramę miasta nocą, narysowaną dużymi, kwadratowymi pikselami: budynki jeden po drugim wyrastają z ciemności, okna zapalają się po kilka naraz, nad nimi pojawiają się gwiazdy, a co jakiś czas niebo przecina spadająca gwiazda. Po pewnym czasie miasto znika, a na jego miejscu powstaje nowe.
+
+## Prędkość | od 10% do 300%, domyślnie 100%
+Jak szybko powstaje obraz. Przy 100% miasto wyłania się z ciemności w około trzy minuty. Nie zmienia tego, jak gęste miasto będzie na końcu.
+
+## Wysokość budynków | od 10% do 90%, domyślnie 35%
+Największa możliwa wysokość budynku, jako część wysokości ekranu.
+
+## Budynki | od 10 do 300, domyślnie 70
+Ile budynków stoi wzdłuż panoramy na każde 1920 komórek szerokości obrazu: więcej oznacza gęstszą zabudowę.
+
+## Światła w oknach | od Brak do 300%, domyślnie 100%
+Ile okien będzie w końcu oświetlonych. Brak zostawia miasto w ciemności.
+
+## Gwiazdy | od Brak do 300%, domyślnie 100%
+Jak bardzo niebo zapełni się gwiazdami. Brak zostawia je puste.
+
+## Spadające gwiazdy | od Brak do 20 na minutę, domyślnie 5
+Ile spadających gwiazd przecina niebo średnio w ciągu minuty.
+
+## Światło na dachu | włączone lub wyłączone, domyślnie włączone
+Migające czerwone światło na szczycie najwyższego budynku.
+
+## Rozmiar piksela | od Auto do 8 px, domyślnie Auto
+Ile pikseli ekranu zajmuje każdy rysowany piksel. Większy wygląda bardziej kanciasto i staroświecko.
+- Auto: 2 na ekranie 1080p, 4 na ekranie 4K.
+
+## Nowe miasto co | od Nigdy do 60 minut, domyślnie 20
+Jak długo miasto pozostaje na ekranie, zanim zniknie i powstanie nowa panorama. Nigdy zostawia wciąż to samo miasto.
+
+## Dźwięk miasta | włączony lub wyłączony, domyślnie wyłączony
+Odtwarza w kółko pięciominutowe nagranie nocnego miasta, dopóki działa wygaszacz: ruch uliczny i odległy szum Brooklynu, a od czasu do czasu daleka syrena policyjna. Na początku jest wyłączony, żeby wygaszacz nigdy nikogo nie zaskoczył hałasem. Nigdy nie gra w małym podglądzie w oknie Ustawienia wygaszacza ekranu.
+
+## Głośność | od Wyciszone do 100%, domyślnie 40%
+Jak głośny jest dźwięk miasta.
+
+## Przyciski
+- Domyślne: przywraca wszystkie kontrolki do wartości domyślnych. Nic nie zostanie zapisane, dopóki nie naciśniesz OK.
+- OK: zapisuje ustawienia. Zostaną użyte przy następnym uruchomieniu wygaszacza.
+- Anuluj: zamyka okno bez zapisywania.
+
+## Źródła
+- Dźwięk miasta: nocne nagranie z dachu na Brooklynie autorstwa SpliceSound oraz odległa syrena policyjna autorstwa kyles, oba z Freesound, do swobodnego użytku przez każdego (CC0).
+>>>
+
+# ---- Flying Orions ---------------------------------------------------------------
+FlyingOrions.label.Count = Statki
+FlyingOrions.label.Speed = Prędkość
+FlyingOrions.label.Folding = Składanie paneli
+FlyingOrions.label.Stars = Gwiazdy
+FlyingOrions.label.PixelSize = Rozmiar piksela
+FlyingOrions.label.Avoidance = Unikanie zderzeń
+FlyingOrions.label.ThrusterSound = Dźwięk silniczków
+FlyingOrions.label.Volume = Głośność
+
+FlyingOrions.help <<<
+# Flying Orions: co robi każde ustawienie
+Wygaszacz pokazuje niebo pełne statków kosmicznych przelatujących na tle gwiazd, narysowanych w stylu pixel art. Co jakiś czas każdy z nich składa panele słoneczne i znów je rozkłada, a statek, który miałby zderzyć się z innym, usuwa mu się z drogi, odpalając silniczki.
+
+## Statki | od 1 do 40, domyślnie 10
+Ile statków leci na każdym monitorze.
+
+## Prędkość | od 25% do 300%, domyślnie 100%
+Jak szybko lecą. Każdy statek ma własną prędkość z pewnego zakresu, więc szybsze wyprzedzają wolniejsze.
+
+## Składanie paneli | od Wyłączone do 300%, domyślnie 100%
+Jak często panele słoneczne składają się i znów rozkładają: przy 100% mniej więcej co siedem sekund. Wyłączone zostawia je stale rozłożone.
+
+## Gwiazdy | od Brak do 300%, domyślnie 100%
+Ile gwiazd widać w tle. Brak zostawia czarne niebo.
+
+## Rozmiar piksela | od Auto do 6 px, domyślnie Auto
+Ile pikseli ekranu zajmuje każdy piksel statku.
+- Auto: 1 na ekranie 1080p, 2 na ekranie 1440p lub 4K.
+
+## Unikanie zderzeń | włączone lub wyłączone, domyślnie włączone
+- Włączone: statek, który miałby wpaść na inny, składa panele, odsuwa się w bok krótkim odpaleniem silniczków i rozkłada je ponownie na nowym torze.
+- Wyłączone: statki przelatują przez siebie nawzajem.
+
+## Dźwięk silniczków | włączony lub wyłączony, domyślnie włączony
+Krótki syk przy każdym odpaleniu silniczków: dwa przy każdym uniku, jeden na rozpoczęcie ruchu i jeden na zatrzymanie. Nigdy nie gra w małym podglądzie w oknie Ustawienia wygaszacza ekranu.
+
+## Głośność | od Wyciszone do 100%, domyślnie 40%
+Jak głośny jest dźwięk silniczków.
+
+## Przyciski
+- Domyślne: przywraca wszystkie kontrolki do wartości domyślnych. Nic nie zostanie zapisane, dopóki nie naciśniesz OK.
+- OK: zapisuje ustawienia. Zostaną użyte przy następnym uruchomieniu wygaszacza.
+- Anuluj: zamyka okno bez zapisywania.
+
+## Źródła
+- Statki: narysowane dla tego wygaszacza; projekt jest inspirowany statkiem kosmicznym Orion NASA.
+- Dźwięk silniczków: stworzony dla tego wygaszacza z odpowiednio ukształtowanego szumu.
+>>>
+
+# ---- Storm -------------------------------------------------------------------------
+Storm.label.Rain = Deszcz
+Storm.label.Wind = Wiatr
+Storm.label.Lightning = Błyskawice
+Storm.label.StormArc = Burza narasta i cichnie
+Storm.label.GentleFlashes = Łagodne błyski
+Storm.label.PixelSize = Rozmiar piksela
+Storm.label.Sound = Dźwięk burzy
+Storm.label.Volume = Głośność
+
+Storm.help <<<
+# Storm: co robi każde ustawienie
+Wygaszacz pokazuje nocną burzę: deszcz padający w głąb obrazu, niesiony porywami wiatru, i błyskawice rozświetlające chmury, zgrane z grzmotami prawdziwej burzy.
+
+## Deszcz | od 10% do 300%, domyślnie 100%
+Ile kropli deszczu spada w szczytowym momencie burzy.
+
+## Wiatr | od Spokojnie do 300%, domyślnie 100%
+Jak bardzo ukośnie pada deszcz i jak silne są porywy wiatru. Spokojnie sprawia, że deszcz pada prosto w dół.
+
+## Błyskawice | od Brak do 300%, domyślnie 100%
+Jak często uderzają pioruny: przy 100% mniej więcej co sześć sekund, w szczytowym momencie burzy. Brak wyłącza błyskawice.
+
+## Burza narasta i cichnie | włączona lub wyłączona, domyślnie włączona
+- Włączona: deszcz, porywy wiatru i błyskawice razem narastają i słabną w ciągu około pięciu minut, jak przechodząca prawdziwa burza.
+- Wyłączona: burza cały czas trwa z pełną siłą.
+
+## Łagodne błyski | włączone lub wyłączone, domyślnie włączone
+- Włączone: każdy błysk to najwyżej dwa impulsy, oddalone od siebie o co najmniej jedną piątą sekundy i o jasności poniżej połowy, a między błyskami mija co najmniej sekunda. Szybkie, jasne miganie jest nieprzyjemne dla każdego, a dla osób z padaczką fotogenną stanowi realne zagrożenie.
+- Wyłączone: błysk może składać się z nawet czterech szybkich impulsów o pełnej jasności.
+
+## Rozmiar piksela | od Auto do 6 px, domyślnie Auto
+Ile pikseli ekranu zajmuje każdy rysowany piksel.
+- Auto: 2 na ekranie 1080p lub 1440p, 4 na ekranie 4K.
+
+## Dźwięk burzy | włączony lub wyłączony, domyślnie włączony
+Odtwarza 17-minutowe nagranie prawdziwej burzy i zgrywa błyskawice z jej grzmotami. Nigdy nie gra w małym podglądzie w oknie Ustawienia wygaszacza ekranu.
+
+## Głośność | od Wyciszone do 100%, domyślnie 40%
+Jak głośny jest dźwięk burzy.
+
+## Przyciski
+- Domyślne: przywraca wszystkie kontrolki do wartości domyślnych. Nic nie zostanie zapisane, dopóki nie naciśniesz OK.
+- OK: zapisuje ustawienia. Zostaną użyte przy następnym uruchomieniu wygaszacza.
+- Anuluj: zamyka okno bez zapisywania.
+
+## Źródła
+- Dźwięk burzy: "Thunderstorm after hot summer day" autorstwa stephan, z Wikimedia Commons, w domenie publicznej.
+>>>
+
+# ---- Gotham Skyline --------------------------------------------------------------
+GothamSkyline.label.Speed = Prędkość budowy
+GothamSkyline.label.BuildingHeight = Wysokość budynków
+GothamSkyline.label.Buildings = Budynki
+GothamSkyline.label.Blimps = Sterowce
+GothamSkyline.label.BlimpSpeed = Prędkość sterowców
+GothamSkyline.label.Searchlights = Reflektory
+GothamSkyline.label.Flashers = Światła na dachach
+GothamSkyline.label.PixelSize = Rozmiar piksela
+GothamSkyline.label.HoldMinutes = Czas gotowego miasta
+GothamSkyline.label.Drift = Ruch chmur
+GothamSkyline.label.Smoke = Dym z kominów
+GothamSkyline.label.GraphicsCard = Użyj karty graficznej
+GothamSkyline.label.SmoothEdges = Wygładzanie krawędzi
+GothamSkyline.label.PatrolBoat = Łódź patrolowa w porcie
+GothamSkyline.label.Moon = Księżyc
+GothamSkyline.label.Fog = Mgła w porcie
+GothamSkyline.label.Ships = Transatlantyk i frachtowiec
+GothamSkyline.label.Traffic = Pociągi i ruch uliczny
+
+GothamSkyline.help <<<
+# Gotham Skyline: co robi każde ustawienie
+Wygaszacz pokazuje miasto w stylu art déco pod czerwonym nocnym niebem, zbudowane w trzech wymiarach nad portem. Rośnie wieża po wieży, najpierw nabrzeże, a potem każdy kolejny rząd za nim, aż pięć rzędów stanie jeden za drugim; wtedy przez jakiś czas pozostaje bez zmian, z falującą wodą, sterowcami przeszukującymi ulice reflektorami i statkami przepływającymi przez port, po czym znika i zaczyna się nowe miasto.
+
+## Prędkość budowy | od 10% do 400%, domyślnie 100%
+Jak szybko miasto się zapełnia. Przy 100% całe miasto powstaje w około trzy i pół minuty.
+
+## Wysokość budynków | od 40% do 120%, domyślnie 100%
+Sprawia, że wszystkie wieże są wyższe lub niższe.
+
+## Budynki | od 40% do 250%, domyślnie 100%
+Jak gęsto stoją wieże w każdym rzędzie.
+
+## Sterowce | od Brak do 8, domyślnie 3
+Ile policyjnych sterowców unosi się w powietrzu. Brak je usuwa.
+
+## Prędkość sterowców | od 10% do 400%, domyślnie 100%
+Jak szybko lecą sterowce. Przy 100% przelot jednego przez cały obraz trwa od dwóch do prawie pięciu minut.
+
+## Reflektory | włączone lub wyłączone, domyślnie włączone
+Czy zapalają się reflektory sterowców i łodzi patrolowej.
+
+## Światła na dachach | włączone lub wyłączone, domyślnie włączone
+Migające czerwone światła na szczytach wyższych wież.
+
+## Rozmiar piksela | od Auto do 8 px, domyślnie Auto
+Ile pikseli ekranu zajmuje każda komórka obrazu. Większy rozmiar wygląda bardziej kanciasto i wymaga mniej pracy przy rysowaniu.
+- Auto: 1 na ekranie 1080p lub 1440p, czyli pełna szczegółowość ekranu; 2 na ekranie 4K.
+
+## Czas gotowego miasta | od Bez końca do 60 minut, domyślnie 5
+Jak długo gotowe miasto pozostaje na ekranie, zanim zniknie i zacznie się nowe. Bez końca zostawia je na stałe.
+
+## Ruch chmur | od Bezruch do 400%, domyślnie 100%
+Jak szybko chmury suną po niebie od lewej do prawej. Przy 100% chmura przemierza ekran 1080p w około pięć minut. Bezruch je zatrzymuje.
+
+## Dym z kominów | włączony lub wyłączony, domyślnie włączony
+Dym unoszący się z kominów zakładów chemicznych i odpływający w prawo.
+
+## Użyj karty graficznej | włączone lub wyłączone, domyślnie włączone
+- Włączone: niebo, wodę i dym rysuje karta graficzna (Direct3D 11).
+- Wyłączone: wszystko rysuje procesor. Obraz jest taki sam, tylko rysowanie trwa dłużej.
+Jeśli karta graficzna zawiedzie, wygaszacz sam przełączy się na procesor i zapisze przyczynę w pliku C:\ProgramData\RetroSaver\gotham-gpu.log.
+
+## Wygładzanie krawędzi | włączone lub wyłączone, domyślnie włączone
+Usuwa schodki z ukośnych krawędzi. Wymaga karty graficznej: gdy Użyj karty graficznej jest wyłączone, nic nie robi.
+
+## Łódź patrolowa w porcie | włączona lub wyłączona, domyślnie włączona
+Mała policyjna motorówka, w odpowiedniej skali, która patroluje port tam i z powrotem, omiatając reflektorem wodę i nabrzeże. Jej światło zależy od ustawienia Reflektory.
+
+## Księżyc | włączony lub wyłączony, domyślnie włączony
+Księżyc w pełni, który raz na godzinę przechodzi przez niebo za wieżami i chmurami, odbijając się w wodzie portu.
+
+## Mgła w porcie | włączona lub wyłączona, domyślnie włączona
+Niskie pasma mgły dryfujące wzdłuż nabrzeża i spowijające podnóża budynków oraz warstwa mgły nad portem i w górę rzeki, gęstsza przy brzegu. Wymaga karty graficznej.
+
+## Transatlantyk i frachtowiec | włączone lub wyłączone, domyślnie włączone
+Transatlantyk z lat 30. XX wieku i statek towarowy, w odpowiedniej skali, które od czasu do czasu powoli przepływają przez port. Frachtowiec cumuje przy nabrzeżu, gdy jest dla niego miejsce.
+
+## Pociągi i ruch uliczny | włączone lub wyłączone, domyślnie włączone
+Pociągi na kolei nadziemnej i samochody na estakadzie. Same wiadukty są zawsze budowane.
+
+## Przyciski
+- Domyślne: przywraca wszystkie kontrolki do wartości domyślnych. Nic nie zostanie zapisane, dopóki nie naciśniesz OK.
+- OK: zapisuje ustawienia. Zostaną użyte przy następnym uruchomieniu wygaszacza.
+- Anuluj: zamyka okno bez zapisywania.
+
+## O wygaszaczu
+Gotham Skyline to hołd dla stylu miejskich teł z filmów animowanych z lat 90. XX wieku. Każdy budynek, most i chmurę tworzy sam wygaszacz. Nie jest powiązany z DC Comics ani Warner Bros., ani przez nie wspierany.
 >>>

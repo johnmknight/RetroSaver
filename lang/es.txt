@@ -6,6 +6,7 @@ unit.percent = {n} %
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
+unit.per_minute = {n} por min
 word.On = Sí
 word.Off = No
 word.Auto = Auto
@@ -128,4 +129,254 @@ Cada altura y cada fotografía de este protector de pantalla se midieron desde l
 - Alturas: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), registro de datos en cuadrícula LDEM_16. NASA / GSFC / LOLA Science Team.
 - Fotografías: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaico global de la Wide Angle Camera. NASA / GSFC / Arizona State University.
 - Módulo de aterrizaje: modelo de John M. Knight.
+>>>
+
+# ---- Skyline --------------------------------------------------------------------
+Skyline.label.Speed = Velocidad
+Skyline.label.BuildingHeight = Altura de los edificios
+Skyline.label.Buildings = Edificios
+Skyline.label.Lights = Luces de ventanas
+Skyline.label.Stars = Estrellas
+Skyline.label.ShootingStars = Estrellas fugaces
+Skyline.label.Flasher = Baliza en la azotea
+Skyline.label.PixelSize = Tamaño de píxel
+Skyline.label.NewCityMinutes = Ciudad nueva cada
+Skyline.label.Sound = Sonido de ciudad
+Skyline.label.Volume = Volumen
+
+Skyline.help <<<
+# Skyline: qué hace cada opción
+El protector de pantalla muestra el perfil de una ciudad de noche, dibujado con grandes píxeles cuadrados: los edificios surgen uno a uno de la oscuridad, sus ventanas se encienden unas pocas cada vez, las estrellas aparecen sobre ellos y de vez en cuando una estrella fugaz cruza el cielo. Al cabo de un rato la ciudad se desvanece y se levanta una nueva.
+
+## Velocidad | 10 % a 300 %, predeterminado 100 %
+Qué tan rápido se forma la escena. Al 100 % una ciudad tarda unos tres minutos en surgir de la oscuridad. No cambia lo llena que acaba quedando la ciudad.
+
+## Altura de los edificios | 10 % a 90 %, predeterminado 35 %
+La altura máxima que puede tener un edificio, como proporción de la altura de la pantalla.
+
+## Edificios | 10 a 300, predeterminado 70
+Cuántos edificios se alzan a lo largo del horizonte por cada 1920 celdas de ancho de la imagen: con más, la ciudad es más densa.
+
+## Luces de ventanas | Ninguno a 300 %, predeterminado 100 %
+Cuántas ventanas acaban encendidas. Con Ninguno, la ciudad queda a oscuras.
+
+## Estrellas | Ninguno a 300 %, predeterminado 100 %
+Lo lleno de estrellas que acaba quedando el cielo. Con Ninguno, queda vacío.
+
+## Estrellas fugaces | Ninguno a 20 por minuto, predeterminado 5
+Cuántas estrellas fugaces cruzan el cielo cada minuto, en promedio.
+
+## Baliza en la azotea | activada o desactivada, predeterminado activada
+Una luz roja intermitente en lo alto del edificio más alto.
+
+## Tamaño de píxel | Auto a 8 px, predeterminado Auto
+Cuántos píxeles de la pantalla ocupa cada píxel dibujado. Cuanto más grande, más cuadriculado y más retro se ve.
+- Auto: 2 en una pantalla 1080p, 4 en una pantalla 4K.
+
+## Ciudad nueva cada | Nunca a 60 minutos, predeterminado 20
+Cuánto tiempo se queda una ciudad antes de desvanecerse y dar paso a un nuevo horizonte. Con Nunca se mantiene siempre la misma ciudad.
+
+## Sonido de ciudad | activado o desactivado, predeterminado desactivado
+Reproduce una y otra vez una grabación de cinco minutos de la ciudad de noche mientras el protector de pantalla está en marcha: el tráfico y el rumor lejano de Brooklyn, con una sirena de policía a lo lejos de vez en cuando. Viene desactivado de inicio, para que un protector de pantalla nunca sorprenda a nadie con ruido. Nunca suena en la pequeña vista previa de Configuración del protector de pantalla.
+
+## Volumen | Silencio a 100 %, predeterminado 40 %
+El volumen del sonido de la ciudad.
+
+## Los botones
+- Predeterminados: devuelve cada control a su valor predeterminado. No se guarda nada hasta que presiones Aceptar.
+- Aceptar: guarda la configuración. Se usará la próxima vez que se inicie el protector de pantalla.
+- Cancelar: cierra sin guardar.
+
+## Créditos
+- Sonido de ciudad: una grabación nocturna desde una azotea de Brooklyn, de SpliceSound, y una sirena de policía lejana, de kyles, ambas de Freesound y de uso libre para cualquiera (CC0).
+>>>
+
+# ---- Flying Orions ---------------------------------------------------------------
+FlyingOrions.label.Count = Naves
+FlyingOrions.label.Speed = Velocidad
+FlyingOrions.label.Folding = Plegado de paneles
+FlyingOrions.label.Stars = Estrellas
+FlyingOrions.label.PixelSize = Tamaño de píxel
+FlyingOrions.label.Avoidance = Esquivarse entre sí
+FlyingOrions.label.ThrusterSound = Sonido de propulsores
+FlyingOrions.label.Volume = Volumen
+
+FlyingOrions.help <<<
+# Flying Orions: qué hace cada opción
+El protector de pantalla muestra un cielo lleno de naves espaciales que pasan volando sobre un fondo de estrellas, dibujadas en pixel art. De vez en cuando cada una pliega sus paneles solares y los vuelve a abrir, y una nave a punto de chocar con otra se aparta de su camino con sus propulsores.
+
+## Naves | 1 a 40, predeterminado 10
+Cuántas naves espaciales vuelan en cada monitor.
+
+## Velocidad | 25 % a 300 %, predeterminado 100 %
+Qué tan rápido vuelan. Cada nave tiene su propia velocidad dentro de un margen, así que las más rápidas adelantan a las más lentas.
+
+## Plegado de paneles | No a 300 %, predeterminado 100 %
+Cada cuánto se pliegan y se vuelven a abrir los paneles solares: más o menos cada siete segundos al 100 %. Con No, se quedan abiertos.
+
+## Estrellas | Ninguno a 300 %, predeterminado 100 %
+Cuántas estrellas hay en el fondo. Con Ninguno, el cielo queda negro.
+
+## Tamaño de píxel | Auto a 6 px, predeterminado Auto
+Cuántos píxeles de la pantalla ocupa cada píxel de las naves.
+- Auto: 1 en una pantalla 1080p, 2 en una pantalla 1440p o 4K.
+
+## Esquivarse entre sí | activado o desactivado, predeterminado activado
+- Activado: una nave a punto de chocar con otra pliega sus paneles, se aparta con un impulso de sus propulsores y los vuelve a abrir en su nuevo carril.
+- Desactivado: se atraviesan unas a otras.
+
+## Sonido de propulsores | activado o desactivado, predeterminado activado
+Un breve siseo por cada encendido de los propulsores: dos por cada maniobra para apartarse, uno para empezar a moverse y otro para detenerse. Nunca suena en la pequeña vista previa de Configuración del protector de pantalla.
+
+## Volumen | Silencio a 100 %, predeterminado 40 %
+El volumen del sonido de los propulsores.
+
+## Los botones
+- Predeterminados: devuelve cada control a su valor predeterminado. No se guarda nada hasta que presiones Aceptar.
+- Aceptar: guarda la configuración. Se usará la próxima vez que se inicie el protector de pantalla.
+- Cancelar: cierra sin guardar.
+
+## Créditos
+- Naves: dibujadas para este protector de pantalla; el diseño está inspirado en la nave Orion de la NASA.
+- Sonido de propulsores: creado para este protector de pantalla a partir de ruido modelado.
+>>>
+
+# ---- Storm -------------------------------------------------------------------------
+Storm.label.Rain = Lluvia
+Storm.label.Wind = Viento
+Storm.label.Lightning = Relámpagos
+Storm.label.StormArc = La tormenta crece y amaina
+Storm.label.GentleFlashes = Destellos suaves
+Storm.label.PixelSize = Tamaño de píxel
+Storm.label.Sound = Sonido de tormenta
+Storm.label.Volume = Volumen
+
+Storm.help <<<
+# Storm: qué hace cada opción
+El protector de pantalla muestra una tormenta de noche: lluvia que cae en profundidad, empujada por ráfagas de viento, y relámpagos que iluminan las nubes, sincronizados con los truenos de una tormenta real.
+
+## Lluvia | 10 % a 300 %, predeterminado 100 %
+Cuántas gotas de lluvia caen en el momento más intenso de la tormenta.
+
+## Viento | Tranquilo a 300 %, predeterminado 100 %
+Cuánto se inclina la lluvia y con qué fuerza sopla el viento en ráfagas. Con Tranquilo, la lluvia cae en vertical.
+
+## Relámpagos | Ninguno a 300 %, predeterminado 100 %
+Cada cuánto cae un relámpago: más o menos cada seis segundos al 100 %, en el momento más intenso de la tormenta. Con Ninguno, no hay relámpagos.
+
+## La tormenta crece y amaina | activado o desactivado, predeterminado activado
+- Activado: la lluvia, las ráfagas y los relámpagos crecen y amainan a la vez a lo largo de unos cinco minutos, como una tormenta real que pasa.
+- Desactivado: la tormenta se mantiene con toda su fuerza.
+
+## Destellos suaves | activado o desactivado, predeterminado activado
+- Activado: cada destello tiene como máximo dos pulsos, separados al menos una quinta parte de segundo y por debajo de la mitad del brillo, con al menos un segundo entre destellos. Los destellos rápidos e intensos resultan molestos para cualquiera y son un riesgo real para las personas con epilepsia fotosensible.
+- Desactivado: un destello puede tener hasta cuatro pulsos rápidos con el brillo máximo.
+
+## Tamaño de píxel | Auto a 6 px, predeterminado Auto
+Cuántos píxeles de la pantalla ocupa cada píxel dibujado.
+- Auto: 2 en una pantalla 1080p o 1440p, 4 en una pantalla 4K.
+
+## Sonido de tormenta | activado o desactivado, predeterminado activado
+Reproduce una grabación de 17 minutos de una tormenta real y sincroniza los relámpagos con sus truenos. Nunca suena en la pequeña vista previa de Configuración del protector de pantalla.
+
+## Volumen | Silencio a 100 %, predeterminado 40 %
+El volumen del sonido de la tormenta.
+
+## Los botones
+- Predeterminados: devuelve cada control a su valor predeterminado. No se guarda nada hasta que presiones Aceptar.
+- Aceptar: guarda la configuración. Se usará la próxima vez que se inicie el protector de pantalla.
+- Cancelar: cierra sin guardar.
+
+## Créditos
+- Sonido de tormenta: "Thunderstorm after hot summer day", de stephan, de Wikimedia Commons, de dominio público.
+>>>
+
+# ---- Gotham Skyline --------------------------------------------------------------
+GothamSkyline.label.Speed = Velocidad de construcción
+GothamSkyline.label.BuildingHeight = Altura de los edificios
+GothamSkyline.label.Buildings = Edificios
+GothamSkyline.label.Blimps = Dirigibles
+GothamSkyline.label.BlimpSpeed = Velocidad de los dirigibles
+GothamSkyline.label.Searchlights = Reflectores
+GothamSkyline.label.Flashers = Balizas en las azoteas
+GothamSkyline.label.PixelSize = Tamaño de píxel
+GothamSkyline.label.HoldMinutes = Mantener la ciudad terminada
+GothamSkyline.label.Drift = Movimiento de las nubes
+GothamSkyline.label.Smoke = Humo de chimeneas
+GothamSkyline.label.GraphicsCard = Usar la tarjeta gráfica
+GothamSkyline.label.SmoothEdges = Suavizar bordes
+GothamSkyline.label.PatrolBoat = Lancha patrullera del puerto
+GothamSkyline.label.Moon = Luna
+GothamSkyline.label.Fog = Niebla del puerto
+GothamSkyline.label.Ships = Transatlántico y carguero
+GothamSkyline.label.Traffic = Trenes y tráfico
+
+GothamSkyline.help <<<
+# Gotham Skyline: qué hace cada opción
+El protector de pantalla muestra una ciudad art déco bajo un cielo nocturno rojo, construida en tres dimensiones junto a un puerto. Crece torre a torre, primero el frente marítimo y después cada hilera de detrás, hasta que se alzan cinco hileras una detrás de otra; luego se queda así, con el agua ondulando, dirigibles que rastrean las calles con sus reflectores y barcos que cruzan el puerto, antes de desvanecerse para dar paso a una ciudad nueva.
+
+## Velocidad de construcción | 10 % a 400 %, predeterminado 100 %
+Qué tan rápido se completa la ciudad. Al 100 % una ciudad entera tarda unos tres minutos y medio.
+
+## Altura de los edificios | 40 % a 120 %, predeterminado 100 %
+Hace todas las torres más altas o más bajas.
+
+## Edificios | 40 % a 250 %, predeterminado 100 %
+Lo juntas que están las torres en cada hilera.
+
+## Dirigibles | Ninguno a 8, predeterminado 3
+Cuántos dirigibles de la policía hay en el aire. Con Ninguno, desaparecen.
+
+## Velocidad de los dirigibles | 10 % a 400 %, predeterminado 100 %
+Qué tan rápido vuelan los dirigibles. Al 100 % uno tarda entre dos y casi cinco minutos en cruzar la imagen.
+
+## Reflectores | activado o desactivado, predeterminado activado
+Si se encienden los reflectores de los dirigibles y el de la lancha patrullera.
+
+## Balizas en las azoteas | activada o desactivada, predeterminado activada
+Luces rojas intermitentes en lo alto de las torres más altas.
+
+## Tamaño de píxel | Auto a 8 px, predeterminado Auto
+Cuántos píxeles de la pantalla ocupa cada celda de la imagen. Un tamaño mayor se ve más cuadriculado y cuesta menos trabajo dibujarlo.
+- Auto: 1 en una pantalla 1080p o 1440p, con todo el detalle de la pantalla; 2 en una pantalla 4K.
+
+## Mantener la ciudad terminada | Siempre a 60 minutos, predeterminado 5
+Cuánto tiempo se queda una ciudad terminada antes de desvanecerse y dar paso a una nueva. Con Siempre, se queda para siempre.
+
+## Movimiento de las nubes | Fijo a 400 %, predeterminado 100 %
+Qué tan rápido se deslizan las nubes por el cielo, de izquierda a derecha. Al 100 % una nube tarda unos cinco minutos en cruzar una pantalla 1080p. Con Fijo, se detienen.
+
+## Humo de chimeneas | activado o desactivado, predeterminado activado
+Humo que sube de las chimeneas de la fábrica química y se aleja hacia la derecha.
+
+## Usar la tarjeta gráfica | activado o desactivado, predeterminado activado
+- Activado: el cielo, el agua y el humo los dibuja la tarjeta gráfica (Direct3D 11).
+- Desactivado: todo lo dibuja el procesador. La imagen es la misma, solo que tarda más en dibujarse.
+Si la tarjeta gráfica falla, el protector de pantalla pasa al procesador por sí solo y anota el motivo en C:\ProgramData\RetroSaver\gotham-gpu.log.
+
+## Suavizar bordes | activado o desactivado, predeterminado activado
+Elimina el efecto de escalera de los bordes inclinados. Necesita la tarjeta gráfica: con Usar la tarjeta gráfica desactivado, no hace nada.
+
+## Lancha patrullera del puerto | activada o desactivada, predeterminado activada
+Una pequeña lancha de la policía, a escala, que patrulla el puerto de un lado a otro barriendo el agua y el frente marítimo con su reflector. La luz sigue la opción Reflectores.
+
+## Luna | activada o desactivada, predeterminado activada
+Una luna llena que cruza el cielo una vez por hora, detrás de las torres y las nubes, reflejada en el puerto.
+
+## Niebla del puerto | activada o desactivada, predeterminado activada
+Bancos bajos de bruma que se desplazan por el frente marítimo, velando la base de sus edificios, y un manto de bruma sobre el puerto y río arriba, más espeso cerca de la orilla. Necesita la tarjeta gráfica.
+
+## Transatlántico y carguero | activado o desactivado, predeterminado activado
+Un transatlántico de la década de 1930 y un carguero, a escala, que de vez en cuando cruzan el puerto lentamente. El carguero atraca en el muelle cuando hay sitio para él.
+
+## Trenes y tráfico | activado o desactivado, predeterminado activado
+Los trenes del ferrocarril elevado y los coches de la autopista elevada. Los viaductos se construyen siempre.
+
+## Los botones
+- Predeterminados: devuelve cada control a su valor predeterminado. No se guarda nada hasta que presiones Aceptar.
+- Aceptar: guarda la configuración. Se usará la próxima vez que se inicie el protector de pantalla.
+- Cancelar: cierra sin guardar.
+
+## Acerca de
+Gotham Skyline es un homenaje al estilo de los fondos urbanos de las películas de animación de la década de 1990. Cada edificio, puente y nube lo crea el propio protector de pantalla. No está afiliado a DC Comics ni a Warner Bros., ni cuenta con su respaldo.
 >>>

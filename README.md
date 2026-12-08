@@ -135,13 +135,15 @@ they were installed, and delete `C:\ProgramData\RetroSaver`.
 ## Settings
 
 Screen Saver Settings -> **Settings...**, or run a `.scr` with `/c`.
-Settings are stored in the registry under
+Every screensaver's settings dialog has a **Help** button, which opens a
+page explaining each setting, its range and its default, in the dialog's
+language. Settings are stored in the registry under
 `HKEY_CURRENT_USER\Software\RetroSaver\<Saver>`.
 
 ## Languages
 
-The settings dialogs, Lunar Orbit's readouts, Help page and on-screen notes
-come in eleven languages: English, Simplified Chinese, Spanish, Russian,
+The settings dialogs, their readouts and Help pages, and Lunar Orbit's
+on-screen notes come in eleven languages: English, Simplified Chinese, Spanish, Russian,
 Brazilian Portuguese, German, French, Japanese, Korean, Polish and Italian.
 
 
@@ -152,18 +154,18 @@ Brazilian Portuguese, German, French, Japanese, Korean, Polish and Italian.
   To force a language, set the environment variable `RETROSAVER_LANGUAGE`
   to its code (`de`, `ja`, `pt-BR`...); that is how the screenshots are
   made.
-- **What is translated:** every dialog's buttons and title, and all of
-  Lunar Orbit (setting names, readouts with the language's decimal mark and
-  units, the credit line, the Help page, the missing-data notes). The other
-  four screensavers' setting names are still English.
+- **What is translated:** every screensaver's dialog (buttons, title,
+  setting names, readouts with the language's decimal mark and units) and
+  Help page, and Lunar Orbit's credit line and missing-data notes.
 - **Where the words are:** one plain-text file per language in `lang/`,
   compiled into every `.scr`, so nothing extra is installed.
   `lang/en.txt` is the source and explains the format. A missing word falls
   back to English rather than leaving a gap.
 - **Checked by tests:** every translation has every key and no others, the
-  same `{placeholders}`, a Help page of the same shape whose headings match
-  that language's own setting names with the same ranges and defaults, and
-  the NASA credits word for word.
+  same `{placeholders}`; for every screensaver, a Help page of the same
+  shape as English whose headings match that language's own setting names,
+  with the same ranges and defaults as the settings themselves; and the NASA
+  credits word for word.
 - **Seen, not just tested:** `scripts/test-languages.ps1` opens the dialog
   and Help page in every language and draws both missing-data screens
   (`examples/lunar_note.rs`), into `docs/screenshots/lang/` (working

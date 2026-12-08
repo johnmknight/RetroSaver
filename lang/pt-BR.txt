@@ -6,6 +6,7 @@ unit.percent = {n}%
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
+unit.per_minute = {n} / min
 word.On = Ativado
 word.Off = Desativado
 word.Auto = Auto
@@ -128,4 +129,254 @@ Cada altitude e cada fotografia desta proteção de tela foram medidas da órbit
 - Altitudes: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), registro de dados em grade LDEM_16. NASA / GSFC / LOLA Science Team.
 - Fotografias: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaico global da Wide Angle Camera. NASA / GSFC / Arizona State University.
 - Módulo lunar: modelo de John M. Knight.
+>>>
+
+# ---- Skyline --------------------------------------------------------------------
+Skyline.label.Speed = Velocidade
+Skyline.label.BuildingHeight = Altura dos prédios
+Skyline.label.Buildings = Prédios
+Skyline.label.Lights = Luzes das janelas
+Skyline.label.Stars = Estrelas
+Skyline.label.ShootingStars = Estrelas cadentes
+Skyline.label.Flasher = Luz piscante no topo
+Skyline.label.PixelSize = Tamanho do pixel
+Skyline.label.NewCityMinutes = Nova cidade a cada
+Skyline.label.Sound = Som da cidade
+Skyline.label.Volume = Volume
+
+Skyline.help <<<
+# Skyline: o que cada opção faz
+A proteção de tela mostra o horizonte de uma cidade à noite, desenhado com pixels grandes e quadrados: os prédios surgem um a um do escuro, as janelas se acendem algumas de cada vez, as estrelas aparecem lá em cima e, de vez em quando, uma estrela cadente cruza o céu. Depois de um tempo a cidade some aos poucos e uma nova é montada.
+
+## Velocidade | 10% a 300%, padrão 100%
+A rapidez com que a cena se forma. Em 100% uma cidade leva cerca de três minutos para surgir do escuro. Não altera o quanto a cidade fica cheia no final.
+
+## Altura dos prédios | 10% a 90%, padrão 35%
+A altura máxima de um prédio, como fração da altura da tela.
+
+## Prédios | 10 a 300, padrão 70
+Quantos prédios ficam ao longo do horizonte, a cada 1920 células de largura da imagem: mais deixa a cidade mais densa.
+
+## Luzes das janelas | Nenhum a 300%, padrão 100%
+Quantas janelas acabam acesas. Nenhum deixa a cidade apagada.
+
+## Estrelas | Nenhum a 300%, padrão 100%
+O quanto o céu fica cheio no final. Nenhum deixa o céu vazio.
+
+## Estrelas cadentes | Nenhum a 20 por minuto, padrão 5
+Quantas estrelas cadentes cruzam o céu, em média, a cada minuto.
+
+## Luz piscante no topo | ativada ou desativada, padrão ativada
+Uma luz vermelha que pisca no topo do prédio mais alto.
+
+## Tamanho do pixel | Auto a 8 px, padrão Auto
+Quantos pixels da tela cada pixel desenhado ocupa. Maior fica mais quadriculado e com cara de antigamente.
+- Auto: 2 numa tela 1080p, 4 numa tela 4K.
+
+## Nova cidade a cada | Nunca a 60 minutos, padrão 20
+Quanto tempo uma cidade fica antes de sumir e um novo horizonte ser montado. Nunca mantém sempre a mesma cidade.
+
+## Som da cidade | ativado ou desativado, padrão desativado
+Toca sem parar uma gravação de cinco minutos da cidade à noite enquanto a proteção de tela está ativa: trânsito e o zumbido distante do Brooklyn, com a sirene de uma viatura ao longe de vez em quando. Começa desativado, para que uma proteção de tela nunca assuste ninguém com barulho. Nunca toca na pequena visualização das Configurações de Proteção de Tela.
+
+## Volume | Mudo a 100%, padrão 40%
+O volume do som da cidade.
+
+## Os botões
+- Padrões: volta todos os controles ao valor padrão. Nada é salvo até você clicar em OK.
+- OK: salva as configurações. Elas valem a partir da próxima vez que a proteção de tela iniciar.
+- Cancelar: fecha sem salvar.
+
+## Créditos
+- Som da cidade: uma gravação noturna feita num terraço do Brooklyn por SpliceSound e uma sirene de polícia distante por kyles, ambas do Freesound e livres para qualquer pessoa usar (CC0).
+>>>
+
+# ---- Flying Orions ---------------------------------------------------------------
+FlyingOrions.label.Count = Naves
+FlyingOrions.label.Speed = Velocidade
+FlyingOrions.label.Folding = Dobra dos painéis
+FlyingOrions.label.Stars = Estrelas
+FlyingOrions.label.PixelSize = Tamanho do pixel
+FlyingOrions.label.Avoidance = Evitar colisões
+FlyingOrions.label.ThrusterSound = Som dos propulsores
+FlyingOrions.label.Volume = Volume
+
+FlyingOrions.help <<<
+# Flying Orions: o que cada opção faz
+A proteção de tela mostra um céu cheio de naves passando diante das estrelas, desenhadas em pixel art. De vez em quando cada uma dobra os painéis solares e os abre de novo, e uma nave prestes a colidir com outra desvia para o lado com os propulsores.
+
+## Naves | 1 a 40, padrão 10
+Quantas naves estão voando em cada monitor.
+
+## Velocidade | 25% a 300%, padrão 100%
+A rapidez com que elas voam. Cada nave tem sua própria velocidade dentro de uma faixa, então as mais rápidas ultrapassam as mais lentas.
+
+## Dobra dos painéis | Desativado a 300%, padrão 100%
+Com que frequência os painéis solares se dobram e se abrem de novo: mais ou menos a cada sete segundos em 100%. Desativado os mantém sempre abertos.
+
+## Estrelas | Nenhum a 300%, padrão 100%
+Quantas estrelas aparecem ao fundo. Nenhum deixa o céu preto.
+
+## Tamanho do pixel | Auto a 6 px, padrão Auto
+Quantos pixels da tela cada pixel das naves ocupa.
+- Auto: 1 numa tela 1080p, 2 numa tela 1440p ou 4K.
+
+## Evitar colisões | ativado ou desativado, padrão ativado
+- Ativado: uma nave prestes a bater em outra dobra os painéis, desvia para o lado com um jato dos propulsores e os abre de novo na nova faixa.
+- Desativado: elas passam umas através das outras.
+
+## Som dos propulsores | ativado ou desativado, padrão ativado
+Um chiado curto a cada acionamento dos propulsores: dois para cada desvio, um para começar a se mover e outro para parar. Nunca toca na pequena visualização das Configurações de Proteção de Tela.
+
+## Volume | Mudo a 100%, padrão 40%
+O volume do som dos propulsores.
+
+## Os botões
+- Padrões: volta todos os controles ao valor padrão. Nada é salvo até você clicar em OK.
+- OK: salva as configurações. Elas valem a partir da próxima vez que a proteção de tela iniciar.
+- Cancelar: fecha sem salvar.
+
+## Créditos
+- Naves: desenhadas para esta proteção de tela; o design é inspirado na nave Orion da NASA.
+- Som dos propulsores: criado para esta proteção de tela a partir de ruído modelado.
+>>>
+
+# ---- Storm -------------------------------------------------------------------------
+Storm.label.Rain = Chuva
+Storm.label.Wind = Vento
+Storm.label.Lightning = Raios
+Storm.label.StormArc = Tempestade cresce e diminui
+Storm.label.GentleFlashes = Clarões suaves
+Storm.label.PixelSize = Tamanho do pixel
+Storm.label.Sound = Som da tempestade
+Storm.label.Volume = Volume
+
+Storm.help <<<
+# Storm: o que cada opção faz
+A proteção de tela mostra uma tempestade à noite: chuva caindo em profundidade, levada por rajadas de vento, e raios que iluminam as nuvens, sincronizados com os trovões de uma tempestade de verdade.
+
+## Chuva | 10% a 300%, padrão 100%
+Quantas gotas de chuva caem no auge da tempestade.
+
+## Vento | Calmo a 300%, padrão 100%
+O quanto a chuva cai inclinada e o quanto o vento sopra em rajadas. Calmo faz a chuva cair reta.
+
+## Raios | Nenhum a 300%, padrão 100%
+Com que frequência caem raios: mais ou menos a cada seis segundos em 100%, no auge da tempestade. Nenhum desliga os raios.
+
+## Tempestade cresce e diminui | ativada ou desativada, padrão ativada
+- Ativada: a chuva, as rajadas e os raios aumentam e diminuem juntos ao longo de uns cinco minutos, como uma tempestade de verdade passando.
+- Desativada: a tempestade fica sempre com força total.
+
+## Clarões suaves | ativados ou desativados, padrão ativados
+- Ativados: cada clarão tem no máximo dois pulsos, separados por pelo menos um quinto de segundo e com menos da metade do brilho, e há pelo menos um segundo entre um clarão e outro. Clarões fortes e rápidos são desagradáveis para qualquer pessoa e um perigo real para quem tem epilepsia fotossensível.
+- Desativados: um clarão pode ter até quatro pulsos rápidos com brilho total.
+
+## Tamanho do pixel | Auto a 6 px, padrão Auto
+Quantos pixels da tela cada pixel desenhado ocupa.
+- Auto: 2 numa tela 1080p ou 1440p, 4 numa tela 4K.
+
+## Som da tempestade | ativado ou desativado, padrão ativado
+Toca uma gravação de 17 minutos de uma tempestade de verdade e sincroniza os raios com os trovões. Nunca toca na pequena visualização das Configurações de Proteção de Tela.
+
+## Volume | Mudo a 100%, padrão 40%
+O volume do som da tempestade.
+
+## Os botões
+- Padrões: volta todos os controles ao valor padrão. Nada é salvo até você clicar em OK.
+- OK: salva as configurações. Elas valem a partir da próxima vez que a proteção de tela iniciar.
+- Cancelar: fecha sem salvar.
+
+## Créditos
+- Som da tempestade: "Thunderstorm after hot summer day", de stephan, do Wikimedia Commons, em domínio público.
+>>>
+
+# ---- Gotham Skyline --------------------------------------------------------------
+GothamSkyline.label.Speed = Velocidade de construção
+GothamSkyline.label.BuildingHeight = Altura dos prédios
+GothamSkyline.label.Buildings = Prédios
+GothamSkyline.label.Blimps = Dirigíveis
+GothamSkyline.label.BlimpSpeed = Velocidade dos dirigíveis
+GothamSkyline.label.Searchlights = Holofotes
+GothamSkyline.label.Flashers = Luzes piscantes no topo
+GothamSkyline.label.PixelSize = Tamanho do pixel
+GothamSkyline.label.HoldMinutes = Manter cidade pronta
+GothamSkyline.label.Drift = Movimento das nuvens
+GothamSkyline.label.Smoke = Fumaça das chaminés
+GothamSkyline.label.GraphicsCard = Usar placa de vídeo
+GothamSkyline.label.SmoothEdges = Suavizar bordas
+GothamSkyline.label.PatrolBoat = Lancha de patrulha do porto
+GothamSkyline.label.Moon = Lua
+GothamSkyline.label.Fog = Neblina no porto
+GothamSkyline.label.Ships = Transatlântico e cargueiro
+GothamSkyline.label.Traffic = Trens e trânsito
+
+GothamSkyline.help <<<
+# Gotham Skyline: o que cada opção faz
+A proteção de tela mostra uma cidade art déco sob um céu noturno avermelhado, construída em três dimensões à beira de um porto. Ela cresce uma torre de cada vez, primeiro a orla e depois cada fileira atrás dela, até que cinco fileiras fiquem uma atrás da outra; então ela fica parada um tempo, com a água ondulando, dirigíveis vasculhando as ruas com seus holofotes e navios cruzando o porto, antes de sumir aos poucos para uma nova cidade começar.
+
+## Velocidade de construção | 10% a 400%, padrão 100%
+A rapidez com que a cidade se forma. Em 100% uma cidade inteira leva cerca de três minutos e meio.
+
+## Altura dos prédios | 40% a 120%, padrão 100%
+Deixa todas as torres mais altas ou mais baixas.
+
+## Prédios | 40% a 250%, padrão 100%
+O quanto as torres ficam próximas umas das outras em cada fileira.
+
+## Dirigíveis | Nenhum a 8, padrão 3
+Quantos dirigíveis da polícia estão no ar. Nenhum os remove.
+
+## Velocidade dos dirigíveis | 10% a 400%, padrão 100%
+A rapidez com que os dirigíveis voam. Em 100% um deles leva de dois a quase cinco minutos para atravessar a imagem.
+
+## Holofotes | ativados ou desativados, padrão ativados
+Se os holofotes dos dirigíveis, e o da lancha de patrulha, se acendem.
+
+## Luzes piscantes no topo | ativadas ou desativadas, padrão ativadas
+Luzes vermelhas que piscam no topo das torres mais altas.
+
+## Tamanho do pixel | Auto a 8 px, padrão Auto
+Quantos pixels da tela cada célula da imagem ocupa. Um tamanho maior fica mais quadriculado e dá menos trabalho para desenhar.
+- Auto: 1 numa tela 1080p ou 1440p, com todo o detalhe da tela; 2 numa tela 4K.
+
+## Manter cidade pronta | Sempre a 60 minutos, padrão 5
+Quanto tempo uma cidade pronta fica antes de sumir e uma nova começar. Sempre a mantém na tela.
+
+## Movimento das nuvens | Parado a 400%, padrão 100%
+A rapidez com que as nuvens deslizam pelo céu, da esquerda para a direita. Em 100% uma nuvem leva cerca de cinco minutos para atravessar uma tela 1080p. Parado deixa as nuvens imóveis.
+
+## Fumaça das chaminés | ativada ou desativada, padrão ativada
+Fumaça subindo das chaminés da fábrica de produtos químicos e sendo levada para a direita.
+
+## Usar placa de vídeo | ativado ou desativado, padrão ativado
+- Ativado: o céu, a água e a fumaça são desenhados pela placa de vídeo (Direct3D 11).
+- Desativado: tudo é desenhado pelo processador. A imagem é a mesma, só que mais lenta para desenhar.
+Se a placa de vídeo falhar, a proteção de tela passa sozinha para o processador e anota o motivo em C:\ProgramData\RetroSaver\gotham-gpu.log.
+
+## Suavizar bordas | ativado ou desativado, padrão ativado
+Tira o efeito de escadinha das bordas inclinadas. Precisa da placa de vídeo: com Usar placa de vídeo desativado, não faz nada.
+
+## Lancha de patrulha do porto | ativada ou desativada, padrão ativada
+Uma pequena lancha da polícia, em escala, que patrulha o porto de um lado para o outro, passando o holofote pela água e pela orla. A luz segue a opção Holofotes.
+
+## Lua | ativada ou desativada, padrão ativada
+Uma lua cheia que cruza o céu uma vez por hora, atrás das torres e das nuvens, refletida no porto.
+
+## Neblina no porto | ativada ou desativada, padrão ativada
+Faixas baixas de névoa passando ao longo da orla, encobrindo a base dos prédios, e um véu de névoa sobre o porto e rio acima, mais densa perto da margem. Precisa da placa de vídeo.
+
+## Transatlântico e cargueiro | ativados ou desativados, padrão ativados
+Um transatlântico dos anos 1930 e um navio cargueiro, em escala, que de tempos em tempos cruzam o porto devagar. O cargueiro atraca no cais quando há espaço para ele.
+
+## Trens e trânsito | ativados ou desativados, padrão ativados
+Os trens da ferrovia elevada e os carros da via expressa elevada. Os viadutos em si são sempre construídos.
+
+## Os botões
+- Padrões: volta todos os controles ao valor padrão. Nada é salvo até você clicar em OK.
+- OK: salva as configurações. Elas valem a partir da próxima vez que a proteção de tela iniciar.
+- Cancelar: fecha sem salvar.
+
+## Sobre
+Gotham Skyline é uma homenagem ao estilo dos cenários de cidade dos filmes de animação dos anos 1990. Cada prédio, ponte e nuvem é criado pela própria proteção de tela. Ela não tem nenhuma ligação com a DC Comics nem com a Warner Bros., nem é endossada por elas.
 >>>

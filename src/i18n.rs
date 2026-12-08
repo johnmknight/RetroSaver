@@ -208,6 +208,7 @@ pub fn with_unit(value: u32, unit: &str) -> String {
         "s" => "unit.seconds",
         "min" => "unit.minutes",
         "px" => "unit.pixels",
+        "/ min" => "unit.per_minute",
         _ => "",
     };
     if !key.is_empty() && has(key) {

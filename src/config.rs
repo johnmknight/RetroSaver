@@ -804,7 +804,7 @@ mod tests {
 
     #[test]
     fn every_help_page_converts_cleanly_in_every_language() {
-        for spec in [&crate::savers::lunar::SPEC] {
+        for spec in ALL_SPECS {
             let Some(key) = spec.help else { continue };
             for &(code, _, _) in &i18n::LANGUAGES {
                 let page = i18n::tr_in(code, key, "");
@@ -817,8 +817,89 @@ mod tests {
                 // are counted too, in pairs only if the text balances; the
                 // pages have none, so the structure must balance exactly.
                 assert_eq!(depth, 0, "{} in {code}", spec.title);
-                assert!(rtf.contains("NASA / GSFC / Arizona State University"), "{code}");
-                assert!(help_plain(page).contains("NASA / GSFC / LOLA Science Team"), "{code}");
+            }
+        }
+        // Lunar Orbit's credits survive both forms.
+        for &(code, _, _) in &i18n::LANGUAGES {
+            let page = i18n::tr_in(code, crate::savers::lunar::HELP_KEY, "");
+            assert!(help_rtf(page).contains("NASA / GSFC / Arizona State University"), "{code}");
+            assert!(help_plain(page).contains("NASA / GSFC / LOLA Science Team"), "{code}");
+        }
+    }
+
+    /// Every screensaver.
+    const ALL_SPECS: [&crate::Spec; 5] = [
+        &crate::savers::skyline::SPEC,
+        &crate::savers::orions::SPEC,
+        &crate::savers::storm::SPEC,
+        &crate::savers::gotham::SPEC,
+        &crate::savers::lunar::SPEC,
+    ];
+
+    /// The numbers in a piece of text, whatever its decimal mark.
+    fn numbers(text: &str) -> Vec<f32> {
+        let mut out = Vec::new();
+        let mut current = String::new();
+        for c in text.chars().chain([' ']) {
+            if c.is_ascii_digit() || ((c == '.' || c == ',') && current.chars().last().is_some_and(|l| l.is_ascii_digit())) {
+                current.push(if c == ',' { '.' } else { c });
+            } else if !current.is_empty() {
+                if let Ok(n) = current.trim_end_matches('.').parse() {
+                    out.push(n);
+                }
+                current.clear();
+            }
+        }
+        out
+    }
+
+    #[test]
+    fn every_saver_has_a_help_page_that_matches_its_dialog_in_every_language() {
+        use crate::settings::Kind;
+        for spec in ALL_SPECS {
+            let key = spec.help.unwrap_or_else(|| panic!("{} has no help page", spec.title));
+            let id = spec.registry_key.rsplit('\\').next().unwrap();
+            let english = i18n::tr_in("en", key, "");
+            let english_details: Vec<&str> = english.lines().filter_map(|l| l.strip_prefix("## ")).filter_map(|h| h.split_once(" | ")).map(|(_, d)| d).collect();
+            assert_eq!(english_details.len(), spec.defs.len(), "{}: a setting without help, or help without a setting", spec.title);
+            // In English, each heading's range and default are the table's.
+            for (def, detail) in spec.defs.iter().zip(&english_details) {
+                assert_eq!(i18n::tr_in("en", &format!("{id}.label.{}", def.key), ""), def.label, "{}: the English label for {}", spec.title, def.key);
+                match def.kind {
+                    Kind::Slider => {
+                        let word = def.zero_means.is_some();
+                        let mut want = Vec::new();
+                        if !(word && def.min == 0) {
+                            want.push(def.min as f32);
+                        }
+                        want.push(def.max as f32);
+                        if !(word && def.default == 0) {
+                            want.push(def.default as f32);
+                        }
+                        assert_eq!(numbers(detail), want, "{}: the range given for {}", spec.title, def.key);
+                    }
+                    Kind::Toggle => {
+                        let on = if def.default != 0 { "default on" } else { "default off" };
+                        assert!(detail.ends_with(on), "{}: {} says {detail:?}", spec.title, def.key);
+                    }
+                    Kind::Custom(_) => {}
+                }
+            }
+            let kinds = |page: &str| -> Vec<char> {
+                page.lines().filter(|l| !l.trim().is_empty()).map(|l| if l.starts_with("## ") { 'h' } else if l.starts_with("# ") { 't' } else if l.starts_with("- ") { 'b' } else { 'p' }).collect()
+            };
+            for &(code, _, _) in &i18n::LANGUAGES {
+                let page = i18n::tr_in(code, key, "");
+                let headings: Vec<(&str, &str)> = page.lines().filter_map(|l| l.strip_prefix("## ")).filter_map(|h| h.split_once(" | ")).collect();
+                assert_eq!(headings.len(), spec.defs.len(), "{} in {code}: a setting without a heading, or the other way round", spec.title);
+                for (((name, detail), def), english_detail) in headings.iter().zip(spec.defs.iter()).zip(&english_details) {
+                    // Named exactly as the dialog names it in that language,
+                    // with the same numbers as English.
+                    let label = i18n::tr_in(code, &format!("{id}.label.{}", def.key), def.label);
+                    assert_eq!(*name, label, "{} in {code}: the heading for {} is not its label", spec.title, def.key);
+                    assert_eq!(numbers(detail), numbers(english_detail), "{} in {code}: the range for {} differs from English", spec.title, def.key);
+                }
+                assert_eq!(kinds(page), kinds(english), "{} in {code}: the page's structure differs from English", spec.title);
             }
         }
     }

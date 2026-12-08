@@ -28,6 +28,7 @@ unit.percent = {n}%
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
+unit.per_minute = {n} / min
 word.On = On
 word.Off = Off
 word.Auto = Auto
@@ -158,4 +159,262 @@ Every height and every photograph in this screensaver was measured from lunar or
 - Heights: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), gridded data record LDEM_16. NASA / GSFC / LOLA Science Team.
 - Photographs: NASA Lunar Reconnaissance Orbiter Camera (LROC), Wide Angle Camera global mosaic. NASA / GSFC / Arizona State University.
 - Lander: model by John M. Knight.
+>>>
+
+# ---- Skyline --------------------------------------------------------------------
+# The settings, in the dialog's order.
+Skyline.label.Speed = Speed
+Skyline.label.BuildingHeight = Building height
+Skyline.label.Buildings = Buildings
+Skyline.label.Lights = Window lights
+Skyline.label.Stars = Stars
+Skyline.label.ShootingStars = Shooting stars
+Skyline.label.Flasher = Rooftop flasher
+Skyline.label.PixelSize = Pixel size
+Skyline.label.NewCityMinutes = New city every
+Skyline.label.Sound = City sound
+Skyline.label.Volume = Volume
+
+# The Help page.
+Skyline.help <<<
+# Skyline: what each setting does
+The screensaver is a city skyline at night, drawn in big square pixels: buildings rise one by one out of the dark, their windows light up a few at a time, stars come out above them, and now and then a shooting star crosses the sky. After a while the city fades and a new one is laid out.
+
+## Speed | 10% to 300%, default 100%
+How fast the scene comes together. At 100% a city takes about three minutes to come up from black. It does not change how full the city ends up.
+
+## Building height | 10% to 90%, default 35%
+The tallest a building can be, as a share of the screen's height.
+
+## Buildings | 10 to 300, default 70
+How many buildings stand along the skyline, for every 1920 cells of picture width: more makes a denser city.
+
+## Window lights | None to 300%, default 100%
+How many windows end up lit. None leaves the city dark.
+
+## Stars | None to 300%, default 100%
+How full the sky ends up. None leaves it empty.
+
+## Shooting stars | None to 20 a minute, default 5
+How many shooting stars cross the sky, on average, each minute.
+
+## Rooftop flasher | on or off, default on
+A blinking red light on top of the tallest building.
+
+## Pixel size | Auto to 8 px, default Auto
+How many screen pixels each drawn pixel takes. Bigger looks blockier and more old-fashioned.
+- Auto: 2 on a 1080p screen, 4 on a 4K screen.
+
+## New city every | Never to 60 minutes, default 20
+How long a city stays before it fades out and a new skyline is laid out. Never keeps the same city.
+
+## City sound | on or off, default off
+Plays a five-minute recording of the city at night, over and over, while the screensaver is up: traffic and the distant hum of Brooklyn, with a police siren far off now and then. It is off at first, so a screensaver never surprises anyone with noise. It never plays in the small preview in Screen Saver Settings.
+
+## Volume | Mute to 100%, default 40%
+How loud the city sound is.
+
+## The buttons
+- Defaults: puts every control back to its default. Nothing is saved until you press OK.
+- OK: saves the settings. They are used the next time the screensaver starts.
+- Cancel: closes without saving.
+
+## Credits
+- City sound: a night-time rooftop recording in Brooklyn by SpliceSound, and a distant police siren by kyles, both from Freesound and free for anyone to use (CC0).
+>>>
+
+# ---- Flying Orions ---------------------------------------------------------------
+# The settings, in the dialog's order.
+FlyingOrions.label.Count = Spacecraft
+FlyingOrions.label.Speed = Speed
+FlyingOrions.label.Folding = Array folding
+FlyingOrions.label.Stars = Stars
+FlyingOrions.label.PixelSize = Pixel size
+FlyingOrions.label.Avoidance = Avoid each other
+FlyingOrions.label.ThrusterSound = Thruster sound
+FlyingOrions.label.Volume = Volume
+
+# The Help page.
+FlyingOrions.help <<<
+# Flying Orions: what each setting does
+The screensaver is a sky full of spacecraft flying past against the stars, drawn in pixel art. Now and then each one folds its solar arrays and opens them again, and a craft about to collide with another sidesteps out of the way on its thrusters.
+
+## Spacecraft | 1 to 40, default 10
+How many spacecraft are in flight on each monitor.
+
+## Speed | 25% to 300%, default 100%
+How fast they fly. Each craft has its own speed within a range, so the faster ones overtake the slower.
+
+## Array folding | Off to 300%, default 100%
+How often the solar arrays fold and open again: about every seven seconds at 100%. Off keeps them open.
+
+## Stars | None to 300%, default 100%
+How many stars are in the background. None leaves the sky black.
+
+## Pixel size | Auto to 6 px, default Auto
+How many screen pixels each pixel of the spacecraft takes.
+- Auto: 1 on a 1080p screen, 2 on a 1440p or 4K screen.
+
+## Avoid each other | on or off, default on
+- On: a craft about to run into another folds its arrays, sidesteps with a burst of its thrusters, and opens them again in its new lane.
+- Off: they fly through one another.
+
+## Thruster sound | on or off, default on
+A short hiss for each thruster burn: two for every sidestep, one to start moving and one to stop. It never plays in the small preview in Screen Saver Settings.
+
+## Volume | Mute to 100%, default 40%
+How loud the thruster sound is.
+
+## The buttons
+- Defaults: puts every control back to its default. Nothing is saved until you press OK.
+- OK: saves the settings. They are used the next time the screensaver starts.
+- Cancel: closes without saving.
+
+## Credits
+- Spacecraft: drawn for this screensaver; the design is inspired by NASA's Orion spacecraft.
+- Thruster sound: made for this screensaver from shaped noise.
+>>>
+
+# ---- Storm -------------------------------------------------------------------------
+# The settings, in the dialog's order.
+Storm.label.Rain = Rain
+Storm.label.Wind = Wind
+Storm.label.Lightning = Lightning
+Storm.label.StormArc = Storm builds and eases
+Storm.label.GentleFlashes = Gentle flashes
+Storm.label.PixelSize = Pixel size
+Storm.label.Sound = Storm sound
+Storm.label.Volume = Volume
+
+# The Help page.
+Storm.help <<<
+# Storm: what each setting does
+The screensaver is a thunderstorm at night: rain falling in depth, blown by gusts of wind, and lightning that lights up the clouds, timed to the thunder of a real storm.
+
+## Rain | 10% to 300%, default 100%
+How many raindrops are falling at the height of the storm.
+
+## Wind | Calm to 300%, default 100%
+How far the rain slants, and how much the wind gusts. Calm lets it fall straight down.
+
+## Lightning | None to 300%, default 100%
+How often lightning strikes: about every six seconds at 100%, at the height of the storm. None turns it off.
+
+## Storm builds and eases | on or off, default on
+- On: the rain, the gusts and the lightning rise and fall together over about five minutes, like a real storm passing.
+- Off: the storm stays at full strength.
+
+## Gentle flashes | on or off, default on
+- On: each flash is at most two pulses, at least a fifth of a second apart and under half brightness, with at least a second between flashes. Rapid bright flashing is unpleasant for anyone and a real hazard for people with photosensitive epilepsy.
+- Off: a flash can be up to four rapid pulses at full brightness.
+
+## Pixel size | Auto to 6 px, default Auto
+How many screen pixels each drawn pixel takes.
+- Auto: 2 on a 1080p or 1440p screen, 4 on a 4K screen.
+
+## Storm sound | on or off, default on
+Plays a 17-minute recording of a real thunderstorm, and times the lightning to its thunder. It never plays in the small preview in Screen Saver Settings.
+
+## Volume | Mute to 100%, default 40%
+How loud the storm sound is.
+
+## The buttons
+- Defaults: puts every control back to its default. Nothing is saved until you press OK.
+- OK: saves the settings. They are used the next time the screensaver starts.
+- Cancel: closes without saving.
+
+## Credits
+- Storm sound: "Thunderstorm after hot summer day" by stephan, from Wikimedia Commons, in the public domain.
+>>>
+
+# ---- Gotham Skyline --------------------------------------------------------------
+# The settings, in the dialog's order.
+GothamSkyline.label.Speed = Building speed
+GothamSkyline.label.BuildingHeight = Building height
+GothamSkyline.label.Buildings = Buildings
+GothamSkyline.label.Blimps = Airships
+GothamSkyline.label.BlimpSpeed = Airship speed
+GothamSkyline.label.Searchlights = Searchlights
+GothamSkyline.label.Flashers = Rooftop flashers
+GothamSkyline.label.PixelSize = Pixel size
+GothamSkyline.label.HoldMinutes = Keep finished city
+GothamSkyline.label.Drift = Cloud drift
+GothamSkyline.label.Smoke = Chimney smoke
+GothamSkyline.label.GraphicsCard = Use graphics card
+GothamSkyline.label.SmoothEdges = Smooth edges
+GothamSkyline.label.PatrolBoat = Harbour patrol boat
+GothamSkyline.label.Moon = Moon
+GothamSkyline.label.Fog = Harbour fog
+GothamSkyline.label.Ships = Liner and freighter
+GothamSkyline.label.Traffic = Trains and traffic
+
+# The Help page.
+GothamSkyline.help <<<
+# Gotham Skyline: what each setting does
+The screensaver is an art-deco city under a red night sky, built in three dimensions on a harbour. It grows one tower at a time, the waterfront first and each row behind it after, until five rows stand one behind the other; then it holds, with the water rippling, airships searching the streets with their lights and ships crossing the harbour, before it fades and a new city begins.
+
+## Building speed | 10% to 400%, default 100%
+How fast the city fills in. At 100% a whole city takes about three and a half minutes.
+
+## Building height | 40% to 120%, default 100%
+Makes every tower taller or shorter.
+
+## Buildings | 40% to 250%, default 100%
+How closely the towers stand in each row.
+
+## Airships | None to 8, default 3
+How many police airships are in the air. None removes them.
+
+## Airship speed | 10% to 400%, default 100%
+How fast the airships fly. At 100% one takes between two and nearly five minutes to cross the picture.
+
+## Searchlights | on or off, default on
+Whether the airships' searchlights, and the patrol boat's, come on.
+
+## Rooftop flashers | on or off, default on
+Blinking red lights on top of the taller towers.
+
+## Pixel size | Auto to 8 px, default Auto
+How many screen pixels each cell of the picture takes. A bigger size looks blockier and takes less work to draw.
+- Auto: 1 on a 1080p or 1440p screen, the full detail of the screen; 2 on a 4K screen.
+
+## Keep finished city | Forever to 60 minutes, default 5
+How long a finished city stays before it fades and a new one begins. Forever keeps it.
+
+## Cloud drift | Still to 400%, default 100%
+How fast the clouds slide across the sky, left to right. At 100% a cloud takes about five minutes to cross a 1080p screen. Still stops them.
+
+## Chimney smoke | on or off, default on
+Smoke rising from the chimneys of the chemical works and blowing away to the right.
+
+## Use graphics card | on or off, default on
+- On: the sky, the water and the smoke are drawn by the graphics card (Direct3D 11).
+- Off: everything is drawn by the processor. The picture is the same, only slower to draw.
+If the graphics card fails, the screensaver switches to the processor by itself and writes why in C:\ProgramData\RetroSaver\gotham-gpu.log.
+
+## Smooth edges | on or off, default on
+Takes the staircase off slanting edges. It needs the graphics card: with Use graphics card off, it does nothing.
+
+## Harbour patrol boat | on or off, default on
+A small police launch, to scale, that patrols back and forth across the harbour, sweeping its searchlight over the water and the waterfront. The light follows Searchlights.
+
+## Moon | on or off, default on
+A full moon that crosses the sky once an hour, behind the towers and the clouds, reflected in the harbour.
+
+## Harbour fog | on or off, default on
+Low banks of mist drifting along the waterfront, veiling the foot of its buildings, and a sheet of mist on the harbour and up the river, thicker toward the shore. It needs the graphics card.
+
+## Liner and freighter | on or off, default on
+A 1930s ocean liner and a cargo freighter, to scale, each crossing the harbour slowly from time to time. The freighter ties up at the harbour wall when there is room for her.
+
+## Trains and traffic | on or off, default on
+The trains on the elevated railway and the cars on the skyway. The viaducts themselves are always built.
+
+## The buttons
+- Defaults: puts every control back to its default. Nothing is saved until you press OK.
+- OK: saves the settings. They are used the next time the screensaver starts.
+- Cancel: closes without saving.
+
+## About
+Gotham Skyline is a homage to the style of the city backgrounds in animated films of the 1990s. Every building, bridge and cloud is made by the screensaver itself. It is not affiliated with or endorsed by DC Comics or Warner Bros.
 >>>

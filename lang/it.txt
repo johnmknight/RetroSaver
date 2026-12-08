@@ -6,6 +6,7 @@ unit.percent = {n}%
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
+unit.per_minute = {n} al min
 word.On = Attivo
 word.Off = Disattivo
 word.Auto = Auto
@@ -128,4 +129,254 @@ Ogni altitudine e ogni fotografia di questo salvaschermo è stata misurata dall'
 - Altitudini: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), dati in griglia LDEM_16. NASA / GSFC / LOLA Science Team.
 - Fotografie: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaico globale della Wide Angle Camera. NASA / GSFC / Arizona State University.
 - Lander: modello di John M. Knight.
+>>>
+
+# ---- Skyline --------------------------------------------------------------------
+Skyline.label.Speed = Velocità
+Skyline.label.BuildingHeight = Altezza degli edifici
+Skyline.label.Buildings = Edifici
+Skyline.label.Lights = Luci alle finestre
+Skyline.label.Stars = Stelle
+Skyline.label.ShootingStars = Stelle cadenti
+Skyline.label.Flasher = Luce lampeggiante sul tetto
+Skyline.label.PixelSize = Dimensione pixel
+Skyline.label.NewCityMinutes = Nuova città ogni
+Skyline.label.Sound = Suono della città
+Skyline.label.Volume = Volume
+
+Skyline.help <<<
+# Skyline: a cosa serve ogni impostazione
+Il salvaschermo mostra lo skyline di una città di notte, disegnato con grandi pixel quadrati: gli edifici sorgono uno alla volta dal buio, le loro finestre si accendono poche alla volta, sopra di loro spuntano le stelle e di tanto in tanto una stella cadente attraversa il cielo. Dopo un po' la città svanisce e al suo posto ne sorge una nuova.
+
+## Velocità | da 10% a 300%, predefinito 100%
+Quanto velocemente si compone la scena. Al 100% una città impiega circa tre minuti a emergere dal buio. Non cambia quanto sarà piena la città alla fine.
+
+## Altezza degli edifici | da 10% a 90%, predefinito 35%
+L'altezza massima che può avere un edificio, in proporzione all'altezza dello schermo.
+
+## Edifici | da 10 a 300, predefinito 70
+Quanti edifici si stagliano lungo lo skyline ogni 1920 celle di larghezza dell'immagine: con un valore più alto la città è più fitta.
+
+## Luci alle finestre | da Nessuno a 300%, predefinito 100%
+Quante finestre risultano accese alla fine. Con Nessuno la città resta al buio.
+
+## Stelle | da Nessuno a 300%, predefinito 100%
+Quanto sarà pieno di stelle il cielo alla fine. Con Nessuno resta vuoto.
+
+## Stelle cadenti | da Nessuno a 20 al minuto, predefinito 5
+Quante stelle cadenti attraversano il cielo ogni minuto, in media.
+
+## Luce lampeggiante sul tetto | attiva o disattiva, predefinito attiva
+Una luce rossa lampeggiante in cima all'edificio più alto.
+
+## Dimensione pixel | da Auto a 8 px, predefinito Auto
+Quanti pixel dello schermo occupa ogni pixel disegnato. Più è grande, più l'immagine appare squadrata e d'altri tempi.
+- Auto: 2 su uno schermo 1080p, 4 su uno schermo 4K.
+
+## Nuova città ogni | da Mai a 60 minuti, predefinito 20
+Quanto resta una città prima di svanire per lasciare il posto a un nuovo skyline. Con Mai la città resta sempre la stessa.
+
+## Suono della città | attivo o disattivo, predefinito disattivo
+Riproduce a ciclo continuo una registrazione di cinque minuti della città di notte mentre il salvaschermo è in funzione: il traffico e il brusio lontano di Brooklyn, con di tanto in tanto una sirena della polizia in lontananza. All'inizio è disattivato, così un salvaschermo non sorprende mai nessuno con dei rumori. Non viene mai riprodotto nella piccola anteprima di Impostazioni screen saver.
+
+## Volume | da Muto a 100%, predefinito 40%
+Il volume del suono della città.
+
+## I pulsanti
+- Predefiniti: riporta ogni controllo al valore predefinito. Nulla viene salvato finché non premi OK.
+- OK: salva le impostazioni, che verranno usate al prossimo avvio del salvaschermo.
+- Annulla: chiude senza salvare.
+
+## Riconoscimenti
+- Suono della città: una registrazione notturna da un tetto di Brooklyn di SpliceSound e una sirena della polizia in lontananza di kyles, entrambe da Freesound e utilizzabili liberamente da chiunque (CC0).
+>>>
+
+# ---- Flying Orions ---------------------------------------------------------------
+FlyingOrions.label.Count = Veicoli spaziali
+FlyingOrions.label.Speed = Velocità
+FlyingOrions.label.Folding = Ripiegamento pannelli
+FlyingOrions.label.Stars = Stelle
+FlyingOrions.label.PixelSize = Dimensione pixel
+FlyingOrions.label.Avoidance = Evitarsi a vicenda
+FlyingOrions.label.ThrusterSound = Suono dei propulsori
+FlyingOrions.label.Volume = Volume
+
+FlyingOrions.help <<<
+# Flying Orions: a cosa serve ogni impostazione
+Il salvaschermo mostra un cielo pieno di veicoli spaziali che sfrecciano davanti alle stelle, disegnati in pixel art. Ogni tanto ciascuno ripiega i pannelli solari e poi li riapre, e un veicolo che sta per scontrarsi con un altro si sposta di lato con i propulsori.
+
+## Veicoli spaziali | da 1 a 40, predefinito 10
+Quanti veicoli spaziali sono in volo su ogni monitor.
+
+## Velocità | da 25% a 300%, predefinito 100%
+Quanto velocemente volano. Ogni veicolo ha la propria velocità entro un certo intervallo, quindi i più veloci sorpassano i più lenti.
+
+## Ripiegamento pannelli | da Disattivo a 300%, predefinito 100%
+Ogni quanto i pannelli solari si ripiegano e si riaprono: circa ogni sette secondi al 100%. Con Disattivo restano sempre aperti.
+
+## Stelle | da Nessuno a 300%, predefinito 100%
+Quante stelle ci sono sullo sfondo. Con Nessuno il cielo resta nero.
+
+## Dimensione pixel | da Auto a 6 px, predefinito Auto
+Quanti pixel dello schermo occupa ogni pixel dei veicoli spaziali.
+- Auto: 1 su uno schermo 1080p, 2 su uno schermo 1440p o 4K.
+
+## Evitarsi a vicenda | attivo o disattivo, predefinito attivo
+- Attivo: un veicolo che sta per urtarne un altro ripiega i pannelli, si sposta di lato con una spinta dei propulsori e li riapre nella sua nuova corsia.
+- Disattivo: si attraversano l'un l'altro.
+
+## Suono dei propulsori | attivo o disattivo, predefinito attivo
+Un breve sibilo per ogni accensione dei propulsori: due per ogni spostamento laterale, una per partire e una per fermarsi. Non viene mai riprodotto nella piccola anteprima di Impostazioni screen saver.
+
+## Volume | da Muto a 100%, predefinito 40%
+Il volume del suono dei propulsori.
+
+## I pulsanti
+- Predefiniti: riporta ogni controllo al valore predefinito. Nulla viene salvato finché non premi OK.
+- OK: salva le impostazioni, che verranno usate al prossimo avvio del salvaschermo.
+- Annulla: chiude senza salvare.
+
+## Riconoscimenti
+- Veicoli spaziali: disegnati per questo salvaschermo; il design è ispirato al veicolo spaziale Orion della NASA.
+- Suono dei propulsori: creato per questo salvaschermo a partire da rumore modellato.
+>>>
+
+# ---- Storm -------------------------------------------------------------------------
+Storm.label.Rain = Pioggia
+Storm.label.Wind = Vento
+Storm.label.Lightning = Fulmini
+Storm.label.StormArc = Il temporale cresce e cala
+Storm.label.GentleFlashes = Lampi attenuati
+Storm.label.PixelSize = Dimensione pixel
+Storm.label.Sound = Suono del temporale
+Storm.label.Volume = Volume
+
+Storm.help <<<
+# Storm: a cosa serve ogni impostazione
+Il salvaschermo mostra un temporale notturno: pioggia che cade in profondità, spinta da raffiche di vento, e fulmini che illuminano le nuvole, sincronizzati con i tuoni di un vero temporale.
+
+## Pioggia | da 10% a 300%, predefinito 100%
+Quante gocce di pioggia cadono nel momento più intenso del temporale.
+
+## Vento | da Calmo a 300%, predefinito 100%
+Quanto è inclinata la pioggia e quanto sono forti le raffiche di vento. Con Calmo la pioggia cade dritta.
+
+## Fulmini | da Nessuno a 300%, predefinito 100%
+Ogni quanto cade un fulmine: circa ogni sei secondi al 100%, nel momento più intenso del temporale. Con Nessuno non ci sono fulmini.
+
+## Il temporale cresce e cala | attivo o disattivo, predefinito attivo
+- Attivo: la pioggia, le raffiche e i fulmini crescono e calano insieme nell'arco di circa cinque minuti, come un vero temporale che passa.
+- Disattivo: il temporale resta sempre alla massima intensità.
+
+## Lampi attenuati | attivo o disattivo, predefinito attivo
+- Attivo: ogni lampo è composto al massimo da due impulsi, distanti almeno un quinto di secondo e sotto metà luminosità, con almeno un secondo tra un lampo e l'altro. I lampi rapidi e intensi sono fastidiosi per chiunque e un pericolo reale per chi soffre di epilessia fotosensibile.
+- Disattivo: un lampo può avere fino a quattro impulsi rapidi alla massima luminosità.
+
+## Dimensione pixel | da Auto a 6 px, predefinito Auto
+Quanti pixel dello schermo occupa ogni pixel disegnato.
+- Auto: 2 su uno schermo 1080p o 1440p, 4 su uno schermo 4K.
+
+## Suono del temporale | attivo o disattivo, predefinito attivo
+Riproduce una registrazione di 17 minuti di un vero temporale e sincronizza i fulmini con i suoi tuoni. Non viene mai riprodotto nella piccola anteprima di Impostazioni screen saver.
+
+## Volume | da Muto a 100%, predefinito 40%
+Il volume del suono del temporale.
+
+## I pulsanti
+- Predefiniti: riporta ogni controllo al valore predefinito. Nulla viene salvato finché non premi OK.
+- OK: salva le impostazioni, che verranno usate al prossimo avvio del salvaschermo.
+- Annulla: chiude senza salvare.
+
+## Riconoscimenti
+- Suono del temporale: "Thunderstorm after hot summer day" di stephan, da Wikimedia Commons, di pubblico dominio.
+>>>
+
+# ---- Gotham Skyline --------------------------------------------------------------
+GothamSkyline.label.Speed = Velocità di costruzione
+GothamSkyline.label.BuildingHeight = Altezza degli edifici
+GothamSkyline.label.Buildings = Edifici
+GothamSkyline.label.Blimps = Dirigibili
+GothamSkyline.label.BlimpSpeed = Velocità dei dirigibili
+GothamSkyline.label.Searchlights = Riflettori
+GothamSkyline.label.Flashers = Luci lampeggianti sui tetti
+GothamSkyline.label.PixelSize = Dimensione pixel
+GothamSkyline.label.HoldMinutes = Mantieni la città finita
+GothamSkyline.label.Drift = Movimento delle nuvole
+GothamSkyline.label.Smoke = Fumo dei camini
+GothamSkyline.label.GraphicsCard = Usa la scheda grafica
+GothamSkyline.label.SmoothEdges = Smussa i bordi
+GothamSkyline.label.PatrolBoat = Motovedetta del porto
+GothamSkyline.label.Moon = Luna
+GothamSkyline.label.Fog = Nebbia sul porto
+GothamSkyline.label.Ships = Transatlantico e mercantile
+GothamSkyline.label.Traffic = Treni e traffico
+
+GothamSkyline.help <<<
+# Gotham Skyline: a cosa serve ogni impostazione
+Il salvaschermo mostra una città art déco sotto un cielo notturno rosso, costruita in tre dimensioni su un porto. Cresce una torre alla volta, prima il lungomare e poi ogni fila dietro, finché cinque file si ergono una dietro l'altra; poi resta così, con l'acqua che si increspa, i dirigibili che perlustrano le strade con i loro fari e le navi che attraversano il porto, prima di svanire e lasciare il posto a una nuova città.
+
+## Velocità di costruzione | da 10% a 400%, predefinito 100%
+Quanto velocemente si riempie la città. Al 100% una città intera richiede circa tre minuti e mezzo.
+
+## Altezza degli edifici | da 40% a 120%, predefinito 100%
+Rende tutte le torri più alte o più basse.
+
+## Edifici | da 40% a 250%, predefinito 100%
+Quanto sono vicine le torri in ogni fila.
+
+## Dirigibili | da Nessuno a 8, predefinito 3
+Quanti dirigibili della polizia sono in volo. Con Nessuno spariscono.
+
+## Velocità dei dirigibili | da 10% a 400%, predefinito 100%
+Quanto velocemente volano i dirigibili. Al 100% uno impiega tra due e quasi cinque minuti ad attraversare l'immagine.
+
+## Riflettori | attivo o disattivo, predefinito attivo
+Se si accendono i riflettori dei dirigibili e quello della motovedetta.
+
+## Luci lampeggianti sui tetti | attiva o disattiva, predefinito attiva
+Luci rosse lampeggianti in cima alle torri più alte.
+
+## Dimensione pixel | da Auto a 8 px, predefinito Auto
+Quanti pixel dello schermo occupa ogni cella dell'immagine. Una dimensione maggiore appare più squadrata e richiede meno lavoro per il disegno.
+- Auto: 1 su uno schermo 1080p o 1440p, con tutto il dettaglio dello schermo; 2 su uno schermo 4K.
+
+## Mantieni la città finita | da Sempre a 60 minuti, predefinito 5
+Quanto resta una città finita prima di svanire e lasciare il posto a una nuova. Con Sempre resta lì per sempre.
+
+## Movimento delle nuvole | da Fermo a 400%, predefinito 100%
+Quanto velocemente le nuvole scorrono nel cielo, da sinistra a destra. Al 100% una nuvola impiega circa cinque minuti ad attraversare uno schermo 1080p. Con Fermo restano immobili.
+
+## Fumo dei camini | attivo o disattivo, predefinito attivo
+Fumo che sale dai camini dello stabilimento chimico e si allontana verso destra.
+
+## Usa la scheda grafica | attivo o disattivo, predefinito attivo
+- Attivo: il cielo, l'acqua e il fumo vengono disegnati dalla scheda grafica (Direct3D 11).
+- Disattivo: tutto viene disegnato dal processore. L'immagine è la stessa, solo più lenta da disegnare.
+Se la scheda grafica non funziona, il salvaschermo passa da solo al processore e ne scrive il motivo in C:\ProgramData\RetroSaver\gotham-gpu.log.
+
+## Smussa i bordi | attivo o disattivo, predefinito attivo
+Elimina l'effetto a gradini dai bordi inclinati. Richiede la scheda grafica: con Usa la scheda grafica disattivo non ha alcun effetto.
+
+## Motovedetta del porto | attiva o disattiva, predefinito attiva
+Una piccola lancia della polizia, in scala, che pattuglia il porto avanti e indietro, passando il riflettore sull'acqua e sul lungomare. La luce segue l'impostazione Riflettori.
+
+## Luna | attiva o disattiva, predefinito attiva
+Una luna piena che attraversa il cielo una volta all'ora, dietro le torri e le nuvole, riflessa nel porto.
+
+## Nebbia sul porto | attiva o disattiva, predefinito attiva
+Bassi banchi di foschia che scivolano lungo il lungomare, velando la base dei suoi edifici, e un velo di foschia sul porto e su per il fiume, più fitto verso la riva. Richiede la scheda grafica.
+
+## Transatlantico e mercantile | attivo o disattivo, predefinito attivo
+Un transatlantico degli anni Trenta e un mercantile, in scala, che di tanto in tanto attraversano lentamente il porto. Il mercantile attracca alla banchina quando c'è posto.
+
+## Treni e traffico | attivo o disattivo, predefinito attivo
+I treni sulla ferrovia sopraelevata e le auto sulla superstrada sopraelevata. I viadotti vengono costruiti sempre.
+
+## I pulsanti
+- Predefiniti: riporta ogni controllo al valore predefinito. Nulla viene salvato finché non premi OK.
+- OK: salva le impostazioni, che verranno usate al prossimo avvio del salvaschermo.
+- Annulla: chiude senza salvare.
+
+## Informazioni
+Gotham Skyline è un omaggio allo stile degli sfondi urbani dei film d'animazione degli anni Novanta. Ogni edificio, ponte e nuvola è creato dal salvaschermo stesso. Non è affiliato a DC Comics o Warner Bros., né approvato da loro.
 >>>

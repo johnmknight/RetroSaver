@@ -136,7 +136,7 @@ pub static SPEC: Spec = Spec {
     title: "RetroSaver Storm",
     registry_key: REGISTRY_KEY,
     defs: &DEFS,
-    help: None,
+    help: Some("Storm.help"),
     credit: None,
     create,
     pixel_size,

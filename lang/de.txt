@@ -6,6 +6,7 @@ unit.percent = {n} %
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
+unit.per_minute = {n} / Min.
 word.On = Ein
 word.Off = Aus
 word.Auto = Auto
@@ -128,4 +129,254 @@ Jede Höhe und jedes Foto in diesem Bildschirmschoner stammt aus der Mondumlaufb
 - Höhen: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), gerasterter Datensatz LDEM_16. NASA / GSFC / LOLA Science Team.
 - Fotos: NASA Lunar Reconnaissance Orbiter Camera (LROC), globales Mosaik der Wide Angle Camera. NASA / GSFC / Arizona State University.
 - Landefähre: Modell von John M. Knight.
+>>>
+
+# ---- Skyline --------------------------------------------------------------------
+Skyline.label.Speed = Tempo
+Skyline.label.BuildingHeight = Gebäudehöhe
+Skyline.label.Buildings = Gebäude
+Skyline.label.Lights = Fensterlichter
+Skyline.label.Stars = Sterne
+Skyline.label.ShootingStars = Sternschnuppen
+Skyline.label.Flasher = Dach-Warnlicht
+Skyline.label.PixelSize = Pixelgröße
+Skyline.label.NewCityMinutes = Neue Stadt alle
+Skyline.label.Sound = Stadtgeräusche
+Skyline.label.Volume = Lautstärke
+
+Skyline.help <<<
+# Skyline: was jede Einstellung bewirkt
+Der Bildschirmschoner zeigt die Silhouette einer Stadt bei Nacht, gezeichnet in großen quadratischen Pixeln: Gebäude wachsen eines nach dem anderen aus der Dunkelheit, ihre Fenster leuchten nach und nach auf, darüber gehen die Sterne auf, und ab und zu zieht eine Sternschnuppe über den Himmel. Nach einer Weile verblasst die Stadt, und eine neue entsteht.
+
+## Tempo | 10 % bis 300 %, Standard 100 %
+Wie schnell die Szene entsteht. Bei 100 % braucht eine Stadt etwa drei Minuten, um aus dem Schwarz aufzutauchen. Wie voll die Stadt am Ende wird, ändert sich dadurch nicht.
+
+## Gebäudehöhe | 10 % bis 90 %, Standard 35 %
+Wie hoch ein Gebäude höchstens werden kann, als Anteil an der Höhe des Bildschirms.
+
+## Gebäude | 10 bis 300, Standard 70
+Wie viele Gebäude entlang der Skyline stehen, je 1920 Zellen Bildbreite: Mehr ergibt eine dichtere Stadt.
+
+## Fensterlichter | Keine bis 300 %, Standard 100 %
+Wie viele Fenster am Ende erleuchtet sind. Bei „Keine“ bleibt die Stadt dunkel.
+
+## Sterne | Keine bis 300 %, Standard 100 %
+Wie voll der Himmel am Ende wird. Bei „Keine“ bleibt er leer.
+
+## Sternschnuppen | Keine bis 20 pro Minute, Standard 5
+Wie viele Sternschnuppen im Durchschnitt pro Minute über den Himmel ziehen.
+
+## Dach-Warnlicht | Ein oder Aus, Standard Ein
+Ein blinkendes rotes Licht auf dem höchsten Gebäude.
+
+## Pixelgröße | Auto bis 8 px, Standard Auto
+Wie viele Bildschirmpixel jedes gezeichnete Pixel einnimmt. Größer wirkt klobiger und nostalgischer.
+- Auto: 2 auf einem 1080p-Bildschirm, 4 auf einem 4K-Bildschirm.
+
+## Neue Stadt alle | Nie bis 60 Minuten, Standard 20
+Wie lange eine Stadt stehen bleibt, bevor sie verblasst und eine neue Skyline entsteht. Bei „Nie“ bleibt es bei derselben Stadt.
+
+## Stadtgeräusche | Ein oder Aus, Standard Aus
+Spielt in Dauerschleife eine fünfminütige Aufnahme der Stadt bei Nacht ab, solange der Bildschirmschoner läuft: Verkehr und das ferne Summen von Brooklyn, ab und zu mit einer weit entfernten Polizeisirene. Anfangs ist das ausgeschaltet, damit ein Bildschirmschoner niemanden mit Geräuschen überrascht. In der kleinen Vorschau der Bildschirmschonereinstellungen wird nie etwas abgespielt.
+
+## Lautstärke | Stumm bis 100 %, Standard 40 %
+Wie laut die Stadtgeräusche sind.
+
+## Die Schaltflächen
+- Standard: setzt jedes Steuerelement auf seinen Standardwert zurück. Gespeichert wird erst, wenn Sie OK drücken.
+- OK: speichert die Einstellungen. Sie gelten ab dem nächsten Start des Bildschirmschoners.
+- Abbrechen: schließt, ohne zu speichern.
+
+## Quellenangaben
+- Stadtgeräusche: eine nächtliche Aufnahme von einem Dach in Brooklyn von SpliceSound und eine ferne Polizeisirene von kyles, beide von Freesound und für jeden frei verwendbar (CC0).
+>>>
+
+# ---- Flying Orions ---------------------------------------------------------------
+FlyingOrions.label.Count = Raumschiffe
+FlyingOrions.label.Speed = Tempo
+FlyingOrions.label.Folding = Solarflügel falten
+FlyingOrions.label.Stars = Sterne
+FlyingOrions.label.PixelSize = Pixelgröße
+FlyingOrions.label.Avoidance = Einander ausweichen
+FlyingOrions.label.ThrusterSound = Triebwerksgeräusch
+FlyingOrions.label.Volume = Lautstärke
+
+FlyingOrions.help <<<
+# Flying Orions: was jede Einstellung bewirkt
+Der Bildschirmschoner zeigt einen Himmel voller Raumschiffe, die vor den Sternen vorbeifliegen, gezeichnet als Pixel-Art. Ab und zu faltet jedes seine Solarflügel ein und öffnet sie wieder, und ein Raumschiff, das mit einem anderen zusammenzustoßen droht, weicht mit seinen Steuerdüsen zur Seite aus.
+
+## Raumschiffe | 1 bis 40, Standard 10
+Wie viele Raumschiffe auf jedem Monitor unterwegs sind.
+
+## Tempo | 25 % bis 300 %, Standard 100 %
+Wie schnell sie fliegen. Jedes Raumschiff hat sein eigenes Tempo innerhalb einer gewissen Spanne, sodass die schnelleren die langsameren überholen.
+
+## Solarflügel falten | Aus bis 300 %, Standard 100 %
+Wie oft die Solarflügel eingefaltet und wieder geöffnet werden: bei 100 % etwa alle sieben Sekunden. Bei „Aus“ bleiben sie offen.
+
+## Sterne | Keine bis 300 %, Standard 100 %
+Wie viele Sterne im Hintergrund stehen. Bei „Keine“ bleibt der Himmel schwarz.
+
+## Pixelgröße | Auto bis 6 px, Standard Auto
+Wie viele Bildschirmpixel jedes Pixel der Raumschiffe einnimmt.
+- Auto: 1 auf einem 1080p-Bildschirm, 2 auf einem 1440p- oder 4K-Bildschirm.
+
+## Einander ausweichen | Ein oder Aus, Standard Ein
+- Ein: Ein Raumschiff, das mit einem anderen zusammenzustoßen droht, faltet seine Solarflügel ein, weicht mit einem Schub seiner Steuerdüsen zur Seite aus und öffnet sie in seiner neuen Bahn wieder.
+- Aus: Sie fliegen durcheinander hindurch.
+
+## Triebwerksgeräusch | Ein oder Aus, Standard Ein
+Ein kurzes Zischen bei jeder Zündung der Steuerdüsen: zwei bei jedem Ausweichmanöver, eines zum Losfliegen und eines zum Anhalten. In der kleinen Vorschau der Bildschirmschonereinstellungen wird es nie abgespielt.
+
+## Lautstärke | Stumm bis 100 %, Standard 40 %
+Wie laut das Triebwerksgeräusch ist.
+
+## Die Schaltflächen
+- Standard: setzt jedes Steuerelement auf seinen Standardwert zurück. Gespeichert wird erst, wenn Sie OK drücken.
+- OK: speichert die Einstellungen. Sie gelten ab dem nächsten Start des Bildschirmschoners.
+- Abbrechen: schließt, ohne zu speichern.
+
+## Quellenangaben
+- Raumschiffe: für diesen Bildschirmschoner gezeichnet; das Design ist vom Orion-Raumschiff der NASA inspiriert.
+- Triebwerksgeräusch: für diesen Bildschirmschoner aus geformtem Rauschen erzeugt.
+>>>
+
+# ---- Storm -------------------------------------------------------------------------
+Storm.label.Rain = Regen
+Storm.label.Wind = Wind
+Storm.label.Lightning = Blitze
+Storm.label.StormArc = Gewitter schwillt an und ab
+Storm.label.GentleFlashes = Sanfte Blitze
+Storm.label.PixelSize = Pixelgröße
+Storm.label.Sound = Gewittergeräusch
+Storm.label.Volume = Lautstärke
+
+Storm.help <<<
+# Storm: was jede Einstellung bewirkt
+Der Bildschirmschoner zeigt ein Gewitter bei Nacht: Regen, der in die Tiefe gestaffelt fällt und von Windböen verweht wird, und Blitze, die die Wolken erhellen, abgestimmt auf den Donner eines echten Gewitters.
+
+## Regen | 10 % bis 300 %, Standard 100 %
+Wie viele Regentropfen auf dem Höhepunkt des Gewitters fallen.
+
+## Wind | Ruhig bis 300 %, Standard 100 %
+Wie schräg der Regen fällt und wie stark der Wind in Böen weht. Bei „Ruhig“ fällt er senkrecht herab.
+
+## Blitze | Keine bis 300 %, Standard 100 %
+Wie oft es blitzt: bei 100 % etwa alle sechs Sekunden, auf dem Höhepunkt des Gewitters. Bei „Keine“ gibt es keine Blitze.
+
+## Gewitter schwillt an und ab | Ein oder Aus, Standard Ein
+- Ein: Regen, Böen und Blitze nehmen über etwa fünf Minuten gemeinsam zu und wieder ab, wie bei einem echten Gewitter, das vorüberzieht.
+- Aus: Das Gewitter bleibt in voller Stärke.
+
+## Sanfte Blitze | Ein oder Aus, Standard Ein
+- Ein: Jeder Blitz besteht aus höchstens zwei Lichtimpulsen, mindestens eine Fünftelsekunde auseinander und unter halber Helligkeit, mit mindestens einer Sekunde zwischen zwei Blitzen. Schnelles, helles Flackern ist für jeden unangenehm und für Menschen mit fotosensitiver Epilepsie eine echte Gefahr.
+- Aus: Ein Blitz kann aus bis zu vier schnellen Impulsen in voller Helligkeit bestehen.
+
+## Pixelgröße | Auto bis 6 px, Standard Auto
+Wie viele Bildschirmpixel jedes gezeichnete Pixel einnimmt.
+- Auto: 2 auf einem 1080p- oder 1440p-Bildschirm, 4 auf einem 4K-Bildschirm.
+
+## Gewittergeräusch | Ein oder Aus, Standard Ein
+Spielt eine 17-minütige Aufnahme eines echten Gewitters ab und stimmt die Blitze auf dessen Donner ab. In der kleinen Vorschau der Bildschirmschonereinstellungen wird es nie abgespielt.
+
+## Lautstärke | Stumm bis 100 %, Standard 40 %
+Wie laut das Gewittergeräusch ist.
+
+## Die Schaltflächen
+- Standard: setzt jedes Steuerelement auf seinen Standardwert zurück. Gespeichert wird erst, wenn Sie OK drücken.
+- OK: speichert die Einstellungen. Sie gelten ab dem nächsten Start des Bildschirmschoners.
+- Abbrechen: schließt, ohne zu speichern.
+
+## Quellenangaben
+- Gewittergeräusch: „Thunderstorm after hot summer day“ von stephan, von Wikimedia Commons, gemeinfrei.
+>>>
+
+# ---- Gotham Skyline --------------------------------------------------------------
+GothamSkyline.label.Speed = Bautempo
+GothamSkyline.label.BuildingHeight = Gebäudehöhe
+GothamSkyline.label.Buildings = Gebäude
+GothamSkyline.label.Blimps = Luftschiffe
+GothamSkyline.label.BlimpSpeed = Luftschiff-Tempo
+GothamSkyline.label.Searchlights = Suchscheinwerfer
+GothamSkyline.label.Flashers = Dach-Warnlichter
+GothamSkyline.label.PixelSize = Pixelgröße
+GothamSkyline.label.HoldMinutes = Fertige Stadt behalten
+GothamSkyline.label.Drift = Wolkenzug
+GothamSkyline.label.Smoke = Schornsteinrauch
+GothamSkyline.label.GraphicsCard = Grafikkarte verwenden
+GothamSkyline.label.SmoothEdges = Kanten glätten
+GothamSkyline.label.PatrolBoat = Hafen-Patrouillenboot
+GothamSkyline.label.Moon = Mond
+GothamSkyline.label.Fog = Hafennebel
+GothamSkyline.label.Ships = Ozeandampfer und Frachter
+GothamSkyline.label.Traffic = Züge und Verkehr
+
+GothamSkyline.help <<<
+# Gotham Skyline: was jede Einstellung bewirkt
+Der Bildschirmschoner zeigt eine Art-déco-Stadt unter einem roten Nachthimmel, dreidimensional an einem Hafen erbaut. Sie wächst Turm für Turm, zuerst die Uferfront und danach jede Reihe dahinter, bis fünf Reihen hintereinander stehen; dann verweilt sie, während sich das Wasser kräuselt, Luftschiffe die Straßen mit ihren Scheinwerfern absuchen und Schiffe den Hafen queren, bevor sie verblasst und eine neue Stadt beginnt.
+
+## Bautempo | 10 % bis 400 %, Standard 100 %
+Wie schnell sich die Stadt füllt. Bei 100 % braucht eine ganze Stadt etwa dreieinhalb Minuten.
+
+## Gebäudehöhe | 40 % bis 120 %, Standard 100 %
+Macht jeden Turm höher oder niedriger.
+
+## Gebäude | 40 % bis 250 %, Standard 100 %
+Wie dicht die Türme in jeder Reihe stehen.
+
+## Luftschiffe | Keine bis 8, Standard 3
+Wie viele Polizei-Luftschiffe in der Luft sind. Bei „Keine“ gibt es keine.
+
+## Luftschiff-Tempo | 10 % bis 400 %, Standard 100 %
+Wie schnell die Luftschiffe fliegen. Bei 100 % braucht eines zwischen zwei und knapp fünf Minuten, um das Bild zu durchqueren.
+
+## Suchscheinwerfer | Ein oder Aus, Standard Ein
+Ob die Suchscheinwerfer der Luftschiffe und des Patrouillenboots eingeschaltet werden.
+
+## Dach-Warnlichter | Ein oder Aus, Standard Ein
+Blinkende rote Lichter auf den höheren Türmen.
+
+## Pixelgröße | Auto bis 8 px, Standard Auto
+Wie viele Bildschirmpixel jede Zelle des Bildes einnimmt. Ein größerer Wert wirkt klobiger und macht weniger Arbeit beim Zeichnen.
+- Auto: 1 auf einem 1080p- oder 1440p-Bildschirm, also die volle Detailschärfe des Bildschirms; 2 auf einem 4K-Bildschirm.
+
+## Fertige Stadt behalten | Endlos bis 60 Minuten, Standard 5
+Wie lange eine fertige Stadt stehen bleibt, bevor sie verblasst und eine neue beginnt. Bei „Endlos“ bleibt sie für immer.
+
+## Wolkenzug | Stillstand bis 400 %, Standard 100 %
+Wie schnell die Wolken von links nach rechts über den Himmel gleiten. Bei 100 % braucht eine Wolke etwa fünf Minuten, um einen 1080p-Bildschirm zu überqueren. Bei „Stillstand“ stehen sie still.
+
+## Schornsteinrauch | Ein oder Aus, Standard Ein
+Rauch, der aus den Schornsteinen des Chemiewerks aufsteigt und nach rechts davonweht.
+
+## Grafikkarte verwenden | Ein oder Aus, Standard Ein
+- Ein: Himmel, Wasser und Rauch werden von der Grafikkarte gezeichnet (Direct3D 11).
+- Aus: Alles wird vom Prozessor gezeichnet. Das Bild ist dasselbe, wird nur langsamer gezeichnet.
+Versagt die Grafikkarte, wechselt der Bildschirmschoner von selbst zum Prozessor und schreibt den Grund in C:\ProgramData\RetroSaver\gotham-gpu.log.
+
+## Kanten glätten | Ein oder Aus, Standard Ein
+Entfernt die Treppenstufen an schrägen Kanten. Dafür wird die Grafikkarte gebraucht: Ist „Grafikkarte verwenden“ aus, bewirkt diese Einstellung nichts.
+
+## Hafen-Patrouillenboot | Ein oder Aus, Standard Ein
+Ein kleines, maßstabsgetreues Polizeiboot, das im Hafen hin und her patrouilliert und mit seinem Suchscheinwerfer über das Wasser und die Uferfront streicht. Das Licht folgt der Einstellung „Suchscheinwerfer“.
+
+## Mond | Ein oder Aus, Standard Ein
+Ein Vollmond, der einmal pro Stunde über den Himmel zieht, hinter den Türmen und den Wolken, und sich im Hafen spiegelt.
+
+## Hafennebel | Ein oder Aus, Standard Ein
+Niedrige Nebelbänke, die an der Uferfront entlangziehen und den Fuß ihrer Gebäude verschleiern, und ein Nebelschleier auf dem Hafen und flussaufwärts, zum Ufer hin dichter. Dafür wird die Grafikkarte gebraucht.
+
+## Ozeandampfer und Frachter | Ein oder Aus, Standard Ein
+Ein Ozeandampfer aus den 1930er-Jahren und ein Frachtschiff, beide maßstabsgetreu, die von Zeit zu Zeit langsam den Hafen durchqueren. Der Frachter legt an der Hafenmauer an, wenn dort Platz für ihn ist.
+
+## Züge und Verkehr | Ein oder Aus, Standard Ein
+Die Züge auf der Hochbahn und die Autos auf der Hochstraße. Die Viadukte selbst werden immer gebaut.
+
+## Die Schaltflächen
+- Standard: setzt jedes Steuerelement auf seinen Standardwert zurück. Gespeichert wird erst, wenn Sie OK drücken.
+- OK: speichert die Einstellungen. Sie gelten ab dem nächsten Start des Bildschirmschoners.
+- Abbrechen: schließt, ohne zu speichern.
+
+## Über Gotham Skyline
+Gotham Skyline ist eine Hommage an den Stil der Stadthintergründe in Zeichentrickfilmen der 1990er-Jahre. Jedes Gebäude, jede Brücke und jede Wolke erzeugt der Bildschirmschoner selbst. Er steht in keiner Verbindung zu DC Comics oder Warner Bros. und wird von ihnen weder unterstützt noch empfohlen.
 >>>

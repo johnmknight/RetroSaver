@@ -6,6 +6,7 @@ unit.percent = {n} %
 unit.seconds = {n} s
 unit.minutes = {n} min
 unit.pixels = {n} px
+unit.per_minute = {n} / min
 word.On = Activé
 word.Off = Désactivé
 word.Auto = Auto
@@ -128,4 +129,254 @@ Chaque altitude et chaque photographie de cet économiseur d'écran a été mesu
 - Altitudes: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), jeu de données maillées LDEM_16. NASA / GSFC / LOLA Science Team.
 - Photographies: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaïque globale de la Wide Angle Camera. NASA / GSFC / Arizona State University.
 - Atterrisseur: modèle de John M. Knight.
+>>>
+
+# ---- Skyline --------------------------------------------------------------------
+Skyline.label.Speed = Vitesse
+Skyline.label.BuildingHeight = Hauteur des immeubles
+Skyline.label.Buildings = Immeubles
+Skyline.label.Lights = Fenêtres éclairées
+Skyline.label.Stars = Étoiles
+Skyline.label.ShootingStars = Étoiles filantes
+Skyline.label.Flasher = Feu clignotant sur le toit
+Skyline.label.PixelSize = Taille des pixels
+Skyline.label.NewCityMinutes = Nouvelle ville toutes les
+Skyline.label.Sound = Son de la ville
+Skyline.label.Volume = Volume
+
+Skyline.help <<<
+# Skyline : le rôle de chaque réglage
+L'économiseur d'écran dessine la silhouette d'une ville la nuit, en gros pixels carrés : les immeubles sortent de l'obscurité un par un, leurs fenêtres s'allument quelques-unes à la fois, les étoiles apparaissent au-dessus d'eux et, de temps en temps, une étoile filante traverse le ciel. Au bout d'un moment, la ville s'efface et une nouvelle prend sa place.
+
+## Vitesse | 10 % à 300 %, 100 % par défaut
+La vitesse à laquelle la scène se met en place. À 100 %, une ville met environ trois minutes à surgir du noir. Ce réglage ne change pas le remplissage final de la ville.
+
+## Hauteur des immeubles | 10 % à 90 %, 35 % par défaut
+La hauteur maximale d'un immeuble, en proportion de la hauteur de l'écran.
+
+## Immeubles | 10 à 300, 70 par défaut
+Le nombre d'immeubles le long de la ligne d'horizon, pour 1920 cellules de largeur d'image : plus il y en a, plus la ville est dense.
+
+## Fenêtres éclairées | Aucun à 300 %, 100 % par défaut
+Le nombre de fenêtres allumées au final. Avec Aucun, la ville reste dans le noir.
+
+## Étoiles | Aucun à 300 %, 100 % par défaut
+Le remplissage final du ciel. Avec Aucun, il reste vide.
+
+## Étoiles filantes | Aucun à 20 par minute, 5 par défaut
+Le nombre moyen d'étoiles filantes qui traversent le ciel chaque minute.
+
+## Feu clignotant sur le toit | activé ou désactivé, activé par défaut
+Un feu rouge clignotant au sommet de l'immeuble le plus haut.
+
+## Taille des pixels | Auto à 8 px, Auto par défaut
+Le nombre de pixels de l'écran occupés par chaque pixel dessiné. Plus la taille est grande, plus l'image est pixelisée et rétro.
+- Auto: 2 sur un écran 1080p, 4 sur un écran 4K.
+
+## Nouvelle ville toutes les | Jamais à 60 minutes, 20 par défaut
+Combien de temps une ville reste affichée avant de s'effacer pour laisser place à une nouvelle. Avec Jamais, la ville reste la même.
+
+## Son de la ville | activé ou désactivé, désactivé par défaut
+Diffuse en boucle un enregistrement de cinq minutes de la ville la nuit, tant que l'économiseur d'écran est affiché : la circulation et la rumeur lointaine de Brooklyn, avec de temps en temps une sirène de police au loin. Il est désactivé au départ, pour qu'un économiseur d'écran ne surprenne jamais personne avec du bruit. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
+
+## Volume | Muet à 100 %, 40 % par défaut
+Le volume du son de la ville.
+
+## Les boutons
+- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler: ferme sans enregistrer.
+
+## Crédits
+- Son de la ville: un enregistrement nocturne réalisé sur un toit de Brooklyn par SpliceSound, et une sirène de police lointaine par kyles, tous deux issus de Freesound et libres d'utilisation pour tous (CC0).
+>>>
+
+# ---- Flying Orions ---------------------------------------------------------------
+FlyingOrions.label.Count = Vaisseaux
+FlyingOrions.label.Speed = Vitesse
+FlyingOrions.label.Folding = Repliage des panneaux
+FlyingOrions.label.Stars = Étoiles
+FlyingOrions.label.PixelSize = Taille des pixels
+FlyingOrions.label.Avoidance = Évitement mutuel
+FlyingOrions.label.ThrusterSound = Son des propulseurs
+FlyingOrions.label.Volume = Volume
+
+FlyingOrions.help <<<
+# Flying Orions : le rôle de chaque réglage
+L'économiseur d'écran montre un ciel rempli de vaisseaux spatiaux qui passent devant les étoiles, dessinés en pixel art. De temps en temps, chacun replie ses panneaux solaires puis les déploie à nouveau, et un vaisseau sur le point d'en percuter un autre s'écarte de sa route d'un coup de propulseurs.
+
+## Vaisseaux | 1 à 40, 10 par défaut
+Le nombre de vaisseaux en vol sur chaque écran.
+
+## Vitesse | 25 % à 300 %, 100 % par défaut
+La vitesse de vol. Chaque vaisseau a sa propre vitesse dans une certaine plage, si bien que les plus rapides dépassent les plus lents.
+
+## Repliage des panneaux | Désactivé à 300 %, 100 % par défaut
+La fréquence à laquelle les panneaux solaires se replient puis se déploient à nouveau : environ toutes les sept secondes à 100 %. Avec Désactivé, ils restent déployés.
+
+## Étoiles | Aucun à 300 %, 100 % par défaut
+Le nombre d'étoiles à l'arrière-plan. Avec Aucun, le ciel reste noir.
+
+## Taille des pixels | Auto à 6 px, Auto par défaut
+Le nombre de pixels de l'écran occupés par chaque pixel des vaisseaux.
+- Auto: 1 sur un écran 1080p, 2 sur un écran 1440p ou 4K.
+
+## Évitement mutuel | activé ou désactivé, activé par défaut
+- Activé: un vaisseau sur le point d'en heurter un autre replie ses panneaux, s'écarte d'une poussée de ses propulseurs, puis les déploie à nouveau dans son nouveau couloir.
+- Désactivé: ils se traversent les uns les autres.
+
+## Son des propulseurs | activé ou désactivé, activé par défaut
+Un bref sifflement à chaque allumage des propulseurs : deux pour chaque écart, un pour démarrer et un pour s'arrêter. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
+
+## Volume | Muet à 100 %, 40 % par défaut
+Le volume du son des propulseurs.
+
+## Les boutons
+- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler: ferme sans enregistrer.
+
+## Crédits
+- Vaisseaux: dessinés pour cet économiseur d'écran ; leur design s'inspire du vaisseau Orion de la NASA.
+- Son des propulseurs: créé pour cet économiseur d'écran à partir d'un bruit façonné.
+>>>
+
+# ---- Storm -------------------------------------------------------------------------
+Storm.label.Rain = Pluie
+Storm.label.Wind = Vent
+Storm.label.Lightning = Éclairs
+Storm.label.StormArc = Montée et déclin de l'orage
+Storm.label.GentleFlashes = Éclairs atténués
+Storm.label.PixelSize = Taille des pixels
+Storm.label.Sound = Son de l'orage
+Storm.label.Volume = Volume
+
+Storm.help <<<
+# Storm : le rôle de chaque réglage
+L'économiseur d'écran montre un orage la nuit : une pluie qui tombe en profondeur, poussée par des rafales de vent, et des éclairs qui illuminent les nuages, synchronisés avec le tonnerre d'un véritable orage.
+
+## Pluie | 10 % à 300 %, 100 % par défaut
+Le nombre de gouttes de pluie qui tombent au plus fort de l'orage.
+
+## Vent | Calme à 300 %, 100 % par défaut
+L'inclinaison de la pluie et la force des rafales. Avec Calme, elle tombe tout droit.
+
+## Éclairs | Aucun à 300 %, 100 % par défaut
+La fréquence des éclairs : environ toutes les six secondes à 100 %, au plus fort de l'orage. Avec Aucun, il n'y a plus d'éclairs.
+
+## Montée et déclin de l'orage | activé ou désactivé, activé par défaut
+- Activé: la pluie, les rafales et les éclairs montent et retombent ensemble sur environ cinq minutes, comme un véritable orage qui passe.
+- Désactivé: l'orage reste à pleine puissance.
+
+## Éclairs atténués | activé ou désactivé, activé par défaut
+- Activé: chaque éclair compte au plus deux impulsions, espacées d'au moins un cinquième de seconde et à moins de la moitié de la luminosité, avec au moins une seconde entre deux éclairs. Les flashs rapides et intenses sont désagréables pour tout le monde et représentent un réel danger pour les personnes atteintes d'épilepsie photosensible.
+- Désactivé: un éclair peut compter jusqu'à quatre impulsions rapides à pleine luminosité.
+
+## Taille des pixels | Auto à 6 px, Auto par défaut
+Le nombre de pixels de l'écran occupés par chaque pixel dessiné.
+- Auto: 2 sur un écran 1080p ou 1440p, 4 sur un écran 4K.
+
+## Son de l'orage | activé ou désactivé, activé par défaut
+Diffuse un enregistrement de 17 minutes d'un véritable orage, et synchronise les éclairs avec son tonnerre. Il n'est jamais diffusé dans le petit aperçu des Paramètres de l'écran de veille.
+
+## Volume | Muet à 100 %, 40 % par défaut
+Le volume du son de l'orage.
+
+## Les boutons
+- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler: ferme sans enregistrer.
+
+## Crédits
+- Son de l'orage: « Thunderstorm after hot summer day » par stephan, issu de Wikimedia Commons, dans le domaine public.
+>>>
+
+# ---- Gotham Skyline --------------------------------------------------------------
+GothamSkyline.label.Speed = Vitesse de construction
+GothamSkyline.label.BuildingHeight = Hauteur des immeubles
+GothamSkyline.label.Buildings = Immeubles
+GothamSkyline.label.Blimps = Dirigeables
+GothamSkyline.label.BlimpSpeed = Vitesse des dirigeables
+GothamSkyline.label.Searchlights = Projecteurs
+GothamSkyline.label.Flashers = Feux clignotants sur les toits
+GothamSkyline.label.PixelSize = Taille des pixels
+GothamSkyline.label.HoldMinutes = Durée de la ville achevée
+GothamSkyline.label.Drift = Dérive des nuages
+GothamSkyline.label.Smoke = Fumée des cheminées
+GothamSkyline.label.GraphicsCard = Utiliser la carte graphique
+GothamSkyline.label.SmoothEdges = Lissage des contours
+GothamSkyline.label.PatrolBoat = Vedette de police du port
+GothamSkyline.label.Moon = Lune
+GothamSkyline.label.Fog = Brume du port
+GothamSkyline.label.Ships = Paquebot et cargo
+GothamSkyline.label.Traffic = Trains et circulation
+
+GothamSkyline.help <<<
+# Gotham Skyline : le rôle de chaque réglage
+L'économiseur d'écran montre une ville Art déco sous un ciel nocturne rouge, construite en trois dimensions au bord d'un port. Elle grandit tour après tour, d'abord le front de mer puis chaque rangée derrière, jusqu'à ce que cinq rangées se dressent l'une derrière l'autre ; elle reste alors affichée, avec l'eau qui ondule, des dirigeables qui fouillent les rues de leurs projecteurs et des navires qui traversent le port, avant de s'effacer pour laisser place à une nouvelle ville.
+
+## Vitesse de construction | 10 % à 400 %, 100 % par défaut
+La vitesse à laquelle la ville se remplit. À 100 %, une ville entière prend environ trois minutes et demie.
+
+## Hauteur des immeubles | 40 % à 120 %, 100 % par défaut
+Rend toutes les tours plus hautes ou plus basses.
+
+## Immeubles | 40 % à 250 %, 100 % par défaut
+La densité des tours dans chaque rangée.
+
+## Dirigeables | Aucun à 8, 3 par défaut
+Le nombre de dirigeables de police dans les airs. Avec Aucun, il n'y en a pas.
+
+## Vitesse des dirigeables | 10 % à 400 %, 100 % par défaut
+La vitesse de vol des dirigeables. À 100 %, il faut à chacun entre deux et presque cinq minutes pour traverser l'image.
+
+## Projecteurs | activé ou désactivé, activé par défaut
+Indique si les projecteurs des dirigeables, et celui de la vedette, s'allument.
+
+## Feux clignotants sur les toits | activé ou désactivé, activé par défaut
+Des feux rouges clignotants au sommet des tours les plus hautes.
+
+## Taille des pixels | Auto à 8 px, Auto par défaut
+Le nombre de pixels de l'écran occupés par chaque cellule de l'image. Une taille plus grande donne un aspect plus pixelisé et demande moins de travail pour dessiner l'image.
+- Auto: 1 sur un écran 1080p ou 1440p, soit tout le détail de l'écran ; 2 sur un écran 4K.
+
+## Durée de la ville achevée | Toujours à 60 minutes, 5 par défaut
+Combien de temps une ville achevée reste affichée avant de s'effacer pour laisser place à une nouvelle. Avec Toujours, elle reste affichée.
+
+## Dérive des nuages | Immobile à 400 %, 100 % par défaut
+La vitesse à laquelle les nuages glissent dans le ciel, de gauche à droite. À 100 %, un nuage met environ cinq minutes à traverser un écran 1080p. Avec Immobile, ils ne bougent plus.
+
+## Fumée des cheminées | activé ou désactivé, activé par défaut
+De la fumée qui s'élève des cheminées de l'usine chimique et s'en va vers la droite.
+
+## Utiliser la carte graphique | activé ou désactivé, activé par défaut
+- Activé: le ciel, l'eau et la fumée sont dessinés par la carte graphique (Direct3D 11).
+- Désactivé: tout est dessiné par le processeur. L'image est la même, simplement plus lente à dessiner.
+Si la carte graphique rencontre un problème, l'économiseur d'écran passe de lui-même au processeur et en indique la raison dans C:\ProgramData\RetroSaver\gotham-gpu.log.
+
+## Lissage des contours | activé ou désactivé, activé par défaut
+Supprime l'effet d'escalier sur les bords en biais. Ce réglage nécessite la carte graphique : si Utiliser la carte graphique est désactivé, il est sans effet.
+
+## Vedette de police du port | activé ou désactivé, activé par défaut
+Une petite vedette de police, à l'échelle, qui patrouille d'un bout à l'autre du port en balayant de son projecteur l'eau et le front de mer. Sa lumière suit le réglage Projecteurs.
+
+## Lune | activé ou désactivé, activé par défaut
+Une pleine lune qui traverse le ciel une fois par heure, derrière les tours et les nuages, et se reflète dans le port.
+
+## Brume du port | activé ou désactivé, activé par défaut
+Des bancs de brume bas qui dérivent le long du front de mer et voilent le pied de ses immeubles, et une nappe de brume sur le port et en remontant le fleuve, plus épaisse vers la rive. Ce réglage nécessite la carte graphique.
+
+## Paquebot et cargo | activé ou désactivé, activé par défaut
+Un paquebot des années 1930 et un cargo, à l'échelle, qui traversent chacun lentement le port de temps à autre. Le cargo s'amarre au quai quand il y a de la place pour lui.
+
+## Trains et circulation | activé ou désactivé, activé par défaut
+Les trains sur la voie ferrée aérienne et les voitures sur la voie express surélevée. Les viaducs eux-mêmes sont toujours construits.
+
+## Les boutons
+- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler: ferme sans enregistrer.
+
+## À propos
+Gotham Skyline est un hommage au style des décors urbains des films d'animation des années 1990. Chaque immeuble, chaque pont et chaque nuage est créé par l'économiseur d'écran lui-même. Il n'est ni affilié à DC Comics ou Warner Bros., ni approuvé par eux.
 >>>

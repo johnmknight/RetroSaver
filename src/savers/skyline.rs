@@ -114,7 +114,7 @@ pub static SPEC: Spec = Spec {
     title: "RetroSaver Skyline",
     registry_key: REGISTRY_KEY,
     defs: &DEFS,
-    help: None,
+    help: Some("Skyline.help"),
     credit: None,
     create,
     pixel_size,
