@@ -1,0 +1,131 @@
+# RetroSaver - Português do Brasil (Brazilian Portuguese). Translated from en.txt; see that file for the format.
+
+# ---- numbers and units --------------------------------------------------------
+number.decimal = ,
+unit.percent = {n}%
+unit.seconds = {n} s
+unit.minutes = {n} min
+unit.pixels = {n} px
+word.On = Ativado
+word.Off = Desativado
+word.Auto = Auto
+word.Forever = Sempre
+word.Still = Parado
+word.None = Nenhum
+word.Calm = Calmo
+word.Mute = Mudo
+word.Never = Nunca
+
+# ---- the settings dialog (every screensaver) ----------------------------------
+dialog.settings_title = Configurações de {name}
+dialog.help_title = Ajuda de {name}
+dialog.defaults = Padrões
+dialog.help = Ajuda
+dialog.ok = OK
+dialog.cancel = Cancelar
+dialog.close = Fechar
+
+# ---- Lunar Orbit ----------------------------------------------------------------
+LunarOrbit.label.Speed = Velocidade
+LunarOrbit.label.Zoom = Zoom (km por ponto)
+LunarOrbit.label.Direction = Movimento do solo
+LunarOrbit.label.Brightness = Brilho
+LunarOrbit.label.PhotoMix = Mistura de foto
+LunarOrbit.label.Crossfade = Transição automática
+LunarOrbit.label.HoldSeconds = Pausa entre transições
+LunarOrbit.label.FadeSeconds = Duração da transição
+LunarOrbit.label.Lander = Passagens do módulo
+LunarOrbit.label.LanderMinutes = Módulo a cada
+
+LunarOrbit.zoom = {zoom}x  {km} km
+LunarOrbit.direction.0 = Para baixo
+LunarOrbit.direction.1 = Para cima
+LunarOrbit.direction.2 = Esquerda
+LunarOrbit.direction.3 = Direita
+LunarOrbit.mix.contours = Curvas de nível
+LunarOrbit.mix.photo = Foto
+LunarOrbit.mix.both = {n}% ambas
+
+LunarOrbit.credit = Dados: NASA Lunar Reconnaissance Orbiter. Altitudes: LOLA, NASA / GSFC / LOLA Science Team. Fotografias: LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Obrigado, NASA!
+
+LunarOrbit.note.no_heights = Sem dados de elevação lunar: mostrando só a grade
+LunarOrbit.note.no_photo = Sem fotografias lunares: mostrando só as curvas de nível
+LunarOrbit.note.looked_for = Procurado: {file}
+LunarOrbit.note.where = ao lado da proteção de tela e em {folder}
+LunarOrbit.note.not_found = {file} não encontrado
+
+LunarOrbit.help <<<
+# Lunar Orbit: o que cada opção faz
+A proteção de tela mostra a superfície real da Lua passando devagar lá embaixo, como se você estivesse em órbita sobre ela: curvas de nível traçadas a partir das altitudes medidas pelo altímetro a laser da NASA, sobre uma grade de latitude e longitude que se move com o solo, de vez em quando se transformando em fotografias da NASA do mesmo terreno, e voltando.
+
+## Velocidade | 10% a 400%, padrão 100%
+A rapidez com que o solo passa. Em 100% você percorre cerca de 8 km de Lua por segundo, e uma volta completa na Lua leva uns 23 minutos; em 50% leva 46, e em 200%, uns 11.
+A velocidade é terreno percorrido, então com mais zoom a mesma velocidade atravessa a tela mais rápido, como aconteceria numa órbita mais baixa.
+
+## Zoom (km por ponto) | 0,9 a 10, padrão 1,9
+O quanto você está perto. O indicador mostra o zoom e quanto terreno um ponto da tela cobre: 1,00 km em 1,9. (Um ponto é 1/96 de polegada; num monitor com escala de 125% equivale a 1,25 pixel.) Valores maiores aproximam mais: mais detalhes, e o solo atravessa a tela mais rápido.
+O espaçamento das curvas de nível acompanha o zoom:
+- Abaixo de 1,3: uma curva a cada 500 m de altitude.
+- A partir de 1,3: uma curva a cada 250 m.
+- A partir de 3,4: uma curva a cada 100 m, o espaçamento dos mapas lunares reais da era Apollo.
+Cada quinta curva é desenhada mais grossa.
+Se o zoom escolhido deixar aparecer a borda do mapa em algum monitor, esse monitor aproxima só o suficiente para escondê-la. Numa tela larga com o solo se movendo para cima ou para baixo, isso pode acontecer abaixo de 1,8, mais ou menos.
+
+## Movimento do solo | Para baixo, Para cima, Esquerda ou Direita, padrão Para baixo
+Para que lado o solo se desloca na tela.
+- Para baixo: voando para leste, com o norte à esquerda.
+- Para cima: voando para oeste, com o norte à esquerda.
+- Esquerda: voando para leste, num mapa com o norte para cima.
+- Direita: voando para oeste, num mapa com o norte para cima.
+O mapa é girado, nunca espelhado, então é sempre uma vista fiel de cima.
+Ele cobre de 70 graus norte a 70 graus sul e, como qualquer mapa plano de um globo, se estica no sentido leste-oeste perto dessas bordas; com Para baixo ou Para cima dá para notar isso nas laterais esquerda e direita de uma tela larga.
+
+## Brilho | 20% a 300%, padrão 100%
+A intensidade das linhas: as curvas de nível, o tom uniforme onde elas se aglomeram e a grade. Não altera as fotografias, o leve clareamento das áreas altas nem o fundo escuro.
+
+## Mistura de foto | Curvas de nível a Foto, padrão Curvas de nível
+Só é usada quando a Transição automática está desativada: define a vista que fica na tela.
+- Curvas de nível: só o mapa de curvas de nível.
+- 1% a 50% ambas: a fotografia surge por baixo das curvas, até que em 50% as duas ficam com intensidade total.
+- 51% a 99% ambas: as curvas somem aos poucos sobre a fotografia.
+- Foto: só a fotografia.
+A grade permanece em todos os valores.
+
+## Transição automática | ativada ou desativada, padrão ativada
+- Ativada: a vista muda sozinha, sem parar. Mantém as curvas de nível, faz a transição para a fotografia, mantém a fotografia e volta. Todos os monitores fazem a transição ao mesmo tempo, e a Mistura de foto não é usada.
+- Desativada: a vista fica onde a Mistura de foto a deixa.
+
+## Pausa entre transições | 2 a 120 segundos, padrão 40
+Com a Transição automática ativada: quanto tempo cada vista fica antes da próxima transição.
+
+## Duração da transição | 1 a 40 segundos, padrão 10
+Com a Transição automática ativada: quanto tempo cada transição leva.
+Um ciclo completo, das curvas à fotografia e de volta, leva duas vezes a pausa mais duas vezes a transição: 100 segundos nos valores padrão.
+
+## Passagens do módulo | ativado ou desativado, padrão ativado
+De vez em quando um módulo lunar passa abaixo de você: cruza a tela no sentido contrário ao do solo. Ele muda com a vista: totalmente renderizado enquanto as fotografias aparecem e como desenho técnico enquanto as curvas de nível aparecem, com uma transição entre os dois junto com o mapa. Sobre as fotografias ele gira, se inclina e se desloca de um jeito um pouco diferente a cada vez, com os propulsores de atitude disparando em pulsos curtos para iniciar e parar cada manobra. A cada passagem ele também desce para uma órbita mais baixa como uma nave de verdade: vira com o motor principal para a frente e o aciona contra o movimento, para o alto da tela, desce bastante em direção à superfície (chegando a um terço do tamanho), aciona o motor de novo na mesma posição para se acomodar na órbita mais baixa e depois volta a ficar em pé.
+
+## Módulo a cada | 1 a 20 minutos, padrão 3
+Com que frequência o módulo aparece: o tempo entre o início de uma passagem e o início da seguinte. Cada passagem leva cerca de 50 segundos; com a transição temporizada ligada, cada uma é sincronizada para cruzar enquanto as fotografias aparecem, então a primeira vem depois de uns 45 segundos.
+
+## Os botões
+- Padrões: volta todos os controles ao valor padrão. Nada é salvo até você clicar em OK.
+- OK: salva as configurações. Elas valem a partir da próxima vez que a proteção de tela iniciar.
+- Cancelar: fecha sem salvar.
+
+## Se algo estiver faltando
+As altitudes e as fotografias são dois arquivos de dados instalados com a proteção de tela, lola_strip_2240x5760_i16.bin e wac_strip_2240x5760_u8.bin, em C:\ProgramData\RetroSaver. Se um deles estiver faltando, a proteção de tela continua funcionando e avisa na tela:
+- Sem altitudes: você vê só a grade.
+- Sem fotografias: você vê só as curvas de nível.
+
+## Obrigado, NASA!
+Cada altitude e cada fotografia desta proteção de tela foram medidas da órbita lunar pelo Lunar Reconnaissance Orbiter da NASA, que circula a Lua desde 2009, e a NASA oferece tudo de graça para quem quiser. Muito obrigado, NASA! E obrigado também às pessoas que tornaram isso possível:
+- O LOLA Science Team: no Goddard Space Flight Center da NASA, que construiu o altímetro a laser e mapeou as altitudes.
+- A equipe do LROC: na Arizona State University, que construiu a câmera e montou o mosaico de fotografias.
+- O Planetary Data System da NASA: que mantém tudo aberto para o mundo, as altitudes pelo seu Geosciences Node na Washington University in St. Louis e as fotografias pelo nó de dados do LROC na Arizona State University.
+
+## Créditos
+- Altitudes: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), registro de dados em grade LDEM_16. NASA / GSFC / LOLA Science Team.
+- Fotografias: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaico global da Wide Angle Camera. NASA / GSFC / Arizona State University.
+- Módulo lunar: modelo de John M. Knight.
+>>>

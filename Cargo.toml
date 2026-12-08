@@ -1,0 +1,66 @@
+# RetroSaver - native Windows screensavers (.scr).
+#
+# One library holds everything the screensavers share; each screensaver is a
+# three-line binary in src/bin/. A .scr file is an ordinary Windows .exe with
+# a different extension, so scripts/build.ps1 just builds the binaries and
+# copies each one to dist/ under its .scr name.
+#
+# Dependencies are deliberately minimal:
+#   windows-sys     raw Win32 bindings (windows, GDI, registry, controls).
+#                   No GPU crate: the picture is a small pixel buffer blown
+#                   up with GDI, which starts instantly and cannot fall over
+#                   on a graphics-driver problem.
+#   embed-manifest  (build only) embeds the application manifest that turns
+#                   on per-monitor DPI awareness and modern control styling,
+#                   without needing the Windows SDK resource compiler.
+
+[package]
+name = "retrosaver"
+version = "0.2.0"
+edition = "2021"
+description = "Native Windows screensavers in the spirit of the early-90s classics"
+license = "MIT"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "retrosaver-skyline"
+path = "src/bin/skyline.rs"
+
+[[bin]]
+name = "retrosaver-orions"
+path = "src/bin/orions.rs"
+
+[[bin]]
+name = "retrosaver-storm"
+path = "src/bin/storm.rs"
+
+[[bin]]
+name = "retrosaver-gotham"
+path = "src/bin/gotham.rs"
+
+[[bin]]
+name = "retrosaver-lunar"
+path = "src/bin/lunar.rs"
+
+[dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_UI_WindowsAndMessaging", "Win32_UI_Controls", "Win32_UI_HiDpi", "Win32_System_Registry", "Win32_System_LibraryLoader", "Win32_UI_Input_KeyboardAndMouse", "Win32_Media_Multimedia", "Win32_Globalization"] }
+# Direct3D 11, for the savers (Gotham Skyline, Lunar Orbit) that hand their
+# per-frame drawing to the graphics card. Direct3D is reached through COM interfaces,
+# which `windows-sys` deliberately leaves out; the `windows` crate is the
+# same bindings with them in. Only the graphics modules are switched on.
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11", "Win32_Graphics_Direct3D_Fxc", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common"] }
+
+[build-dependencies]
+embed-manifest = "1.5.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+# A screensaver has nothing useful to do with a panic except exit, and
+# aborting keeps the unwinding machinery out of the binary.
+panic = "abort"

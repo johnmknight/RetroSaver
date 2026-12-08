@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RetroSaver</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!--
+    One canvas, owned by whichever screensaver module is running.
+    The host (js/main.js) picks the module from the ?saver= query parameter,
+    so adding a new screensaver never means touching this file.
+  -->
+  <canvas id="stage"></canvas>
+
+  <!-- Key hints. Shown briefly on load and whenever the mouse moves. -->
+  <div id="hint">F fullscreen &middot; R new scene &middot; S setup</div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

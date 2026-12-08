@@ -1,0 +1,22 @@
+# Rust build output. dist\ holds the packaged .scr, rebuilt by
+# scripts\build.ps1, so it is not tracked either.
+target/
+dist/
+
+# Python (only used for the browser prototype's local static server)
+__pycache__/
+*.pyc
+.venv/
+
+# Per-machine Claude Code overrides
+.claude/settings.local.json
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Working pictures and recordings from the test and capture scripts: never
+# kept in the repository.
+docs/screenshots/
+docs/video/

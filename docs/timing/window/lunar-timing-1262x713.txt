@@ -1,0 +1,4 @@
+1262x713 pixels, 150 frames
+graphics card drawing a frame: median 0.019, 95% 0.088, worst 0.720 ms
+processor handing it over (draw + Present): median 0.091, 95% 0.138, worst 34.646 ms
+frame to frame: median 46.854, 95% 48.481, worst 79.664 ms

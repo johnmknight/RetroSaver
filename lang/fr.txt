@@ -1,0 +1,131 @@
+# RetroSaver - Français (French). Translated from en.txt; see that file for the format.
+
+# ---- numbers and units --------------------------------------------------------
+number.decimal = ,
+unit.percent = {n} %
+unit.seconds = {n} s
+unit.minutes = {n} min
+unit.pixels = {n} px
+word.On = Activé
+word.Off = Désactivé
+word.Auto = Auto
+word.Forever = Toujours
+word.Still = Immobile
+word.None = Aucun
+word.Calm = Calme
+word.Mute = Muet
+word.Never = Jamais
+
+# ---- the settings dialog (every screensaver) ----------------------------------
+dialog.settings_title = Paramètres de {name}
+dialog.help_title = Aide de {name}
+dialog.defaults = Par défaut
+dialog.help = Aide
+dialog.ok = OK
+dialog.cancel = Annuler
+dialog.close = Fermer
+
+# ---- Lunar Orbit ----------------------------------------------------------------
+LunarOrbit.label.Speed = Vitesse
+LunarOrbit.label.Zoom = Zoom (km par point)
+LunarOrbit.label.Direction = Défilement du sol
+LunarOrbit.label.Brightness = Luminosité
+LunarOrbit.label.PhotoMix = Mélange photo
+LunarOrbit.label.Crossfade = Fondu programmé
+LunarOrbit.label.HoldSeconds = Pause du fondu
+LunarOrbit.label.FadeSeconds = Durée du fondu
+LunarOrbit.label.Lander = Survols de l'atterrisseur
+LunarOrbit.label.LanderMinutes = Atterrisseur toutes les
+
+LunarOrbit.zoom = {zoom}x  {km} km
+LunarOrbit.direction.0 = Bas
+LunarOrbit.direction.1 = Haut
+LunarOrbit.direction.2 = Gauche
+LunarOrbit.direction.3 = Droite
+LunarOrbit.mix.contours = Contours
+LunarOrbit.mix.photo = Photo
+LunarOrbit.mix.both = {n} % les deux
+
+LunarOrbit.credit = Données : NASA Lunar Reconnaissance Orbiter. Altitudes : LOLA, NASA / GSFC / LOLA Science Team. Photographies : LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Merci à la NASA !
+
+LunarOrbit.note.no_heights = Aucune donnée d'altitude lunaire - affichage de la grille seule
+LunarOrbit.note.no_photo = Aucune photographie lunaire - affichage des contours seuls
+LunarOrbit.note.looked_for = Fichier recherché : {file}
+LunarOrbit.note.where = à côté de l'économiseur d'écran et dans {folder}
+LunarOrbit.note.not_found = {file} introuvable
+
+LunarOrbit.help <<<
+# Lunar Orbit : le rôle de chaque réglage
+L'économiseur d'écran fait défiler lentement sous vos yeux la véritable surface de la Lune, comme si vous étiez en orbite au-dessus d'elle : des courbes de niveau tracées à partir des altitudes mesurées par l'altimètre laser de la NASA, sur une grille de latitudes et de longitudes qui se déplace avec le sol, et qui laissent place de temps à autre aux photographies du même terrain prises par la NASA, avant de revenir.
+
+## Vitesse | 10 % à 400 %, 100 % par défaut
+La vitesse de défilement du sol. À 100 %, vous parcourez environ 8 km de Lune par seconde, et un tour complet de la Lune prend environ 23 minutes ; à 50 %, il en prend 46, à 200 % environ 11.
+La vitesse correspond au terrain parcouru : avec un zoom plus fort, la même vitesse fait défiler l'image plus vite à l'écran, comme depuis une orbite plus basse.
+
+## Zoom (km par point) | 0,9 à 10, 1,9 par défaut
+La distance à laquelle vous vous trouvez. L'indicateur affiche le zoom et la surface de sol couverte par un point de l'écran : 1,00 km à 1,9. (Un point vaut 1/96 de pouce ; sur un écran à 125 % de mise à l'échelle, il fait 1,25 pixel.) Plus la valeur est élevée, plus vous êtes près : plus de détails, et le sol traverse l'écran plus vite.
+L'espacement des courbes de niveau suit le zoom :
+- Sous 1,3: une courbe tous les 500 m d'altitude.
+- À partir de 1,3: une courbe tous les 250 m.
+- À partir de 3,4: une courbe tous les 100 m, l'espacement des véritables cartes lunaires de l'époque Apollo.
+Une courbe sur cinq est tracée plus épaisse.
+Si le zoom choisi laissait voir le bord de la carte sur un écran, cet écran zoome juste assez pour le masquer. Sur un écran large, avec le sol qui défile vers le haut ou vers le bas, cela peut arriver en dessous d'environ 1,8.
+
+## Défilement du sol | Bas, Haut, Gauche ou Droite, Bas par défaut
+Le sens dans lequel le sol traverse l'écran.
+- Bas: vol vers l'est, le nord à gauche.
+- Haut: vol vers l'ouest, le nord à gauche.
+- Gauche: vol vers l'est, sur une carte orientée nord en haut.
+- Droite: vol vers l'ouest, sur une carte orientée nord en haut.
+La carte est tournée, jamais inversée en miroir : c'est toujours une vraie vue de dessus.
+Elle s'étend de 70 degrés nord à 70 degrés sud et, comme toute carte plane d'un globe, elle s'étire d'est en ouest vers ces bords ; en mode Bas ou Haut, cela se voit sur les côtés gauche et droit d'un écran large.
+
+## Luminosité | 20 % à 300 %, 100 % par défaut
+L'intensité des traits : les courbes de niveau, la teinte uniforme là où elles se resserrent, et la grille. Ce réglage ne modifie ni les photographies, ni le léger éclaircissement des reliefs élevés, ni le fond sombre.
+
+## Mélange photo | Contours à Photo, Contours par défaut
+Utilisé uniquement quand le Fondu programmé est désactivé : il fixe la vue affichée en permanence.
+- Contours: la carte des courbes de niveau seule.
+- 1 % à 50 % les deux: la photographie apparaît progressivement sous les courbes, jusqu'à ce que les deux soient à pleine intensité à 50 %.
+- 51 % à 99 % les deux: les courbes s'estompent au-dessus de la photographie.
+- Photo: la photographie seule.
+La grille reste visible quel que soit le réglage.
+
+## Fondu programmé | activé ou désactivé, activé par défaut
+- Activé: la vue change d'elle-même, en boucle. Elle garde les courbes de niveau, passe en fondu à la photographie, garde la photographie, puis revient en fondu. Tous les écrans passent en fondu au même moment, et le Mélange photo n'est pas utilisé.
+- Désactivé: la vue reste celle choisie par le Mélange photo.
+
+## Pause du fondu | 2 à 120 secondes, 40 par défaut
+Avec le Fondu programmé activé : la durée pendant laquelle chaque vue reste affichée avant le fondu suivant.
+
+## Durée du fondu | 1 à 40 secondes, 10 par défaut
+Avec le Fondu programmé activé : la durée de chaque fondu.
+Un cycle complet, des courbes à la photographie et retour, dure deux fois la pause plus deux fois le fondu : 100 secondes avec les valeurs par défaut.
+
+## Survols de l'atterrisseur | activé ou désactivé, activé par défaut
+De temps à autre, un atterrisseur lunaire passe sous vous : il traverse l'écran à contre-sens du sol. Il change avec la vue : rendu complet quand les photographies s'affichent, dessin façon plan quand les courbes de niveau s'affichent, avec un fondu entre les deux en même temps que la carte. Au-dessus des photographies, il pivote, s'incline et se décale un peu différemment à chaque fois, ses propulseurs d'attitude tirant par brèves impulsions pour lancer et arrêter chaque manœuvre. À chaque survol, il passe aussi sur une orbite plus basse comme un vrai engin spatial : il pivote moteur principal en avant et l'allume contre son mouvement, vers le haut de l'écran, descend loin vers la surface (jusqu'à un tiers de sa taille), rallume le moteur dans la même position pour se placer sur l'orbite basse, puis se redresse.
+
+## Atterrisseur toutes les | 1 à 20 minutes, 3 par défaut
+La fréquence de passage de l'atterrisseur : le temps entre le début d'un survol et le début du suivant. Chaque survol dure environ 50 secondes ; avec le fondu programmé activé, chacun est calé pour passer pendant que les photographies s'affichent ; le premier arrive donc au bout d'environ 45 secondes.
+
+## Les boutons
+- Par défaut: remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK: enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler: ferme sans enregistrer.
+
+## S'il manque quelque chose
+Les altitudes et les photographies sont deux fichiers de données installés avec l'économiseur d'écran, lola_strip_2240x5760_i16.bin et wac_strip_2240x5760_u8.bin, dans C:\ProgramData\RetroSaver. Si l'un d'eux manque, l'économiseur d'écran fonctionne quand même et l'indique à l'écran :
+- Pas d'altitudes: vous voyez la grille seule.
+- Pas de photographies: vous voyez les courbes de niveau seules.
+
+## Merci à la NASA !
+Chaque altitude et chaque photographie de cet économiseur d'écran a été mesurée depuis l'orbite lunaire par la sonde Lunar Reconnaissance Orbiter de la NASA, qui tourne autour de la Lune depuis 2009, et la NASA offre gratuitement ces données à tous ceux qui les veulent. Un immense merci à la NASA ! Et merci à toutes les personnes qui ont rendu cela possible :
+- La LOLA Science Team: au Goddard Space Flight Center de la NASA, qui a construit l'altimètre laser et cartographié les altitudes.
+- L'équipe LROC: à l'Arizona State University, qui a construit la caméra et assemblé les photographies.
+- Le Planetary Data System de la NASA: qui rend tout cela accessible au monde entier, les altitudes via son Geosciences Node à la Washington University in St. Louis et les photographies via le nœud de données LROC à l'Arizona State University.
+
+## Crédits
+- Altitudes: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), jeu de données maillées LDEM_16. NASA / GSFC / LOLA Science Team.
+- Photographies: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaïque globale de la Wide Angle Camera. NASA / GSFC / Arizona State University.
+- Atterrisseur: modèle de John M. Knight.
+>>>

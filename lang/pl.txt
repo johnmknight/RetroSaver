@@ -1,0 +1,131 @@
+# RetroSaver - Polski (Polish). Translated from en.txt; see that file for the format.
+
+# ---- numbers and units --------------------------------------------------------
+number.decimal = ,
+unit.percent = {n}%
+unit.seconds = {n} s
+unit.minutes = {n} min
+unit.pixels = {n} px
+word.On = Włączone
+word.Off = Wyłączone
+word.Auto = Auto
+word.Forever = Bez końca
+word.Still = Bezruch
+word.None = Brak
+word.Calm = Spokojnie
+word.Mute = Wyciszone
+word.Never = Nigdy
+
+# ---- the settings dialog (every screensaver) ----------------------------------
+dialog.settings_title = {name} – Ustawienia
+dialog.help_title = {name} – Pomoc
+dialog.defaults = Domyślne
+dialog.help = Pomoc
+dialog.ok = OK
+dialog.cancel = Anuluj
+dialog.close = Zamknij
+
+# ---- Lunar Orbit ----------------------------------------------------------------
+LunarOrbit.label.Speed = Prędkość
+LunarOrbit.label.Zoom = Zoom (km na punkt)
+LunarOrbit.label.Direction = Ruch terenu
+LunarOrbit.label.Brightness = Jasność
+LunarOrbit.label.PhotoMix = Udział zdjęć
+LunarOrbit.label.Crossfade = Auto-przenikanie
+LunarOrbit.label.HoldSeconds = Czas widoku
+LunarOrbit.label.FadeSeconds = Czas przenikania
+LunarOrbit.label.Lander = Przeloty lądownika
+LunarOrbit.label.LanderMinutes = Lądownik co
+
+LunarOrbit.zoom = {zoom}x  {km} km
+LunarOrbit.direction.0 = W dół
+LunarOrbit.direction.1 = W górę
+LunarOrbit.direction.2 = W lewo
+LunarOrbit.direction.3 = W prawo
+LunarOrbit.mix.contours = Kontury
+LunarOrbit.mix.photo = Zdjęcie
+LunarOrbit.mix.both = {n}% razem
+
+LunarOrbit.credit = Dane: NASA Lunar Reconnaissance Orbiter. Wysokości: LOLA, NASA / GSFC / LOLA Science Team. Zdjęcia: LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Dziękujemy, NASA!
+
+LunarOrbit.note.no_heights = Brak danych o wysokościach Księżyca – widoczna tylko siatka
+LunarOrbit.note.no_photo = Brak zdjęć Księżyca – widoczne tylko kontury
+LunarOrbit.note.looked_for = Szukano pliku {file}
+LunarOrbit.note.where = obok wygaszacza ekranu i w folderze {folder}
+LunarOrbit.note.not_found = Nie znaleziono pliku {file}
+
+LunarOrbit.help <<<
+# Lunar Orbit: co robi każde ustawienie
+Wygaszacz pokazuje prawdziwą powierzchnię Księżyca, która powoli przesuwa się pod tobą, jakbyś krążył nad nią po orbicie: poziomice wyznaczone z wysokości zmierzonych laserowym wysokościomierzem NASA, na siatce szerokości i długości geograficznej przesuwającej się razem z terenem, a co jakiś czas obraz płynnie przechodzi w zdjęcia NASA tego samego terenu i z powrotem.
+
+## Prędkość | od 10% do 400%, domyślnie 100%
+Jak szybko przesuwa się teren. Przy 100% pokonujesz około 8 km Księżyca na sekundę, a jedno okrążenie całego Księżyca trwa około 23 minut; przy 50% trwa 46, przy 200% około 11.
+Prędkość oznacza pokonany teren, więc przy większym zoomie ta sama prędkość przesuwa obraz po ekranie szybciej, tak jak z niższej orbity.
+
+## Zoom (km na punkt) | od 0,9 do 10, domyślnie 1,9
+Jak blisko jesteś. Wskaźnik podaje zoom oraz to, ile terenu obejmuje jeden punkt ekranu: 1,00 km przy 1,9. (Punkt to 1/96 cala; na monitorze ze skalowaniem 125% to 1,25 piksela.) Więcej znaczy bliżej: więcej szczegółów, a teren szybciej przecina ekran.
+Odstęp poziomic zależy od zoomu:
+- Poniżej 1,3: poziomica co 500 m wysokości.
+- Od 1,3: poziomica co 250 m.
+- Od 3,4: poziomica co 100 m, jak na prawdziwych mapach Księżyca z czasów programu Apollo.
+Co piąta poziomica jest rysowana grubiej.
+Jeśli wybrany zoom pokazałby na którymś monitorze krawędź mapy, ten monitor przybliża obraz dokładnie na tyle, by ją ukryć. Na szerokim ekranie, gdy teren przesuwa się w górę lub w dół, może się to zdarzyć poniżej około 1,8.
+
+## Ruch terenu | W dół, W górę, W lewo lub W prawo, domyślnie W dół
+W którą stronę teren przesuwa się po ekranie.
+- W dół: lot na wschód, północ po lewej.
+- W górę: lot na zachód, północ po lewej.
+- W lewo: lot na wschód, północ u góry mapy.
+- W prawo: lot na zachód, północ u góry mapy.
+Mapa jest obracana, nigdy odbijana, więc zawsze jest to prawdziwy widok z góry.
+Obejmuje obszar od 70 stopni szerokości północnej do 70 stopni południowej i, jak każda płaska mapa kuli, rozciąga się w kierunku wschód–zachód ku tym krawędziom; przy ustawieniu W dół lub W górę widać to po lewej i prawej stronie szerokiego ekranu.
+
+## Jasność | od 20% do 300%, domyślnie 100%
+Jak wyraźne są linie: poziomice, jednolity odcień tam, gdzie się zagęszczają, oraz siatka. Nie zmienia zdjęć, lekkiego rozjaśnienia wyżej położonego terenu ani ciemnego tła.
+
+## Udział zdjęć | od Kontury do Zdjęcie, domyślnie Kontury
+Używany tylko wtedy, gdy Auto-przenikanie jest wyłączone: ustala widok, który pozostaje na ekranie.
+- Kontury: sama mapa poziomic.
+- Od 1% do 50% razem: zdjęcie pojawia się pod poziomicami, aż przy 50% oba są w pełni widoczne.
+- Od 51% do 99% razem: poziomice stopniowo znikają nad zdjęciem.
+- Zdjęcie: samo zdjęcie.
+Siatka pozostaje przy każdym ustawieniu.
+
+## Auto-przenikanie | włączone lub wyłączone, domyślnie włączone
+- Włączone: widok zmienia się sam, w kółko. Najpierw widać kontury, potem obraz przechodzi w zdjęcie, zdjęcie zostaje na chwilę, po czym obraz wraca do konturów. Wszystkie monitory przenikają w tej samej chwili, a Udział zdjęć nie jest używany.
+- Wyłączone: widok pozostaje taki, jak ustawia go Udział zdjęć.
+
+## Czas widoku | od 2 do 120 sekund, domyślnie 40
+Przy włączonym Auto-przenikaniu: jak długo każdy widok pozostaje na ekranie przed kolejnym przenikaniem.
+
+## Czas przenikania | od 1 do 40 sekund, domyślnie 10
+Przy włączonym Auto-przenikaniu: jak długo trwa każde przenikanie.
+Pełny cykl, od konturów do zdjęcia i z powrotem, trwa dwa razy Czas widoku plus dwa razy Czas przenikania: 100 sekund przy ustawieniach domyślnych.
+
+## Przeloty lądownika | włączone lub wyłączone, domyślnie włączone
+Od czasu do czasu pod tobą przelatuje lądownik księżycowy: przecina ekran w kierunku przeciwnym do ruchu terenu. Zmienia się razem z widokiem: w pełni wyrenderowany, gdy widać zdjęcia, jako rysunek techniczny, gdy widać poziomice, z przenikaniem między nimi razem z mapą. Nad zdjęciami obraca się, przechyla i przesuwa za każdym razem trochę inaczej, a jego silniczki orientacji odpalają krótkimi impulsami, by zacząć i zakończyć każdy manewr. Przy każdym przelocie przechodzi też na niższą orbitę jak prawdziwy statek kosmiczny: obraca się silnikiem głównym do przodu i odpala go przeciwnie do ruchu, w górę ekranu, opada daleko ku powierzchni (malejąc nawet do jednej trzeciej rozmiaru), odpala silnik jeszcze raz w tym samym położeniu, by ustabilizować się na niższej orbicie, a potem się prostuje.
+
+## Lądownik co | od 1 do 20 minut, domyślnie 3
+Jak często pojawia się lądownik: czas od początku jednego przelotu do początku następnego. Każdy przelot trwa około 50 sekund; przy włączonym przenikaniu czasowym każdy jest zgrany tak, by przelatywał, gdy widać zdjęcia, więc pierwszy pojawia się po około 45 sekundach.
+
+## Przyciski
+- Domyślne: przywraca wszystkie kontrolki do wartości domyślnych. Nic nie zostanie zapisane, dopóki nie naciśniesz OK.
+- OK: zapisuje ustawienia. Zostaną użyte przy następnym uruchomieniu wygaszacza.
+- Anuluj: zamyka okno bez zapisywania.
+
+## Jeśli czegoś brakuje
+Wysokości i zdjęcia to dwa pliki danych instalowane razem z wygaszaczem, lola_strip_2240x5760_i16.bin i wac_strip_2240x5760_u8.bin, w folderze C:\ProgramData\RetroSaver. Jeśli brakuje jednego z nich, wygaszacz nadal działa i informuje o tym na ekranie:
+- Brak wysokości: widzisz samą siatkę.
+- Brak zdjęć: widzisz same kontury.
+
+## Dziękujemy, NASA!
+Każda wysokość i każde zdjęcie w tym wygaszaczu zostały zmierzone z orbity Księżyca przez sondę Lunar Reconnaissance Orbiter, która krąży wokół Księżyca od 2009 roku, a NASA udostępnia to wszystko za darmo każdemu, kto zechce. Dziękujemy, NASA! I serdeczne podziękowania dla wszystkich, dzięki którym było to możliwe:
+- LOLA Science Team: zespół z Goddard Space Flight Center NASA, który zbudował laserowy wysokościomierz i sporządził mapę wysokości.
+- Zespół LROC: z Arizona State University, który zbudował kamerę i złożył zdjęcia w całość.
+- Planetary Data System NASA: system, który udostępnia to wszystko całemu światu – wysokości przez swój Geosciences Node na Washington University in St. Louis, a zdjęcia przez węzeł danych LROC na Arizona State University.
+
+## Źródła
+- Wysokości: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), siatkowy zbiór danych LDEM_16. NASA / GSFC / LOLA Science Team.
+- Zdjęcia: NASA Lunar Reconnaissance Orbiter Camera (LROC), globalna mozaika Wide Angle Camera. NASA / GSFC / Arizona State University.
+- Lądownik: model autorstwa Johna M. Knighta.
+>>>

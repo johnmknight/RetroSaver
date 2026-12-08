@@ -1,0 +1,161 @@
+# RetroSaver - English. This is the source every translation copies.
+#
+# HOW THE FILES ARE LAID OUT
+#   key = value          one line: the text runs to the end of the line
+#   key <<<              several lines, up to a line that is exactly >>>
+#   ...
+#   >>>
+#   # ...                a comment (outside a <<< block only)
+#
+# TO TRANSLATE: copy this file to lang/<code>.txt and translate every value.
+# Keep every key, keep every {placeholder} exactly as it is (the program
+# fills them in), and keep the help page's markup:
+#   # Title                    the page's title
+#   ## Setting | detail        a heading. The part before " | " must be the
+#                              setting's name exactly as translated in its
+#                              label below; the part after is its range and
+#                              default, with the same numbers in the same
+#                              order
+#   - Term: text               a bullet; the part before ": " is shown bold
+# File names, folder paths and the names NASA, LRO, LOLA, LROC, GSFC stay as
+# they are. A missing key falls back to English, so nothing breaks, but a
+# test lists every one.
+
+# ---- numbers and units --------------------------------------------------------
+# The decimal mark in numbers like 1.9.
+number.decimal = .
+unit.percent = {n}%
+unit.seconds = {n} s
+unit.minutes = {n} min
+unit.pixels = {n} px
+word.On = On
+word.Off = Off
+word.Auto = Auto
+word.Forever = Forever
+word.Still = Still
+word.None = None
+word.Calm = Calm
+word.Mute = Mute
+word.Never = Never
+
+# ---- the settings dialog (every screensaver) ----------------------------------
+# {name} is the screensaver's name, e.g. "RetroSaver Lunar Orbit"; it is a
+# product name and stays in English.
+dialog.settings_title = {name} Settings
+dialog.help_title = {name} Help
+dialog.defaults = Defaults
+dialog.help = Help
+dialog.ok = OK
+dialog.cancel = Cancel
+dialog.close = Close
+
+# ---- Lunar Orbit ----------------------------------------------------------------
+# The settings, in the dialog's order.
+LunarOrbit.label.Speed = Speed
+LunarOrbit.label.Zoom = Zoom (km a point)
+LunarOrbit.label.Direction = Ground moves
+LunarOrbit.label.Brightness = Brightness
+LunarOrbit.label.PhotoMix = Photo mix
+LunarOrbit.label.Crossfade = Timed crossfade
+LunarOrbit.label.HoldSeconds = Crossfade hold
+LunarOrbit.label.FadeSeconds = Crossfade fade
+LunarOrbit.label.Lander = Lander flyovers
+LunarOrbit.label.LanderMinutes = Lander every
+
+# The readouts beside the sliders. {zoom} is like 1.9, {km} like 1.00.
+LunarOrbit.zoom = {zoom}x  {km} km
+LunarOrbit.direction.0 = Down
+LunarOrbit.direction.1 = Up
+LunarOrbit.direction.2 = Left
+LunarOrbit.direction.3 = Right
+LunarOrbit.mix.contours = Contours
+LunarOrbit.mix.photo = Photo
+LunarOrbit.mix.both = {n}% both
+
+# On the dialog, above the buttons.
+LunarOrbit.credit = Data: NASA Lunar Reconnaissance Orbiter. Heights: LOLA, NASA / GSFC / LOLA Science Team. Photographs: LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Thank you, NASA!
+
+# On screen, when a data file is missing. {file} is a file name, {folder} a
+# folder path.
+LunarOrbit.note.no_heights = No lunar elevation data - showing the grid only
+LunarOrbit.note.no_photo = No lunar photographs - showing the contours only
+LunarOrbit.note.looked_for = Looked for {file}
+LunarOrbit.note.where = beside the screensaver and in {folder}
+LunarOrbit.note.not_found = {file} not found
+
+# The Help page.
+LunarOrbit.help <<<
+# Lunar Orbit: what each setting does
+The screensaver is the Moon's real surface passing slowly underneath, as if you were in orbit over it: contour lines drawn from NASA laser-altimeter heights, over a latitude/longitude grid that moves with the ground, fading now and then to NASA photographs of the same ground and back.
+
+## Speed | 10% to 400%, default 100%
+How fast the ground passes. At 100% you travel about 8 km of Moon a second, and one lap of the whole Moon takes about 23 minutes; at 50% it takes 46, at 200% about 11.
+Speed is ground covered, so at a higher zoom the same speed moves faster across the screen, as it would from a lower orbit.
+
+## Zoom (km a point) | 0.9 to 10, default 1.9
+How close you are. The readout gives the zoom and how much ground one point of the screen covers: 1.00 km at 1.9. (A point is 1/96 inch; on a monitor at 125% scaling it is 1.25 pixels.) Higher is closer: more detail, and the ground crosses the screen faster.
+The spacing of the contour lines follows the zoom:
+- Below 1.3: a line every 500 m of height.
+- From 1.3: a line every 250 m.
+- From 3.4: a line every 100 m, the spacing of the real Apollo-era lunar maps.
+Every fifth line is drawn heavier.
+If the zoom you choose would show the edge of the map on a monitor, that monitor zooms in just enough to hide it. On a wide screen with the ground moving up or down this can happen below about 1.8.
+
+## Ground moves | Down, Up, Left or Right, default Down
+Which way the ground travels across the screen.
+- Down: flying east, with north on the left.
+- Up: flying west, with north on the left.
+- Left: flying east, on a north-up map.
+- Right: flying west, on a north-up map.
+The map is turned, never mirrored, so it is always a true view from above.
+It covers 70 degrees north to 70 degrees south, and like any flat map of a globe it stretches east-west toward those edges; with Down or Up you can see that at the left and right sides of a wide screen.
+
+## Brightness | 20% to 300%, default 100%
+How strong the lines are: the contours, the even tone where they crowd together, and the grid. It does not change the photographs, the faint lightening of high ground, or the dark background.
+
+## Photo mix | Contours to Photo, default Contours
+Only used when Timed crossfade is off: it sets the view you keep.
+- Contours: the contour map alone.
+- 1% to 50% both: the photograph fades in under the contours, until at 50% both are at full strength.
+- 51% to 99% both: the contours fade away over the photograph.
+- Photo: the photograph alone.
+The grid stays at every setting.
+
+## Timed crossfade | on or off, default on
+- On: the view changes by itself, round and round. It holds the contours, fades to the photograph, holds the photograph, and fades back. Every monitor fades at the same moment, and Photo mix is not used.
+- Off: the view stays where Photo mix puts it.
+
+## Crossfade hold | 2 to 120 seconds, default 40
+With Timed crossfade on: how long each view stays before the next fade.
+
+## Crossfade fade | 1 to 40 seconds, default 10
+With Timed crossfade on: how long each fade takes.
+A full cycle, contours to photograph and back, takes twice the hold plus twice the fade: 100 seconds at the defaults.
+
+## Lander flyovers | on or off, default on
+Now and then a lunar lander flies over, below you, crossing the screen against the way the ground moves. It changes with the view: fully rendered while the photographs show, a blueprint drawing while the contours show, fading between the two with the map. Over the photographs it turns, tilts and drifts a little differently each time, its attitude thrusters firing in short pulses to start and stop each move. On every flyover it also drops to a lower orbit as a real spacecraft does: it turns engine-first and fires its main engine against its motion, up the screen, sinks far toward the surface (shrinking to as little as a third of its size), fires once more, still engine-first, to settle into the lower orbit, then turns upright.
+
+## Lander every | 1 to 20 minutes, default 3
+How often the lander comes: the time from the start of one flyover to the start of the next. Each flyover takes about 50 seconds; with the timed crossfade on, each one is timed to cross while the photographs show, so the first comes about 45 seconds in.
+
+## The buttons
+- Defaults: puts every control back to its default. Nothing is saved until you press OK.
+- OK: saves the settings. They are used the next time the screensaver starts.
+- Cancel: closes without saving.
+
+## If something is missing
+The heights and the photographs are two data files installed with the screensaver, lola_strip_2240x5760_i16.bin and wac_strip_2240x5760_u8.bin, in C:\ProgramData\RetroSaver. If one is missing the screensaver still runs and says so on screen:
+- No heights: you see the grid alone.
+- No photographs: you see the contours alone.
+
+## Thank you, NASA!
+Every height and every photograph in this screensaver was measured from lunar orbit by NASA's Lunar Reconnaissance Orbiter, which has been circling the Moon since 2009, and NASA gives it away free to anyone who wants it. Thank you, NASA! And thank you to the people who made it possible:
+- The LOLA Science Team: at NASA's Goddard Space Flight Center, who built the laser altimeter and mapped the heights.
+- The LROC team: at Arizona State University, who built the camera and assembled the photographs.
+- NASA's Planetary Data System: which keeps it all open to the world, the heights through its Geosciences Node at Washington University in St. Louis and the photographs through the LROC data node at Arizona State University.
+
+## Credits
+- Heights: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), gridded data record LDEM_16. NASA / GSFC / LOLA Science Team.
+- Photographs: NASA Lunar Reconnaissance Orbiter Camera (LROC), Wide Angle Camera global mosaic. NASA / GSFC / Arizona State University.
+- Lander: model by John M. Knight.
+>>>

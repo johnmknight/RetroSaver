@@ -1,0 +1,131 @@
+# RetroSaver - 简体中文 (Simplified Chinese). Translated from en.txt; see that file for the format.
+
+# ---- numbers and units --------------------------------------------------------
+number.decimal = .
+unit.percent = {n}%
+unit.seconds = {n} 秒
+unit.minutes = {n} 分钟
+unit.pixels = {n} 像素
+word.On = 开
+word.Off = 关
+word.Auto = 自动
+word.Forever = 永久
+word.Still = 静止
+word.None = 无
+word.Calm = 平静
+word.Mute = 静音
+word.Never = 从不
+
+# ---- the settings dialog (every screensaver) ----------------------------------
+dialog.settings_title = {name} 设置
+dialog.help_title = {name} 帮助
+dialog.defaults = 默认值
+dialog.help = 帮助
+dialog.ok = 确定
+dialog.cancel = 取消
+dialog.close = 关闭
+
+# ---- Lunar Orbit ----------------------------------------------------------------
+LunarOrbit.label.Speed = 速度
+LunarOrbit.label.Zoom = 缩放（每点公里数）
+LunarOrbit.label.Direction = 地面移动
+LunarOrbit.label.Brightness = 亮度
+LunarOrbit.label.PhotoMix = 照片混合
+LunarOrbit.label.Crossfade = 定时交叉淡化
+LunarOrbit.label.HoldSeconds = 交叉淡化停留
+LunarOrbit.label.FadeSeconds = 交叉淡化时长
+LunarOrbit.label.Lander = 着陆器飞越
+LunarOrbit.label.LanderMinutes = 着陆器间隔
+
+LunarOrbit.zoom = {zoom}倍  {km} km
+LunarOrbit.direction.0 = 向下
+LunarOrbit.direction.1 = 向上
+LunarOrbit.direction.2 = 向左
+LunarOrbit.direction.3 = 向右
+LunarOrbit.mix.contours = 等高线
+LunarOrbit.mix.photo = 照片
+LunarOrbit.mix.both = {n}% 混合
+
+LunarOrbit.credit = 数据：NASA 月球勘测轨道飞行器 (LRO)。高程：LOLA，NASA / GSFC / LOLA Science Team。照片：LROC 广角相机，NASA / GSFC / Arizona State University。感谢 NASA！
+
+LunarOrbit.note.no_heights = 没有月球高程数据 - 仅显示经纬网格
+LunarOrbit.note.no_photo = 没有月球照片 - 仅显示等高线
+LunarOrbit.note.looked_for = 已查找 {file}
+LunarOrbit.note.where = 位于屏幕保护程序旁及 {folder} 中
+LunarOrbit.note.not_found = 未找到 {file}
+
+LunarOrbit.help <<<
+# Lunar Orbit: 各项设置说明
+这款屏幕保护程序展示的是真实的月球表面，它从你下方缓缓经过，仿佛你正在月球轨道上飞行：等高线根据 NASA 激光测高仪测得的高程绘制，叠加在随地面一起移动的经纬网格上，并不时淡入同一片地面的 NASA 照片，然后再淡回。
+
+## 速度 | 10% 至 400%，默认 100%
+地面经过的快慢。在 100% 时，你每秒飞越约 8 公里的月面，绕整个月球一圈约需 23 分钟；50% 时需要 46 分钟，200% 时约 11 分钟。
+速度指的是飞越的地面距离，因此在较高的缩放下，同样的速度在屏幕上移动得更快，就像从更低的轨道上看到的一样。
+
+## 缩放（每点公里数） | 0.9 至 10，默认 1.9
+你离月面有多近。读数显示缩放倍数以及屏幕上一个点所覆盖的地面距离：1.9 时为 1.00 km。（一个点为 1/96 英寸；在 125% 缩放的显示器上相当于 1.25 像素。）数值越大越近：细节更多，地面穿过屏幕也更快。
+等高线的间距随缩放而变化：
+- 低于 1.3: 高程每 500 米一条线。
+- 1.3 起: 每 250 米一条线。
+- 3.4 起: 每 100 米一条线，与阿波罗时代真实月球地图的间距相同。
+每第五条线画得更粗。
+如果你选择的缩放会让某台显示器露出地图边缘，该显示器会自动放大到恰好将其隐藏。在宽屏上且地面上下移动时，缩放低于约 1.8 就可能出现这种情况。
+
+## 地面移动 | 向下、向上、向左或向右，默认 向下
+地面在屏幕上移动的方向。
+- 向下: 向东飞行，北方在左侧。
+- 向上: 向西飞行，北方在左侧。
+- 向左: 向东飞行，地图上北下南。
+- 向右: 向西飞行，地图上北下南。
+地图只会旋转，绝不会镜像，因此始终是真实的俯视视角。
+地图覆盖北纬 70 度至南纬 70 度。与任何将球面展平的地图一样，越靠近这两端，东西方向拉伸得越厉害；选择向下或向上时，可以在宽屏的左右两侧看到这一点。
+
+## 亮度 | 20% 至 300%，默认 100%
+线条的强度：包括等高线、等高线密集处形成的均匀色调，以及经纬网格。它不会改变照片、高地的淡淡提亮或深色背景。
+
+## 照片混合 | 等高线 至 照片，默认 等高线
+仅在关闭定时交叉淡化时使用：它决定你所保持的画面。
+- 等高线: 只显示等高线地图。
+- 1% 至 50% 混合: 照片在等高线下方逐渐显现，到 50% 时两者均为全强度。
+- 51% 至 99% 混合: 等高线在照片上方逐渐淡去。
+- 照片: 只显示照片。
+无论哪种设置，经纬网格都会保留。
+
+## 定时交叉淡化 | 开或关，默认 开
+- 开: 画面自动循环切换。先保持等高线，淡入照片，保持照片，再淡回等高线。所有显示器同时淡化，此时不使用照片混合。
+- 关: 画面停留在照片混合所设定的状态。
+
+## 交叉淡化停留 | 2 至 120 秒，默认 40
+开启定时交叉淡化时：每个画面在下一次淡化前停留的时间。
+
+## 交叉淡化时长 | 1 至 40 秒，默认 10
+开启定时交叉淡化时：每次淡化所用的时间。
+一个完整周期（从等高线到照片再回来）所需时间为两倍停留时间加两倍淡化时间：默认设置下为 100 秒。
+
+## 着陆器飞越 | 开或关，默认开
+不时会有一艘月球着陆器从你下方飞过：它逆着地面移动的方向穿过屏幕。它的样子随视图变化：显示照片时是完整渲染的模型，显示等高线时是蓝图式线稿，并随地图一起在两者之间淡入淡出。在照片上方，它每次都会以略有不同的方式转动、倾斜和平移，姿态控制推进器以短促的脉冲点火来开始和停止每个动作。每次飞越时它还会像真正的航天器一样降到更低的轨道：先把主发动机转向前进方向（屏幕上方）逆着运动点火，再向月面大幅下降（看起来最小缩到原来的三分之一），保持同样姿态再次点火进入更低的轨道，然后恢复直立。
+
+## 着陆器间隔 | 1 到 20 分钟，默认 3
+着陆器出现的频率：从一次飞越开始到下一次开始的时间。每次飞越约 50 秒；开启定时交叉淡化时，每次飞越都会安排在显示照片期间穿过屏幕，因此第一次约在 45 秒后出现。
+
+## 按钮
+- 默认值: 将所有控件恢复为默认值。在按下“确定”之前不会保存任何内容。
+- 确定: 保存设置。设置将在屏幕保护程序下次启动时生效。
+- 取消: 关闭而不保存。
+
+## 如果缺少某些内容
+高程和照片是随屏幕保护程序一起安装的两个数据文件 lola_strip_2240x5760_i16.bin 和 wac_strip_2240x5760_u8.bin，位于 C:\ProgramData\RetroSaver。如果缺少其中一个，屏幕保护程序仍会运行，并在屏幕上给出提示：
+- 没有高程数据: 只显示经纬网格。
+- 没有照片: 只显示等高线。
+
+## 谢谢你，NASA！
+这款屏幕保护程序中的每一个高程数据、每一张照片，都来自 NASA 的月球勘测轨道飞行器 (LRO) 在月球轨道上的测量。它自 2009 年起就一直绕月飞行，而 NASA 把这些成果免费分享给每一个想要的人。由衷感谢 NASA！也感谢让这一切成为可能的人们：
+- LOLA 科学团队: 来自 NASA 的 Goddard Space Flight Center（戈达德太空飞行中心），他们制造了激光测高仪并绘制了高程图。
+- LROC 团队: 来自 Arizona State University（亚利桑那州立大学），他们制造了相机并拼接了照片。
+- NASA 行星数据系统: 让这一切向全世界开放，高程数据通过其位于 Washington University in St. Louis（圣路易斯华盛顿大学）的地球科学节点发布，照片则通过 Arizona State University 的 LROC 数据节点发布。
+
+## 致谢
+- 高程: NASA 月球勘测轨道飞行器 (LRO)，月球轨道器激光测高仪 (LOLA)，网格化数据记录 LDEM_16。NASA / GSFC / LOLA Science Team。
+- 照片: NASA 月球勘测轨道飞行器相机 (LROC)，广角相机全球镶嵌图。NASA / GSFC / Arizona State University。
+- 着陆器: 模型由 John M. Knight 制作。
+>>>

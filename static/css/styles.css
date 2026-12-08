@@ -1,0 +1,63 @@
+/*
+  RetroSaver host page.
+
+  The page is nothing but a black, edge-to-edge stage. All of the picture is
+  drawn by the screensaver module onto the canvas.
+*/
+
+:root {
+  --stage-bg: #000;
+  --hint-fg: #6f7a86;
+  --fade-ms: 1500ms; /* keep in sync with FADE_MS in js/main.js */
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--stage-bg);
+  overflow: hidden;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  background: var(--stage-bg);
+
+  /*
+    The screensavers draw at a deliberately LOW resolution (one canvas pixel
+    is several screen pixels) and let the browser scale the canvas up.
+    "pixelated" makes that upscale use hard-edged nearest-neighbour sampling,
+    which is what gives the chunky early-90s look. Without it the browser
+    smooths the image and every window light turns into a blurry blob.
+  */
+  image-rendering: pixelated;
+
+  transition: opacity var(--fade-ms) ease-in-out;
+}
+
+/* The host toggles this class to fade between one scene and the next. */
+#stage.faded { opacity: 0; }
+
+/* A real screensaver has no pointer. The host adds this after a short idle. */
+body.idle { cursor: none; }
+
+#hint {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  font: 12px/1 "Share Tech Mono", "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--hint-fg);
+  pointer-events: none;
+  transition: opacity 600ms;
+}
+
+body.idle #hint { opacity: 0; }
+
+/* Inside the setup page's preview frame there are no keys to hint at. */
+body.preview #hint { display: none; }

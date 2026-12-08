@@ -1,0 +1,131 @@
+# RetroSaver - Italiano (Italian). Translated from en.txt; see that file for the format.
+
+# ---- numbers and units --------------------------------------------------------
+number.decimal = ,
+unit.percent = {n}%
+unit.seconds = {n} s
+unit.minutes = {n} min
+unit.pixels = {n} px
+word.On = Attivo
+word.Off = Disattivo
+word.Auto = Auto
+word.Forever = Sempre
+word.Still = Fermo
+word.None = Nessuno
+word.Calm = Calmo
+word.Mute = Muto
+word.Never = Mai
+
+# ---- the settings dialog (every screensaver) ----------------------------------
+dialog.settings_title = Impostazioni di {name}
+dialog.help_title = Guida di {name}
+dialog.defaults = Predefiniti
+dialog.help = Guida
+dialog.ok = OK
+dialog.cancel = Annulla
+dialog.close = Chiudi
+
+# ---- Lunar Orbit ----------------------------------------------------------------
+LunarOrbit.label.Speed = Velocità
+LunarOrbit.label.Zoom = Zoom (km per punto)
+LunarOrbit.label.Direction = Il suolo scorre
+LunarOrbit.label.Brightness = Luminosità
+LunarOrbit.label.PhotoMix = Mix foto
+LunarOrbit.label.Crossfade = Dissolvenza a tempo
+LunarOrbit.label.HoldSeconds = Pausa dissolvenza
+LunarOrbit.label.FadeSeconds = Durata dissolvenza
+LunarOrbit.label.Lander = Passaggi del lander
+LunarOrbit.label.LanderMinutes = Lander ogni
+
+LunarOrbit.zoom = {zoom}x  {km} km
+LunarOrbit.direction.0 = Giù
+LunarOrbit.direction.1 = Su
+LunarOrbit.direction.2 = Sinistra
+LunarOrbit.direction.3 = Destra
+LunarOrbit.mix.contours = Isoipse
+LunarOrbit.mix.photo = Foto
+LunarOrbit.mix.both = {n}% entrambe
+
+LunarOrbit.credit = Dati: NASA Lunar Reconnaissance Orbiter. Altitudini: LOLA, NASA / GSFC / LOLA Science Team. Fotografie: LROC Wide Angle Camera, NASA / GSFC / Arizona State University. Grazie, NASA!
+
+LunarOrbit.note.no_heights = Nessun dato di altitudine lunare - viene mostrata solo la griglia
+LunarOrbit.note.no_photo = Nessuna fotografia lunare - vengono mostrate solo le isoipse
+LunarOrbit.note.looked_for = Cercato {file}
+LunarOrbit.note.where = accanto al salvaschermo e in {folder}
+LunarOrbit.note.not_found = {file} non trovato
+
+LunarOrbit.help <<<
+# Lunar Orbit: a cosa serve ogni impostazione
+Il salvaschermo mostra la vera superficie della Luna che scorre lentamente sotto di te, come se fossi in orbita sopra di essa: curve di livello tracciate dalle altitudini misurate dall'altimetro laser della NASA, su una griglia di latitudine e longitudine che si muove insieme al suolo, che di tanto in tanto sfumano nelle fotografie NASA dello stesso terreno e poi ritornano.
+
+## Velocità | da 10% a 400%, predefinito 100%
+Quanto velocemente scorre il suolo. Al 100% percorri circa 8 km di Luna al secondo e un giro completo della Luna richiede circa 23 minuti; al 50% ne richiede 46, al 200% circa 11.
+La velocità è il terreno percorso, quindi con uno zoom maggiore la stessa velocità attraversa lo schermo più in fretta, come da un'orbita più bassa.
+
+## Zoom (km per punto) | da 0,9 a 10, predefinito 1,9
+Quanto sei vicino. L'indicatore mostra lo zoom e quanto terreno copre un punto dello schermo: 1,00 km a 1,9. (Un punto è 1/96 di pollice; su un monitor con ridimensionamento al 125% corrisponde a 1,25 pixel.) Un valore più alto significa più vicino: più dettagli, e il suolo attraversa lo schermo più in fretta.
+La spaziatura delle curve di livello segue lo zoom:
+- Sotto 1,3: una curva ogni 500 m di altitudine.
+- Da 1,3: una curva ogni 250 m.
+- Da 3,4: una curva ogni 100 m, la spaziatura delle vere carte lunari dell'epoca Apollo.
+Una curva ogni cinque è tracciata più spessa.
+Se lo zoom scelto mostrerebbe il bordo della mappa su un monitor, quel monitor ingrandisce quanto basta per nasconderlo. Su uno schermo largo, con il suolo che scorre in su o in giù, può succedere sotto circa 1,8.
+
+## Il suolo scorre | Giù, Su, Sinistra o Destra, predefinito Giù
+In quale direzione il suolo attraversa lo schermo.
+- Giù: volo verso est, con il nord a sinistra.
+- Su: volo verso ovest, con il nord a sinistra.
+- Sinistra: volo verso est, su una mappa con il nord in alto.
+- Destra: volo verso ovest, su una mappa con il nord in alto.
+La mappa viene ruotata, mai specchiata, quindi è sempre una vera vista dall'alto.
+Copre da 70 gradi nord a 70 gradi sud e, come ogni mappa piana di un globo, si allunga in senso est-ovest verso quei bordi; con Giù o Su lo si nota ai lati sinistro e destro di uno schermo largo.
+
+## Luminosità | da 20% a 300%, predefinito 100%
+L'intensità delle linee: le curve di livello, il tono uniforme dove si addensano e la griglia. Non modifica le fotografie, il leggero schiarimento dei rilievi né lo sfondo scuro.
+
+## Mix foto | da Isoipse a Foto, predefinito Isoipse
+Usato solo quando la Dissolvenza a tempo è disattivata: stabilisce la vista fissa.
+- Isoipse: solo la mappa delle curve di livello.
+- Da 1% a 50% entrambe: la fotografia compare gradualmente sotto le curve, finché al 50% entrambe sono a piena intensità.
+- Da 51% a 99% entrambe: le curve svaniscono sopra la fotografia.
+- Foto: solo la fotografia.
+La griglia resta visibile con qualsiasi impostazione.
+
+## Dissolvenza a tempo | attiva o disattiva, predefinito attiva
+- Attiva: la vista cambia da sola, a ciclo continuo. Mantiene le curve di livello, sfuma nella fotografia, mantiene la fotografia e poi torna indietro. Tutti i monitor sfumano nello stesso istante e il Mix foto non viene usato.
+- Disattiva: la vista resta quella impostata dal Mix foto.
+
+## Pausa dissolvenza | da 2 a 120 secondi, predefinito 40
+Con la Dissolvenza a tempo attiva: quanto resta ogni vista prima della dissolvenza successiva.
+
+## Durata dissolvenza | da 1 a 40 secondi, predefinito 10
+Con la Dissolvenza a tempo attiva: quanto dura ogni dissolvenza.
+Un ciclo completo, dalle curve alla fotografia e ritorno, dura due volte la pausa più due volte la dissolvenza: 100 secondi con i valori predefiniti.
+
+## Passaggi del lander | attivo o disattivo, predefinito attivo
+Ogni tanto un lander lunare passa sotto di te: attraversa lo schermo in senso contrario al suolo. Cambia con la vista: renderizzato per intero mentre si vedono le fotografie, come disegno tecnico mentre si vedono le isoipse, con una dissolvenza tra i due insieme alla mappa. Sopra le fotografie ruota, si inclina e si sposta in modo un po' diverso ogni volta, con i propulsori di assetto che sparano brevi impulsi per avviare e fermare ogni manovra. A ogni passaggio scende anche su un'orbita più bassa come un vero veicolo spaziale: si gira con il motore principale in avanti e lo accende contro il suo moto, verso l'alto dello schermo, scende molto verso la superficie (fino a un terzo delle sue dimensioni), lo riaccende nella stessa posizione per stabilizzarsi sull'orbita bassa e poi si raddrizza.
+
+## Lander ogni | da 1 a 20 minuti, predefinito 3
+Ogni quanto passa il lander: il tempo tra l'inizio di un passaggio e l'inizio del successivo. Ogni passaggio dura circa 50 secondi; con la dissolvenza a tempo attiva, ognuno è sincronizzato per passare mentre si vedono le fotografie, quindi il primo arriva dopo circa 45 secondi.
+
+## I pulsanti
+- Predefiniti: riporta ogni controllo al valore predefinito. Nulla viene salvato finché non premi OK.
+- OK: salva le impostazioni, che verranno usate al prossimo avvio del salvaschermo.
+- Annulla: chiude senza salvare.
+
+## Se manca qualcosa
+Le altitudini e le fotografie sono due file di dati installati con il salvaschermo, lola_strip_2240x5760_i16.bin e wac_strip_2240x5760_u8.bin, in C:\ProgramData\RetroSaver. Se uno dei due manca, il salvaschermo funziona comunque e lo segnala sullo schermo:
+- Senza altitudini: vedi solo la griglia.
+- Senza fotografie: vedi solo le curve di livello.
+
+## Grazie, NASA!
+Ogni altitudine e ogni fotografia di questo salvaschermo è stata misurata dall'orbita lunare dal Lunar Reconnaissance Orbiter della NASA, che gira intorno alla Luna dal 2009, e la NASA mette tutto a disposizione gratuitamente di chiunque lo desideri. Grazie di cuore, NASA! E grazie a tutte le persone che lo hanno reso possibile:
+- Il LOLA Science Team: al Goddard Space Flight Center della NASA, che ha costruito l'altimetro laser e mappato le altitudini.
+- Il team LROC: all'Arizona State University, che ha costruito la fotocamera e assemblato le fotografie.
+- Il Planetary Data System della NASA: che rende tutto questo accessibile al mondo intero, le altitudini tramite il suo Geosciences Node alla Washington University in St. Louis e le fotografie tramite il nodo dati LROC all'Arizona State University.
+
+## Riconoscimenti
+- Altitudini: NASA Lunar Reconnaissance Orbiter, Lunar Orbiter Laser Altimeter (LOLA), dati in griglia LDEM_16. NASA / GSFC / LOLA Science Team.
+- Fotografie: NASA Lunar Reconnaissance Orbiter Camera (LROC), mosaico globale della Wide Angle Camera. NASA / GSFC / Arizona State University.
+- Lander: modello di John M. Knight.
+>>>
