@@ -7,10 +7,29 @@ written from scratch in Rust. One small, dependency-free file each.
 |---|---|---|
 | **Skyline** | `RetroSaverSkyline.scr` | A black screen slowly becomes a city at night: window lights come on one at a time, stars gather above, a red light blinks on the tallest roof, and now and then a shooting star crosses. |
 | **Flying Orions** | `RetroSaverFlyingOrions.scr` | The flying-objects format with a twist: a flock of Orion spacecraft drifts from the top right to the bottom left, each slowly folding and unfolding its four solar arrays. |
-
 | **Storm** | `RetroSaverStorm.scr` | A modern take on the rain-and-lightning module: rain falling through the dark in depth, gusting wind, lightning that lights the clouds from inside and sometimes forks down the screen, and a storm that builds and eases. |
 | **Gotham Skyline** | `RetroSaverGothamSkyline.scr` | A black art-deco city on a harbour under a red night sky, drawn in 3D in the style of 1990s animated backgrounds painted on black paper. It appears one tower at a time, from the waterfront back to the skyline, under clouds that drift slowly across the sky, while tiny police airships drift over it sweeping searchlights. |
 | **Lunar Orbit** | `RetroSaverLunarOrbit.scr` | The Moon's real relief passing slowly underneath, as if in orbit tracking over it: contour lines of NASA laser-altimeter heights over a moving latitude/longitude grid, in ice blue on near-black, crossfading slowly to NASA photo imagery of the same ground and back. |
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/skyline.png" width="260" alt="Skyline: a pixel-art city at night, its windows lit"><br><b>Skyline</b></td>
+    <td align="center"><img src="docs/images/flying-orions.png" width="260" alt="Flying Orions: spacecraft with solar arrays drifting past the stars"><br><b>Flying Orions</b></td>
+    <td align="center"><img src="docs/images/storm.png" width="260" alt="Storm: rain at night and a fork of lightning"><br><b>Storm</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/gotham-skyline.jpg" width="260" alt="Gotham Skyline: an art-deco city under a red sky, with a full moon, searchlight airships and a harbour"><br><b>Gotham Skyline</b></td>
+    <td align="center"><img src="docs/images/lunar-orbit-lander.jpg" width="260" alt="Lunar Orbit: a lunar lander firing its engines over NASA photographs of the Moon"><br><b>Lunar Orbit</b>, the lander</td>
+    <td align="center"><img src="docs/images/lunar-orbit-contours.jpg" width="260" alt="Lunar Orbit: the Moon as a glowing contour map from NASA heights"><br><b>Lunar Orbit</b>, contours</td>
+  </tr>
+</table>
+
+Lunar Orbit's pictures show NASA data: heights from NASA / GSFC / LOLA
+Science Team, photographs from NASA / GSFC / Arizona State University.
+
+**Download:** the installer for Windows 10 and 11 is on the
+[Releases page](https://github.com/johnmknight/RetroSaver/releases/latest)
+(see [Install](#install)).
 
 
 
@@ -757,6 +776,7 @@ scripts/
   test-lunar.ps1    run Lunar Orbit in every mode, with and without its data
   test-languages.ps1  Lunar Orbit's dialog, Help page and notes in every language
   make-lunar-strip.py  NASA's originals -> the elevation and photo strips
+docs/images/        the pictures the README shows
 docs/screenshots/   output of capture.ps1 and the test scripts (ignored by git)
 installer/          the Windows installer (RetroSaver.iss; built by scripts/make-installer.ps1)
 static/             the earlier browser prototype of the skyline (see below)
