@@ -1131,11 +1131,32 @@ const CRAFT_FROM: f32 = 3.0;
 const CRAFT_CROSSING: f32 = 24.0;
 
 /// THE EASTER EGG (see `egg` in ega.rs for how often). In about three
-/// showings in ten a spacecraft passes over, high up and far off: a small
-/// capsule on a drum of a service module with four solar-panel wings set in
-/// an X, the shape of NASA's Orion. It crosses from left to right in a
-/// shallow arc, and like the shooting star it is drawn only where the sky
-/// is bare, so it goes behind the trees and the snowman's hat.
+/// showings in ten a spacecraft passes over, high up and far off, the shape
+/// of NASA's Orion. It is drawn after the one in Flying Orions, a little
+/// smaller: seen three-quarters on, the pale capsule nearest with its blunt
+/// nose down and to the left, the service module behind it, and four dark
+/// blue solar-panel wings standing out from that like a windmill's sails.
+/// It crosses from left to right in a shallow arc, and like the shooting
+/// star it is drawn only where the sky is bare, so it goes behind the trees
+/// and the snowman's hat.
+///
+/// One letter a cell: W white, G light grey, C light cyan (the capsule's
+/// shaded side), D dark grey (a window, and the service module's shadow),
+/// B the wings' panels in light blue, T their tips catching the sun.
+const CRAFT: [&str; 11] = [
+    "......T....",
+    "......B....",
+    "T.....B....",
+    ".BB..GBD...",
+    "...WWGGD...",
+    "..WDWWG.B..",
+    "..WWDWB..BT",
+    "..CWWCB....",
+    "...CC.B....",
+    "......T....",
+    "...........",
+];
+
 fn spacecraft(c: &mut Canvas, still: &Canvas, t: f32) {
     // Stepped six times a second, like everything else that moves.
     let along = (tick(t - CRAFT_FROM, 6.0) as f32 / 6.0) / CRAFT_CROSSING;
@@ -1152,28 +1173,22 @@ fn spacecraft(c: &mut Canvas, still: &Canvas, t: f32) {
             c.put(x + dx, y + dy, flat(colour));
         }
     };
-    // The four wings first, so the body is drawn over where they meet:
-    // each a line of six cells, pale against the dark blue of the sky and
-    // catching the sun at its tip.
-    for (sx, sy) in [(-1, -1), (1, -1), (-1, 1), (1, 1)] {
-        for k in 1..=5 {
-            dot(-1 + sx * k, sy * k, if k % 2 == 0 { LCYAN } else { LGRAY });
+    for (row, line) in CRAFT.iter().enumerate() {
+        for (col, cell) in line.bytes().enumerate() {
+            let colour = match cell {
+                b'W' => WHITE,
+                b'G' => LGRAY,
+                b'C' => LCYAN,
+                b'D' => DGRAY,
+                b'B' => LBLUE,
+                b'T' => LCYAN,
+                _ => continue,
+            };
+            dot(col as i32 - 5, row as i32 - 5, colour);
         }
-        dot(-1 + sx * 6, sy * 6, WHITE);
     }
-    // The service module, its engine bell behind, and the capsule in front.
-    for dx in -3..=1 {
-        for dy in -1..=1 {
-            dot(dx, dy, if dx == -1 { DGRAY } else { LGRAY });
-        }
-    }
-    dot(-4, 0, DGRAY);
-    for dy in -1..=1 {
-        dot(2, dy, WHITE);
-    }
-    dot(3, 0, WHITE);
-    // A thruster firing now and then.
+    // A thruster firing now and then, at the back of the service module.
     if hash(tick(t, 3.0), 61) % 5 == 0 {
-        dot(-5, 0, YELLOW);
+        dot(3, -3, YELLOW);
     }
 }

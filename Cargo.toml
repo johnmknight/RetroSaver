@@ -16,7 +16,7 @@
 
 [package]
 name = "retrosaver"
-version = "0.3.1"
+version = "0.3.2"
 edition = "2021"
 description = "Native Windows screensavers in the spirit of the early-90s classics"
 license = "MIT"
