@@ -30,6 +30,10 @@ AppPublisherURL=https://github.com/johnmknight/RetroSaver
 AppSupportURL=https://github.com/johnmknight/RetroSaver/issues
 AppUpdatesURL=https://github.com/johnmknight/RetroSaver/releases
 DefaultDirName={commonpf}\RetroSaver
+; Show the Welcome page. Inno Setup 6 hides it unless told otherwise, and it
+; is the only page that says what is about to be installed (WelcomeLabel2
+; below lists the screensavers).
+DisableWelcomePage=no
 DisableDirPage=yes
 DisableProgramGroupPage=yes
 LicenseFile={#Root}\LICENSE
