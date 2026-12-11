@@ -388,3 +388,84 @@ GothamSkyline.help <<<
 ## このスクリーン セーバーについて
 Gotham Skyline は、1990 年代のアニメーション映画に描かれた街の背景のスタイルへのオマージュです。建物、橋、雲はすべてスクリーン セーバー自身が生成しています。DC Comics および Warner Bros. とは関係がなく、両社の承認を受けたものでもありません。
 >>>
+
+# ---- Retro PC Christmas -------------------------------------------------------------
+# The settings, in the dialog's order.
+RetroPCChristmas.label.SceneSeconds = シーンの長さ
+RetroPCChristmas.label.Snow = 雪
+RetroPCChristmas.label.Shuffle = シーンをシャッフル
+RetroPCChristmas.label.Music = 音楽
+RetroPCChristmas.label.Volume = 音量
+
+# The Help page.
+RetroPCChristmas.help <<<
+# Retro PC Christmas: 各設定の説明
+このスクリーン セーバーは、1980 年代後半のパソコンが描いたような 16 色のクリスマスのシーンを次々に映します。グリーティング カード、夜の通り、ステンドグラスの窓、明かりが点滅するツリー、雪だるま、暖炉、そして締めくくりのカードが順に現れ、また最初に戻ります。
+
+## シーンの長さ | 15 秒～180 秒、既定値 45 秒
+各シーンが次のシーンに切り替わるまで表示される時間です。最初と最後のカードは、その半分より少し長いあいだ表示されます。
+
+## 雪 | なし～300%、既定値 100%
+雪が降るシーンでの雪の量です。「なし」にすると雪は降りません。
+
+## シーンをシャッフル | オンまたはオフ、既定値 オフ
+- オン: スクリーン セーバーが起動するたびに、シーンの順番が変わります。最初のカードは最初のまま、最後のカードは最後のままです。
+- オフ: シーンはいつも同じ順番で現れます。
+
+## 音楽 | オンまたはオフ、既定値 オフ
+キャロルのあるシーンで、そのクリスマス キャロルを演奏します。1980 年代のホーム コンピューターの音である、単純な矩形波 3 声です。音楽をオンにすると、そのシーンは「シーンの長さ」の設定ではなくキャロルの長さだけ続き、ツリーのライトはメロディーの音に合わせて点滅します。キャロルのないシーンは無音です。スクリーン セーバーが突然音を出して驚かせないよう、最初はオフになっています。スクリーン セーバーの設定の小さなプレビューでは鳴りません。モニターが複数ある場合、音楽はメイン モニターの絵に合わせて鳴ります。
+
+## 音量 | ミュート～100%、既定値 40%
+音楽の大きさです。
+
+## ボタン
+- 既定値に戻す: すべての項目を既定値に戻します。OK を押すまでは何も保存されません。
+- OK: 設定を保存します。次にスクリーン セーバーが起動したときから使われます。
+- キャンセル: 保存せずに閉じます。
+
+## オリジナルへの感謝
+このスクリーン セーバーの絵はすべて、それ自身のコードで描かれており、コピーしたものは何もありません。けれども、アイデアは私たちのものではありません。あいさつのカード、いくつものシーン、最後のカード、そしてまた最初から、店のショーウィンドウで流れ続ける。それが 1980 年代と 1990 年代のクリスマス デモと電子クリスマス カードです。このスクリーン セーバーは、それらを作った人たちへのお礼です。
+
+とりわけ 2 つの作品に感謝します。ショーの構成は、1982 年のクリスマスに販売店へ送られた Commodore 64 用デモ Seasons Greetings from Commodore にならっています。音楽は Wayne Eastwood、画面とスプライトは H. Rex Boucher、設計とプログラムは Stephen Murri です。見た目は、Sierra On-Line が PC 用に作ったクリスマス カード、特に 1988 年のものにならっています。320 x 200、16 色、ディザリングによる陰影です。
+
+## クリスマス デモとカード、1979 年から 1995 年
+私たちが知っているものを古い順に挙げます。作者、年、対応コンピューターの順です。年がはっきりしないものもあります。
+- Musical Christmas Tree: CURSOR, 1979, Commodore PET
+- Merry Christmas Demo: 1981, Atari 8-bit
+- Seasons Greetings from Commodore: Commodore, 1982, Commodore 64
+- XMASCARD: Greetingware, 1984-1986, DOS
+- IBM Chaplin Christmas Card: IBM, 1985, DOS
+- Jingle Disk: Thoughtware, 1985-1986, Commodore 64, Apple II, DOS
+- Deluxe Paint: Electronic Arts, 1985, Amiga
+- Audio Light Christmas Demo: 1985, Atari ST
+- Computer Christmas Card: Virgin Games, 1985, ZX Spectrum
+- A Computer Christmas: Sierra On-Line, 1986, DOS, Tandy, PCjr
+- A Christmas Album: Underground SID Network (Kermit Woodall), 1986, Commodore 64
+- Gallery of Christmas Images and Sounds: Ken Costello, 1986, Amiga
+- Cheer!: Prentice Associates, 1986-1987, Apple II
+- Ziggy Christmas Card: American Greetings, 1986, Apple II
+- 'Twas the Night Before Christmas: Simon and Schuster, 1987, DOS
+- Radio Shack Christmas Card: Radio Shack, 1987, DOS
+- Santa Claus no Takarabako: 1987, Famicom Disk System
+- A Twisted Christmas: Underground SID Network, 1987-1989, Commodore 64
+- Sierra Christmas Card: Sierra On-Line, 1988, 1992, DOS
+- The Ghost of X-mas: Triangle (Jesper Juul), 1989, Commodore 64
+- Comfort and Joy: Amiga Computing, 1989, Amiga
+- Electronic Christmas Card: John Allen Jr., Big Blue Disk 29, 1989-1990, DOS
+- The Seasoned Professional: Sierra On-Line, 1990, DOS
+- Xmas Demo: Cascada, 1990, DOS
+- FTA XMAS Demo: FTA, 1990, Apple IIgs
+- Xmas Lemmings: 1991-1994, DOS
+- X-Mas '92: Cascada, 1992, DOS
+- Xmas '92: Razor 1911, 1992, DOS
+- Christmas for Windows: Sygenex, 1992, Windows 3.1
+- xmas93: Robert Sundling, 1993, DOS
+- Xsnow, WinSnow: Rick Jansen, 1984-1995, X11, Windows
+
+題名が見つからなかったものも 2 種類あります。Atari ST 用の MIDI 音楽付きクリスマス キャロルのスライドショー (1987 年と 1989 年) と、Xmas Display という HyperCard スタックです。
+
+## いまも生き続けています
+- C64ChristmasWeb: TroZ。1982 年の Commodore のデモを Web ブラウザーで動くように作り直したものです。
+- A Comm-Adore Christmas: 昔のスタイルによる 15 シーンの新しいショーで、シーンごとにキャロルが流れます。
+- 8-Bit Boyz: 1982 年の Commodore のデモを Windows のスクリーン セーバーにしたものです。
+>>>

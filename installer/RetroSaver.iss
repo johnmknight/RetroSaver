@@ -46,7 +46,7 @@ UninstallDisplayName=RetroSaver screensavers
 UninstallDisplayIcon={sys}\RetroSaverLunarOrbit.scr
 
 [Messages]
-WelcomeLabel2=This will install five screensavers on your computer:%n%n  Skyline%n  Flying Orions%n  Storm%n  Gotham Skyline%n  Lunar Orbit%n%nAfterwards they are listed in Windows' Screen Saver Settings.
+WelcomeLabel2=This will install six screensavers on your computer:%n%n  Skyline%n  Flying Orions%n  Storm%n  Gotham Skyline%n  Lunar Orbit%n  Retro PC Christmas%n%nAfterwards they are listed in Windows' Screen Saver Settings.
 
 [Tasks]
 Name: "uselunar"; Description: "Use &Lunar Orbit as my screensaver"; Flags: unchecked

@@ -40,6 +40,12 @@ $Savers = [ordered]@{
         Scr    = 'RetroSaverLunarOrbit.scr'
         Extras = @('assets\lunar\lola_strip_2240x5760_i16.bin', 'assets\lunar\wac_strip_2240x5760_u8.bin', 'assets\lunar\lander_frames.bin', 'assets\lunar\lander_mesh.bin')
     }
+    # Drawn entirely by its own code: nothing to ship beside it.
+    xmas    = @{
+        Bin    = 'retrosaver-xmas'
+        Scr    = 'RetroSaverRetroPCChristmas.scr'
+        Extras = @()
+    }
 }
 
 function Get-Saver([string]$name) {

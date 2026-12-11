@@ -161,7 +161,7 @@ mod tests {
     /// Every saver's table, so a bad row in any of them fails here.
     fn all_tables() -> Vec<&'static [Def]> {
         vec![savers::skyline::SPEC.defs, savers::orions::SPEC.defs, savers::storm::SPEC.defs,
-             savers::gotham::SPEC.defs, savers::lunar::SPEC.defs]
+             savers::gotham::SPEC.defs, savers::lunar::SPEC.defs, savers::xmas::SPEC.defs]
     }
 
     #[test]

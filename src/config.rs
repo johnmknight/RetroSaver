@@ -828,12 +828,13 @@ mod tests {
     }
 
     /// Every screensaver.
-    const ALL_SPECS: [&crate::Spec; 5] = [
+    const ALL_SPECS: [&crate::Spec; 6] = [
         &crate::savers::skyline::SPEC,
         &crate::savers::orions::SPEC,
         &crate::savers::storm::SPEC,
         &crate::savers::gotham::SPEC,
         &crate::savers::lunar::SPEC,
+        &crate::savers::xmas::SPEC,
     ];
 
     /// The numbers in a piece of text, whatever its decimal mark.

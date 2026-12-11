@@ -7,3 +7,4 @@ pub mod lunar;
 pub mod orions;
 pub mod skyline;
 pub mod storm;
+pub mod xmas;

@@ -388,3 +388,84 @@ GothamSkyline.help <<<
 ## Об этой заставке
 Gotham Skyline - дань уважения стилю городских фонов в анимационных фильмах 1990-х годов. Каждое здание, мост и облако заставка создаёт сама. Она не связана с DC Comics или Warner Bros. и не одобрена ими.
 >>>
+
+# ---- Retro PC Christmas -------------------------------------------------------------
+# The settings, in the dialog's order.
+RetroPCChristmas.label.SceneSeconds = Длительность сцены
+RetroPCChristmas.label.Snow = Снег
+RetroPCChristmas.label.Shuffle = Случайный порядок сцен
+RetroPCChristmas.label.Music = Музыка
+RetroPCChristmas.label.Volume = Громкость
+
+# The Help page.
+RetroPCChristmas.help <<<
+# Retro PC Christmas: что делает каждый параметр
+Заставка показывает череду рождественских сцен, нарисованных так, как их рисовал ПК конца 1980-х годов, в 16 цветах: поздравительная открытка, ночная улица, витраж, ёлка с мигающими огоньками, снеговик, камин и заключительная открытка, одна за другой и снова по кругу.
+
+## Длительность сцены | от 15 до 180 с, по умолчанию 45 с
+Сколько времени каждая сцена остаётся на экране, прежде чем её сменит следующая. Первая и заключительная открытки остаются на экране чуть больше половины этого времени.
+
+## Снег | от «Нет» до 300 %, по умолчанию 100 %
+Сколько снега идёт в сценах, где он есть. «Нет» отключает снег.
+
+## Случайный порядок сцен | вкл. или выкл., по умолчанию выкл.
+- Вкл.: при каждом запуске заставки сцены идут в новом порядке. Первая открытка всё равно идёт первой, а заключительная завершает показ.
+- Выкл.: сцены всегда идут в одном и том же порядке.
+
+## Музыка | вкл. или выкл., по умолчанию выкл.
+В каждой сцене, у которой есть своя рождественская песня, играет её тремя простыми голосами с прямоугольной волной: так звучал домашний компьютер 1980-х годов. Когда музыка включена, такая сцена длится столько, сколько её песня, а не столько, сколько задано в «Длительность сцены», а огоньки на ёлке мигают на нотах мелодии. Сцена без песни идёт в тишине. Сначала музыка выключена, чтобы заставка никого не застала врасплох шумом. В маленьком окне предпросмотра в параметрах заставки она не играет никогда. Если мониторов несколько, музыка сопровождает картинку на основном.
+
+## Громкость | от «Без звука» до 100 %, по умолчанию 40 %
+Насколько громко играет музыка.
+
+## Кнопки
+- По умолчанию: возвращает всем элементам значения по умолчанию. Ничего не сохраняется, пока вы не нажмёте «ОК».
+- ОК: сохраняет параметры. Они применятся при следующем запуске заставки.
+- Отмена: закрывает окно без сохранения.
+
+## Спасибо оригиналам
+Каждую картинку в этой заставке рисует её собственный код, и ничего в ней не скопировано. Но идея не наша. Поздравительная открытка, череда сцен, заключительная открытка, и снова по кругу, без остановки в витрине магазина: это рождественское демо и электронная рождественская открытка 1980-х и 1990-х годов. Эта заставка благодарит людей, которые их создали.
+
+Прежде всего две работы. Построение показа взято из Seasons Greetings from Commodore, демо для Commodore 64, разосланного продавцам к Рождеству 1982 года: музыка Уэйна Иствуда (Wayne Eastwood), экраны и спрайты Х. Рекса Буше (H. Rex Boucher), замысел и программа Стивена Мурри (Stephen Murri). Внешний вид взят из рождественских открыток, которые Sierra On-Line делала для PC, прежде всего из открытки 1988 года: 320 на 200 точек, 16 цветов, оттенки получены дизерингом.
+
+## Рождественские демо и открытки, 1979-1995
+Те, что нам известны, начиная с самых старых: кто сделал каждую, когда и для какого компьютера. Некоторые даты неточны.
+- Musical Christmas Tree: CURSOR, 1979, Commodore PET
+- Merry Christmas Demo: 1981, Atari 8-bit
+- Seasons Greetings from Commodore: Commodore, 1982, Commodore 64
+- XMASCARD: Greetingware, 1984-1986, DOS
+- IBM Chaplin Christmas Card: IBM, 1985, DOS
+- Jingle Disk: Thoughtware, 1985-1986, Commodore 64, Apple II, DOS
+- Deluxe Paint: Electronic Arts, 1985, Amiga
+- Audio Light Christmas Demo: 1985, Atari ST
+- Computer Christmas Card: Virgin Games, 1985, ZX Spectrum
+- A Computer Christmas: Sierra On-Line, 1986, DOS, Tandy, PCjr
+- A Christmas Album: Underground SID Network (Kermit Woodall), 1986, Commodore 64
+- Gallery of Christmas Images and Sounds: Ken Costello, 1986, Amiga
+- Cheer!: Prentice Associates, 1986-1987, Apple II
+- Ziggy Christmas Card: American Greetings, 1986, Apple II
+- 'Twas the Night Before Christmas: Simon and Schuster, 1987, DOS
+- Radio Shack Christmas Card: Radio Shack, 1987, DOS
+- Santa Claus no Takarabako: 1987, Famicom Disk System
+- A Twisted Christmas: Underground SID Network, 1987-1989, Commodore 64
+- Sierra Christmas Card: Sierra On-Line, 1988, 1992, DOS
+- The Ghost of X-mas: Triangle (Jesper Juul), 1989, Commodore 64
+- Comfort and Joy: Amiga Computing, 1989, Amiga
+- Electronic Christmas Card: John Allen Jr., Big Blue Disk 29, 1989-1990, DOS
+- The Seasoned Professional: Sierra On-Line, 1990, DOS
+- Xmas Demo: Cascada, 1990, DOS
+- FTA XMAS Demo: FTA, 1990, Apple IIgs
+- Xmas Lemmings: 1991-1994, DOS
+- X-Mas '92: Cascada, 1992, DOS
+- Xmas '92: Razor 1911, 1992, DOS
+- Christmas for Windows: Sygenex, 1992, Windows 3.1
+- xmas93: Robert Sundling, 1993, DOS
+- Xsnow, WinSnow: Rick Jansen, 1984-1995, X11, Windows
+
+И ещё два вида, названий которых мы не нашли: слайд-шоу с рождественскими песнями и музыкой MIDI для Atari ST (1987 и 1989) и стек HyperCard под названием Xmas Display.
+
+## Живы и сегодня
+- C64ChristmasWeb: TroZ. Демо Commodore 1982 года, воссозданное для работы в браузере.
+- A Comm-Adore Christmas: новый показ из 15 сцен в старом стиле, у каждой своя рождественская песня.
+- 8-Bit Boyz: демо Commodore 1982 года в виде заставки для Windows.
+>>>

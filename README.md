@@ -10,6 +10,7 @@ written from scratch in Rust. One small, dependency-free file each.
 | **Storm** | `RetroSaverStorm.scr` | A modern take on the rain-and-lightning module: rain falling through the dark in depth, gusting wind, lightning that lights the clouds from inside and sometimes forks down the screen, and a storm that builds and eases. |
 | **Gotham Skyline** | `RetroSaverGothamSkyline.scr` | A black art-deco city on a harbour under a red night sky, drawn in 3D in the style of 1990s animated backgrounds painted on black paper. It appears one tower at a time, from the waterfront back to the skyline, under clouds that drift slowly across the sky, while tiny police airships drift over it sweeping searchlights. |
 | **Lunar Orbit** | `RetroSaverLunarOrbit.scr` | The Moon's real relief passing slowly underneath, as if in orbit tracking over it: contour lines of NASA laser-altimeter heights over a moving latitude/longitude grid, in ice blue on near-black, crossfading slowly to NASA photo imagery of the same ground and back. |
+| **Retro PC Christmas** | `RetroSaverRetroPCChristmas.scr` | A show of Christmas scenes drawn the way a PC of the late 1980s drew them, 320 by 200 in 16 colours with dithered shading: a greeting card, a Victorian street at night, a cathedral's stained-glass window, a tree with blinking lights, a snowman, a fireplace with stockings, and a closing card, one after another like the Christmas demos that ran in shop windows then. |
 
 <table>
   <tr>
@@ -21,6 +22,11 @@ written from scratch in Rust. One small, dependency-free file each.
     <td align="center"><img src="docs/images/gotham-skyline.jpg" width="260" alt="Gotham Skyline: an art-deco city under a red sky, with a full moon, searchlight airships and a harbour"><br><b>Gotham Skyline</b></td>
     <td align="center"><img src="docs/images/lunar-orbit-lander.jpg" width="260" alt="Lunar Orbit: a lunar lander firing its engines over NASA photographs of the Moon"><br><b>Lunar Orbit</b>, the lander</td>
     <td align="center"><img src="docs/images/lunar-orbit-contours.jpg" width="260" alt="Lunar Orbit: the Moon as a glowing contour map from NASA heights"><br><b>Lunar Orbit</b>, contours</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/retro-pc-christmas-street.png" width="260" alt="Retro PC Christmas: a Victorian street at night in 16 colours, with gas lamps and carol singers"><br><b>Retro PC Christmas</b>, the street</td>
+    <td align="center"><img src="docs/images/retro-pc-christmas-tree.png" width="260" alt="Retro PC Christmas: a Christmas tree with coloured lights, presents and a toy train"><br><b>Retro PC Christmas</b>, the tree</td>
+    <td align="center"><img src="docs/images/retro-pc-christmas-window.png" width="260" alt="Retro PC Christmas: a cathedral's stained-glass window over an altar with candles"><br><b>Retro PC Christmas</b>, the window</td>
   </tr>
 </table>
 
@@ -81,13 +87,22 @@ RetroSaver's code is under the [MIT licence](LICENSE), copyright John M.
 Knight. The licence covers the code only. It does not cover NASA's lunar
 heights and photographs (credited above), the Storm recordings (public
 domain, Wikimedia Commons), the Skyline soundtrack's recordings (CC0,
-Freesound), or the libraries listed in
+Freesound), the Retro PC Christmas carols (public-domain tunes, in settings
+their typesetters gave to the public domain or released as CC0), or the
+libraries listed in
 [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md), which keep their own
 terms.
 
 RetroSaver is not affiliated with or endorsed by NASA, DC Comics or Warner
 Bros. Gotham Skyline is a homage to a drawing style; Lunar Orbit uses NASA
 data under NASA's media guidelines, which do not imply endorsement.
+
+Retro PC Christmas is a tribute to the Christmas demos and electronic
+Christmas cards of the 1980s and 1990s, which its Help page lists by name.
+Every picture in it is drawn by its own code and every note is played by its
+own code; nothing from those programs is included. RetroSaver is not
+affiliated with or endorsed by their makers, or by the owners of anything
+else its scenes may call to mind.
 
 ## Build
 
@@ -104,7 +119,7 @@ This produces both `.scr` files in `dist\`.
 
 **With the installer:** run `RetroSaver-Setup-<version>.exe` (from the
 repository's Releases, or built as below). It asks for administrator rights,
-installs all five screensavers so they appear in Screen Saver Settings, puts
+installs all six screensavers so they appear in Screen Saver Settings, puts
 their data and audio in `C:\ProgramData\RetroSaver`, and can set Lunar Orbit
 as your screensaver. Uninstall it from Settings > Apps like any program; that
 removes everything it installed. It is not code-signed, so Windows
@@ -667,8 +682,115 @@ one step in 255). `scripts/test-lunar.ps1` runs the preview, a window, a
 fast crossfade and the settings dialog, with all the data, without the
 photo, and with nothing; add `-FullScreen` for full screen on every monitor.
 
-## How they behave as screensavers
+### Retro PC Christmas
 
+| Setting | Default | Meaning |
+|---|---|---|
+| Scene length | 45 s | How long each scene stays up. The opening and closing cards stay a little over half as long. |
+| Snow | 100% | How much snow falls in the scenes that have it. None stops it. |
+| Shuffle scenes | Off | A different order each time the screensaver starts; the opening card stays first and the closing card last. |
+| Music | Off | Plays a carol with each scene that has one, in three square-wave voices. Such a scene then lasts as long as its carol. |
+| Volume | 40% | How loud the music is. |
+
+Seven scenes: a "Season's Greetings" card printed a letter at a time while
+snow piles up, a Victorian street at night, a cathedral's stained-glass
+window, a Christmas tree with blinking lights, a snowman, a fireplace with
+stockings, and an "and a Happy New Year" card inside a chasing string of
+lights. One gives way to the next by dissolving, growing from the middle, or
+opening like a blind.
+
+The picture is always 200 cells tall, as the originals were, and each cell
+is a whole number of screen pixels (5 at 1080p, 7 at 1440p, 10 at 4K), so
+the dithering stays crisp. On a 4:3 or 16:10 screen that makes it 320 cells
+wide, the size of the originals. A wider screen has room for more columns
+(384 on a 16:9 monitor, about 730 on a 32:9 one), and every scene draws a
+wider picture to fill them, with its subject still in the middle 320. The
+street carries on both ways with more shops and houses; the snowman's field
+gains a frozen pond, more of the fence and a chapel on the hill; the two
+rooms show more wall and furniture (a grandfather clock, a bookcase and an
+armchair by the fire; a rocking horse, a door and a piano by the tree), each
+with a second window; the cathedral's aisle carries on as pairs of small
+windows between pillars; and the two cards run their sky, snow and string of
+lights out to the edges.
+
+A monitor turned on its side gets a picture composed for that shape, filling
+it at the same crisp cell size: 1080 by 1920 pixels is 216 cells across and
+384 down. Each scene keeps its subject as drawn and carries on upwards and
+downwards in place of sideways. The street and the snowman stand under a
+tall night sky, darker towards the top (the snowman's moon rides high in
+it), and the street has the near kerb and a line of iron railings along the
+bottom. The fireplace's wall rises past a painting to a garlanded cornice;
+the tree's room has its paper chains up at the ceiling and the train and the
+blocks set out on the nearer floorboards; the cathedral's wall rises to a
+round window high above the great one, and its tiled floor comes on towards
+us. The two cards put their words in the middle of the tall screen. Things that move are redrawn a few times a second, not smoothly,
+which is how those machines moved them.
+
+With several monitors, each starts the show at a different scene and they
+move on together, so no two show the same picture at once (up to five
+monitors). With Shuffle on they all use the same shuffled order.
+
+**Music.** With Music on, a scene that has a carol plays it and lasts as
+long as the carol does (once through, or as many times as comes nearest the
+Scene length), and can move on the notes of the tune, as the 1982 Commodore
+demo stepped its animations on every note (so far the tree does: its lights
+blink on the notes). With several monitors the music goes with the picture
+on the main one.
+
+| Scene | Carol | Once through |
+|---|---|---|
+| Opening card | We Wish You a Merry Christmas | 36 s |
+| Street | God Rest Ye Merry, Gentlemen | 29 s |
+| Cathedral window | Hark! The Herald Angels Sing | 80 s |
+| Tree | O Christmas Tree | 45 s |
+| Snowman | Jingle Bells | 32 s |
+| Fireplace | Silent Night | 36 s |
+| Closing card | Deck the Halls | 32 s |
+
+Most of the source files run to several verses; one verse (and its refrain)
+is used, and an introduction is left off where there is one. The cuts, and
+which part of each file carries the tune, are listed at the top of
+`scripts/make-xmas-carols.py`.
+
+The sound is made by the program, not played from a recording. The carols
+are public-domain tunes whose MIDI files were fetched by
+`scripts/fetch-xmas-carols.py` into `assets/xmas/carols/source/`
+(`assets/xmas/SOURCES.md` gives each one's source and licence).
+`scripts/make-xmas-carols.py` reduces a carol to three lines, each sounding
+one note at a time (melody, middle, bass), and writes them as a table of
+notes in `src/savers/xmas/carols.rs`, which is compiled in: nothing is
+installed beside the `.scr`. `src/savers/xmas/synth.rs` turns the notes into
+three square waves, the sound of a PCjr or Tandy 1000, and hands the host a
+WAV file in memory to play.
+
+To hear a carol without running the screensaver:
+
+```powershell
+cargo run --example xmas_carol -- tree docs\screenshots\xmas\o-christmas-tree.wav
+```
+
+To look at one scene without running the screensaver:
+
+```powershell
+cargo run --example xmas_scene -- fireplace 12 docs\screenshots\xmas\fireplace.png 3
+```
+
+A seventh argument is the width of the screen in cells, to see a scene as a
+wide monitor shows it. This is scale 2, one frame, seed 1, 732 cells (a
+32:9 screen):
+
+```powershell
+cargo run --example xmas_scene -- street 12 docs\screenshots\xmas\street-wide-732.png 2 1 1 732
+```
+
+An eighth is its height in cells. This is the street as a 1080 by 1920
+monitor on its side shows it:
+
+```powershell
+cargo run --example xmas_scene -- street 12 docs\screenshots\xmas\street-portrait.png 2 1 1 216 384
+```
+
+## How they behave as screensavers
 A `.scr` is an ordinary `.exe` that Windows runs with one of three switches:
 
 | Switch | What it does |
@@ -728,8 +850,18 @@ ships beside the `.scr` like Skyline's audio. It is made from nothing but
 shaped random noise by `scripts/make-thruster-sound.py`, so it is entirely
 this project's own.
 
-## Layout
+**Retro PC Christmas.** Not a recreation of any one program: a new show in
+the manner of the Christmas demos and electronic Christmas cards of the
+1980s. The structure (a greeting card, a run of scenes, a closing card,
+round again, with a different showy change into each scene) is that of
+Commodore's 1982 dealer demo for the Commodore 64 and of the cards PC game
+companies sent to shops a few years later. The look is the PC one of about
+1988: a 320 by 200 picture in the 16 EGA colours, shaded by dithering, under
+a white title bar. Only those ideas were taken. Every picture is drawn for
+this screensaver by its own code (`src/savers/xmas/`), with no picture files
+and nothing copied from those programs.
 
+## Layout
 ```
 src/
   lib.rs            the Saver trait and Spec that join host and savers

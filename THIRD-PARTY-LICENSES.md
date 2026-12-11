@@ -56,5 +56,18 @@ These are not covered by RetroSaver's MIT licence:
   Brooklyn night rooftop by SpliceSound and a distant police siren by
   kyles. See `assets/skyline/SOURCES.md`.
 
+## Music compiled into Retro PC Christmas
+
+Nothing is shipped beside this screensaver. Its seven carols are compiled
+in as tables of notes (`src/savers/xmas/carols.rs`), which
+`scripts/make-xmas-carols.py` reduces from MIDI files kept in
+`assets/xmas/carols/source/`. Every tune is in the public domain. Each
+MIDI file was offered by its source (the Mutopia Project, Wikimedia Commons
+or the Open Hymnal Project) as Public Domain or CC0, as read from the
+source's page when it was fetched. See `assets/xmas/SOURCES.md` for each
+file's source, stated licence and checksum.
+
 RetroSaver is not affiliated with or endorsed by NASA, DC Comics or Warner
-Bros.
+Bros., or by the makers of the Christmas demos and cards that Retro PC
+Christmas pays tribute to, or by the owners of anything else its scenes may
+call to mind.

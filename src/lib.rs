@@ -19,6 +19,7 @@
 //!     savers/storm.rs     rain and lightning timed to a real storm
 //!     savers/gotham.rs    an art-deco city growing under a red sky
 //!     savers/lunar.rs     the Moon's real relief passing under an orbit
+//!     savers/xmas.rs      Christmas scenes in the style of a 1980s PC
 //!
 //! The two halves meet at `Saver` and `Spec` below. Each binary in src/bin/
 //! is three lines: hand one saver's `Spec` to `app::run`.
@@ -66,6 +67,14 @@ pub trait Saver {
     /// for the preview pane, whose picture is a shrunk miniature anyway.
     fn screen_scale(&mut self, _pixels_per_point: f32) {}
 
+    /// Told, right after the saver is made, which monitor it is on: `index`
+    /// counts from 0, of `count` monitors the screensaver is covering. A
+    /// saver that wants each monitor to show something different (another
+    /// scene of a show, say) uses it; the rest ignore it, and each monitor
+    /// then differs only by its random seed. Not called for the preview
+    /// pane or the development window, which are one picture on their own.
+    fn monitor(&mut self, _index: usize, _count: usize) {}
+
     /// Called every frame, before `step`, with how far through the
     /// background track playback is, in seconds - or `None` when no track is
     /// playing. A saver that wants its picture to follow its soundtrack
@@ -79,6 +88,14 @@ pub trait Saver {
         0
     }
 
+    /// Music the saver has made itself and wants played (or stopped) from
+    /// now: asked once a frame, after `step`. Asking takes the request, so
+    /// each is given once. Savers with no music of their own leave this
+    /// alone. Never asked for the preview pane, which is always silent.
+    fn tune(&mut self) -> Option<Tune> {
+        None
+    }
+
     /// Put the current picture straight onto `window` (a window handle),
     /// each cell `pixel` screen pixels across, and say whether that was
     /// done. A saver that draws with the graphics card does it here.
@@ -89,6 +106,15 @@ pub trait Saver {
     fn present(&mut self, _window: isize, _pixel: i32) -> bool {
         false
     }
+}
+
+/// A saver's request about music it makes itself (see `Saver::tune`).
+pub enum Tune {
+    /// Play this from its start, once, in place of whatever tune is
+    /// playing: a complete WAV file, header and all, held in memory.
+    Play(Vec<u8>),
+    /// Stop the tune that is playing.
+    Stop,
 }
 
 /// Everything that differs between one screensaver and the next.

@@ -125,6 +125,7 @@ fn start_sound(spec: &'static Spec) -> String {
 
 /// Stop the track and release the effect. Called when the message loop ends.
 fn stop_sound() {
+    sound::stop_tune();
     EFFECT.with(|slot| *slot.borrow_mut() = None);
     TRACK.with(|slot| *slot.borrow_mut() = None);
     TRACK_TIME.set(None);
@@ -165,6 +166,9 @@ struct Win {
     /// graphics card (see `Saver::present`), so there is nothing in
     /// `frame` for WM_PAINT to draw.
     on_card: bool,
+    /// Which monitor this window covers, and of how many: (0, 1) for the
+    /// preview pane and the development window. See `Saver::monitor`.
+    monitor: (usize, usize),
 }
 
 impl Win {
@@ -197,6 +201,9 @@ impl Win {
             if dpi > 0 {
                 scene.screen_scale(dpi as f32 / 96.0);
             }
+        }
+        if self.kind == Kind::Screensaver {
+            scene.monitor(self.monitor.0, self.monitor.1);
         }
         if matches!(self.kind, Kind::Preview | Kind::Windowed { prefill: true }) {
             scene.prefill(PREFILL_SECONDS);
@@ -298,6 +305,13 @@ unsafe extern "system" fn wndproc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: 
                             effect.play();
                         }
                     });
+                }
+                // And any music the saver makes itself. (Never in the
+                // preview pane, which is always silent.)
+                if win.kind != Kind::Preview {
+                    if let Some(request) = scene.tune() {
+                        sound::tune(request);
+                    }
                 }
                 // First offer the saver the window itself: one that draws
                 // with the graphics card puts its frame straight on it.
@@ -443,6 +457,7 @@ unsafe fn create_window(
     style: u32,
     rect: (i32, i32, i32, i32),
     parent: HWND,
+    monitor: (usize, usize),
 ) -> HWND {
     let win = Box::new(Win {
         spec,
@@ -459,6 +474,7 @@ unsafe fn create_window(
         born: Instant::now(),
         mouse_origin: None,
         on_card: false,
+        monitor,
     });
     let class_name = wide(CLASS_NAME);
     let title = wide(spec.title);
@@ -513,7 +529,12 @@ pub fn run_screensaver(spec: &'static Spec) {
             &mut monitors as *mut Vec<RECT> as LPARAM,
         );
 
-        for m in &monitors {
+        // The primary monitor first (it is the one whose top left corner is
+        // the desktop's 0, 0), the rest as Windows listed them. A saver
+        // that treats monitor 0 specially (playing its music to go with
+        // that monitor's picture, say) then does so on the main screen.
+        monitors.sort_by_key(|m| !(m.left == 0 && m.top == 0));
+        for (index, m) in monitors.iter().enumerate() {
             create_window(
                 spec,
                 Kind::Screensaver,
@@ -521,6 +542,7 @@ pub fn run_screensaver(spec: &'static Spec) {
                 WS_POPUP | WS_VISIBLE,
                 (m.left, m.top, m.right - m.left, m.bottom - m.top),
                 std::ptr::null_mut(),
+                (index, monitors.len()),
             );
         }
         if monitors.is_empty() {
@@ -556,6 +578,7 @@ pub fn run_preview(spec: &'static Spec, parent: isize) {
             WS_CHILD | WS_VISIBLE,
             (0, 0, rect.right, rect.bottom),
             parent,
+            (0, 1),
         );
         if hwnd.is_null() {
             return;
@@ -575,6 +598,7 @@ pub fn run_windowed(spec: &'static Spec, prefill: bool) {
             WS_OVERLAPPEDWINDOW | WS_VISIBLE,
             (CW_USEDEFAULT, CW_USEDEFAULT, 1280, 760),
             std::ptr::null_mut(),
+            (0, 1),
         );
         if hwnd.is_null() {
             return;

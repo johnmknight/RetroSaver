@@ -380,3 +380,82 @@ Os trens da ferrovia elevada e os carros da via expressa elevada. Os viadutos em
 ## Sobre
 Gotham Skyline é uma homenagem ao estilo dos cenários de cidade dos filmes de animação dos anos 1990. Cada prédio, ponte e nuvem é criado pela própria proteção de tela. Ela não tem nenhuma ligação com a DC Comics nem com a Warner Bros., nem é endossada por elas.
 >>>
+
+# ---- Retro PC Christmas -------------------------------------------------------------
+RetroPCChristmas.label.SceneSeconds = Duração da cena
+RetroPCChristmas.label.Snow = Neve
+RetroPCChristmas.label.Shuffle = Embaralhar cenas
+RetroPCChristmas.label.Music = Música
+RetroPCChristmas.label.Volume = Volume
+
+RetroPCChristmas.help <<<
+# Retro PC Christmas: o que cada opção faz
+A proteção de tela é uma sequência de cenas de Natal desenhadas do jeito que um PC do fim dos anos 1980 desenhava, em 16 cores: um cartão de Natal, uma rua à noite, um vitral, uma árvore com luzes piscando, um boneco de neve, uma lareira e um cartão de encerramento, uma depois da outra e de novo desde o começo.
+
+## Duração da cena | 15 s a 180 s, padrão 45 s
+Quanto tempo cada cena fica na tela antes de dar lugar à próxima. Os cartões de abertura e de encerramento ficam pouco mais da metade desse tempo.
+
+## Neve | Nenhum a 300%, padrão 100%
+Quanta neve cai nas cenas que têm neve. Nenhum desliga a neve.
+
+## Embaralhar cenas | ativado ou desativado, padrão desativado
+- Ativado: as cenas aparecem em uma ordem diferente cada vez que a proteção de tela inicia. O cartão de abertura continua sendo o primeiro e o de encerramento, o último.
+- Desativado: as cenas aparecem sempre na mesma ordem.
+
+## Música | ativado ou desativado, padrão desativado
+Toca uma canção de Natal em cada cena que tem uma, em três vozes simples de onda quadrada: o som de um computador doméstico dos anos 1980. Com a música ativada, essa cena dura o tempo da canção, e não o definido em “Duração da cena”, e as luzes da árvore piscam nas notas da melodia. Uma cena sem canção fica em silêncio. Começa desativada, para que uma proteção de tela nunca surpreenda ninguém com barulho. Nunca toca na pequena prévia das configurações de proteção de tela. Com vários monitores, a música acompanha a imagem do principal.
+
+## Volume | Mudo a 100%, padrão 40%
+O volume da música.
+
+## Os botões
+- Padrões: volta todos os controles ao valor padrão. Nada é salvo até você clicar em OK.
+- OK: salva as configurações. Elas valem a partir da próxima vez que a proteção de tela iniciar.
+- Cancelar: fecha sem salvar.
+
+## Obrigado aos originais
+Cada imagem desta proteção de tela é desenhada pelo próprio código, e nada nela é copiado. Mas a ideia não é nossa. Um cartão de boas-festas, uma sequência de cenas, um cartão de encerramento e tudo de novo, rodando sem parar em uma vitrine: isso é a demo de Natal e o cartão de Natal eletrônico dos anos 1980 e 1990. Esta proteção de tela é um agradecimento a quem os criou.
+
+A dois acima de tudo. A estrutura do espetáculo vem de Seasons Greetings from Commodore, a demo para Commodore 64 enviada aos revendedores no Natal de 1982: música de Wayne Eastwood, telas e sprites de H. Rex Boucher, projeto e programação de Stephen Murri. O visual vem dos cartões de Natal que a Sierra On-Line fez para o PC, principalmente o de 1988: 320 por 200 em 16 cores, sombreado com pontilhado.
+
+## As demos e os cartões de Natal, de 1979 a 1995
+Os que conhecemos, do mais antigo ao mais recente: quem fez cada um, quando e para qual computador. Algumas datas são incertas.
+- Musical Christmas Tree: CURSOR, 1979, Commodore PET
+- Merry Christmas Demo: 1981, Atari 8-bit
+- Seasons Greetings from Commodore: Commodore, 1982, Commodore 64
+- XMASCARD: Greetingware, 1984-1986, DOS
+- IBM Chaplin Christmas Card: IBM, 1985, DOS
+- Jingle Disk: Thoughtware, 1985-1986, Commodore 64, Apple II, DOS
+- Deluxe Paint: Electronic Arts, 1985, Amiga
+- Audio Light Christmas Demo: 1985, Atari ST
+- Computer Christmas Card: Virgin Games, 1985, ZX Spectrum
+- A Computer Christmas: Sierra On-Line, 1986, DOS, Tandy, PCjr
+- A Christmas Album: Underground SID Network (Kermit Woodall), 1986, Commodore 64
+- Gallery of Christmas Images and Sounds: Ken Costello, 1986, Amiga
+- Cheer!: Prentice Associates, 1986-1987, Apple II
+- Ziggy Christmas Card: American Greetings, 1986, Apple II
+- 'Twas the Night Before Christmas: Simon and Schuster, 1987, DOS
+- Radio Shack Christmas Card: Radio Shack, 1987, DOS
+- Santa Claus no Takarabako: 1987, Famicom Disk System
+- A Twisted Christmas: Underground SID Network, 1987-1989, Commodore 64
+- Sierra Christmas Card: Sierra On-Line, 1988, 1992, DOS
+- The Ghost of X-mas: Triangle (Jesper Juul), 1989, Commodore 64
+- Comfort and Joy: Amiga Computing, 1989, Amiga
+- Electronic Christmas Card: John Allen Jr., Big Blue Disk 29, 1989-1990, DOS
+- The Seasoned Professional: Sierra On-Line, 1990, DOS
+- Xmas Demo: Cascada, 1990, DOS
+- FTA XMAS Demo: FTA, 1990, Apple IIgs
+- Xmas Lemmings: 1991-1994, DOS
+- X-Mas '92: Cascada, 1992, DOS
+- Xmas '92: Razor 1911, 1992, DOS
+- Christmas for Windows: Sygenex, 1992, Windows 3.1
+- xmas93: Robert Sundling, 1993, DOS
+- Xsnow, WinSnow: Rick Jansen, 1984-1995, X11, Windows
+
+E dois tipos para os quais não encontramos títulos: apresentações de canções de Natal com música MIDI para o Atari ST (1987 e 1989) e uma pilha de HyperCard chamada Xmas Display.
+
+## Mantidos vivos hoje
+- C64ChristmasWeb: TroZ. A demo da Commodore de 1982, refeita para rodar em um navegador web.
+- A Comm-Adore Christmas: um novo espetáculo de 15 cenas no estilo antigo, com uma canção de Natal para cada uma.
+- 8-Bit Boyz: a demo da Commodore de 1982 como proteção de tela para Windows.
+>>>

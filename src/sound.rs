@@ -184,6 +184,52 @@ pub fn start(sound: Option<&Sound>, settings: &Settings) -> Result<Option<Player
 }
 
 // ---------------------------------------------------------------------------
+// Tunes a saver makes itself
+// ---------------------------------------------------------------------------
+
+thread_local! {
+    /// The tune that is playing: a whole WAV file in memory. Windows plays
+    /// it from here and does not take a copy, so it must stay put, and stay
+    /// alive, until the tune is stopped or replaced.
+    static TUNE: std::cell::RefCell<Vec<u8>> = const { std::cell::RefCell::new(Vec::new()) };
+}
+
+/// Do what a saver asked about its own music (see `Saver::tune`).
+///
+/// A tune is played with `PlaySound`, the oldest and plainest way Windows
+/// has of playing a WAV: given the file in memory, it plays it once in the
+/// background and needs no audio library and no thread of ours. It plays one
+/// sound at a time for the whole program, which is exactly what is wanted:
+/// a new tune takes over from the old. (The looping track and the effects
+/// above go through MCI and are not disturbed.)
+pub fn tune(request: crate::Tune) {
+    use windows_sys::Win32::Media::Audio::{PlaySoundW, SND_ASYNC, SND_MEMORY, SND_NODEFAULT};
+    TUNE.with(|slot| {
+        // Stop first, always: Windows must have let go of the old tune
+        // before its memory is given back.
+        // SAFETY: a null sound means "stop whatever is playing".
+        unsafe { PlaySoundW(std::ptr::null(), std::ptr::null_mut(), 0) };
+        let mut held = slot.borrow_mut();
+        *held = match request {
+            crate::Tune::Play(file) => file,
+            crate::Tune::Stop => Vec::new(),
+        };
+        if !held.is_empty() {
+            // SAFETY: with SND_MEMORY the "name" is a pointer to the file's
+            // bytes. They live in `TUNE` until the next call here stops the
+            // sound before replacing them. SND_NODEFAULT: if it cannot be
+            // played, stay silent, do not play the system beep.
+            unsafe { PlaySoundW(held.as_ptr() as *const u16, std::ptr::null_mut(), SND_MEMORY | SND_ASYNC | SND_NODEFAULT) };
+        }
+    });
+}
+
+/// Stop any tune and give its memory back. Called when the program ends.
+pub fn stop_tune() {
+    tune(crate::Tune::Stop);
+}
+
+// ---------------------------------------------------------------------------
 // One-shot effects
 // ---------------------------------------------------------------------------
 

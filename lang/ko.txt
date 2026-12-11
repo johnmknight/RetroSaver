@@ -388,3 +388,84 @@ GothamSkyline.help <<<
 ## 이 화면 보호기에 대하여
 고담 스카이라인은 1990년대 애니메이션 영화 속 도시 배경 스타일에 바치는 오마주입니다. 모든 건물, 다리, 구름은 화면 보호기가 직접 만들어 냅니다. DC Comics 또는 Warner Bros.와 제휴하거나 그 승인을 받은 것이 아닙니다.
 >>>
+
+# ---- Retro PC Christmas -------------------------------------------------------------
+# The settings, in the dialog's order.
+RetroPCChristmas.label.SceneSeconds = 장면 길이
+RetroPCChristmas.label.Snow = 눈
+RetroPCChristmas.label.Shuffle = 장면 순서 섞기
+RetroPCChristmas.label.Music = 음악
+RetroPCChristmas.label.Volume = 음량
+
+# The Help page.
+RetroPCChristmas.help <<<
+# Retro PC Christmas: 각 설정의 기능
+이 화면 보호기는 1980년대 후반의 PC가 그리던 방식 그대로 16색으로 그린 크리스마스 장면을 차례로 보여 줍니다. 크리스마스 카드, 밤거리, 스테인드글라스 창, 불빛이 깜박이는 트리, 눈사람, 벽난로, 그리고 마무리 카드가 하나씩 이어지고, 끝나면 처음부터 다시 시작합니다.
+
+## 장면 길이 | 15초~180초, 기본값 45초
+각 장면이 다음 장면으로 바뀌기 전까지 표시되는 시간입니다. 시작 카드와 마무리 카드는 그 절반보다 조금 더 길게 표시됩니다.
+
+## 눈 | 없음~300%, 기본값 100%
+눈이 내리는 장면에서 눈이 얼마나 내리는지를 정합니다. 없음이면 눈이 내리지 않습니다.
+
+## 장면 순서 섞기 | 켬 또는 끔, 기본값 끔
+- 켬: 화면 보호기가 시작될 때마다 장면이 다른 순서로 나옵니다. 시작 카드는 여전히 맨 처음에, 마무리 카드는 맨 마지막에 나옵니다.
+- 끔: 장면이 항상 같은 순서로 나옵니다.
+
+## 음악 | 켬 또는 끔, 기본값 끔
+캐럴이 있는 장면마다 그 크리스마스 캐럴을 연주합니다. 1980년대 가정용 컴퓨터의 소리인 단순한 사각파 3성부입니다. 음악을 켜면 그런 장면은 “장면 길이” 설정이 아니라 캐럴의 길이만큼 이어지고, 트리의 전구는 멜로디의 음에 맞춰 깜박입니다. 캐럴이 없는 장면은 소리가 나지 않습니다. 화면 보호기가 갑자기 소리를 내어 놀라게 하지 않도록 처음에는 꺼져 있습니다. 화면 보호기 설정의 작은 미리 보기에서는 재생되지 않습니다. 모니터가 여러 대이면 음악은 주 모니터의 그림에 맞춰 나옵니다.
+
+## 음량 | 음소거~100%, 기본값 40%
+음악 소리의 크기입니다.
+
+## 버튼
+- 기본값: 모든 설정을 기본값으로 되돌립니다. 확인을 누르기 전에는 아무것도 저장되지 않습니다.
+- 확인: 설정을 저장합니다. 다음에 화면 보호기가 시작될 때 적용됩니다.
+- 취소: 저장하지 않고 닫습니다.
+
+## 원작에 감사드립니다
+이 화면 보호기의 모든 그림은 자체 코드로 그린 것이며, 복사한 것은 하나도 없습니다. 하지만 아이디어는 우리 것이 아닙니다. 인사 카드, 이어지는 장면들, 마무리 카드, 그리고 다시 처음부터, 가게 진열창에서 계속 돌아가던 것. 그것이 1980년대와 1990년대의 크리스마스 데모와 전자 크리스마스 카드입니다. 이 화면 보호기는 그것을 만든 분들께 드리는 감사 인사입니다.
+
+특히 두 작품에 감사드립니다. 쇼의 구성은 1982년 크리스마스에 판매점으로 보내진 Commodore 64용 데모 Seasons Greetings from Commodore를 따랐습니다. 음악은 Wayne Eastwood, 화면과 스프라이트는 H. Rex Boucher, 설계와 프로그래밍은 Stephen Murri가 맡았습니다. 모습은 Sierra On-Line이 PC용으로 만든 크리스마스 카드, 그중에서도 1988년 카드를 따랐습니다. 320 x 200, 16색, 디더링으로 표현한 음영입니다.
+
+## 크리스마스 데모와 카드, 1979년부터 1995년까지
+우리가 아는 것들을 오래된 순서로 적었습니다. 만든 이, 연도, 컴퓨터 순입니다. 일부 연도는 확실하지 않습니다.
+- Musical Christmas Tree: CURSOR, 1979, Commodore PET
+- Merry Christmas Demo: 1981, Atari 8-bit
+- Seasons Greetings from Commodore: Commodore, 1982, Commodore 64
+- XMASCARD: Greetingware, 1984-1986, DOS
+- IBM Chaplin Christmas Card: IBM, 1985, DOS
+- Jingle Disk: Thoughtware, 1985-1986, Commodore 64, Apple II, DOS
+- Deluxe Paint: Electronic Arts, 1985, Amiga
+- Audio Light Christmas Demo: 1985, Atari ST
+- Computer Christmas Card: Virgin Games, 1985, ZX Spectrum
+- A Computer Christmas: Sierra On-Line, 1986, DOS, Tandy, PCjr
+- A Christmas Album: Underground SID Network (Kermit Woodall), 1986, Commodore 64
+- Gallery of Christmas Images and Sounds: Ken Costello, 1986, Amiga
+- Cheer!: Prentice Associates, 1986-1987, Apple II
+- Ziggy Christmas Card: American Greetings, 1986, Apple II
+- 'Twas the Night Before Christmas: Simon and Schuster, 1987, DOS
+- Radio Shack Christmas Card: Radio Shack, 1987, DOS
+- Santa Claus no Takarabako: 1987, Famicom Disk System
+- A Twisted Christmas: Underground SID Network, 1987-1989, Commodore 64
+- Sierra Christmas Card: Sierra On-Line, 1988, 1992, DOS
+- The Ghost of X-mas: Triangle (Jesper Juul), 1989, Commodore 64
+- Comfort and Joy: Amiga Computing, 1989, Amiga
+- Electronic Christmas Card: John Allen Jr., Big Blue Disk 29, 1989-1990, DOS
+- The Seasoned Professional: Sierra On-Line, 1990, DOS
+- Xmas Demo: Cascada, 1990, DOS
+- FTA XMAS Demo: FTA, 1990, Apple IIgs
+- Xmas Lemmings: 1991-1994, DOS
+- X-Mas '92: Cascada, 1992, DOS
+- Xmas '92: Razor 1911, 1992, DOS
+- Christmas for Windows: Sygenex, 1992, Windows 3.1
+- xmas93: Robert Sundling, 1993, DOS
+- Xsnow, WinSnow: Rick Jansen, 1984-1995, X11, Windows
+
+제목을 찾지 못한 것도 두 종류 있습니다. Atari ST용 MIDI 음악이 있는 캐럴 슬라이드 쇼(1987년과 1989년)와 Xmas Display라는 HyperCard 스택입니다.
+
+## 오늘도 살아 있습니다
+- C64ChristmasWeb: TroZ. 1982년 Commodore 데모를 웹 브라우저에서 돌아가도록 다시 만든 것입니다.
+- A Comm-Adore Christmas: 옛 스타일로 만든 15개 장면의 새로운 쇼로, 장면마다 캐럴이 있습니다.
+- 8-Bit Boyz: 1982년 Commodore 데모를 Windows 화면 보호기로 만든 것입니다.
+>>>

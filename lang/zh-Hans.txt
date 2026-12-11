@@ -388,3 +388,84 @@ GothamSkyline.help <<<
 ## 关于
 Gotham Skyline 是对 20 世纪 90 年代动画电影中城市背景风格的致敬。每一栋建筑、每一座桥和每一朵云都由屏幕保护程序自己生成。本作品与 DC Comics 或 Warner Bros. 没有关联，也未获得其认可。
 >>>
+
+# ---- Retro PC Christmas -------------------------------------------------------------
+# The settings, in the dialog's order.
+RetroPCChristmas.label.SceneSeconds = 场景时长
+RetroPCChristmas.label.Snow = 雪
+RetroPCChristmas.label.Shuffle = 打乱场景顺序
+RetroPCChristmas.label.Music = 音乐
+RetroPCChristmas.label.Volume = 音量
+
+# The Help page.
+RetroPCChristmas.help <<<
+# Retro PC Christmas：各项设置说明
+这款屏幕保护程序依次展示一组圣诞场景，画面仿照 20 世纪 80 年代末个人电脑的 16 色绘图风格：一张贺卡、夜晚的街道、彩色玻璃窗、彩灯闪烁的圣诞树、雪人、壁炉，最后是一张结束卡片，一个接一个，循环播放。
+
+## 场景时长 | 15 秒 至 180 秒，默认 45 秒
+每个场景停留多久后换成下一个。开场卡片和结束卡片的停留时间略多于它的一半。
+
+## 雪 | 无 至 300%，默认 100%
+有雪的场景中下多少雪。选择“无”时不下雪。
+
+## 打乱场景顺序 | 开或关，默认 关
+- 开: 每次屏幕保护程序启动时，场景的顺序都不同。开场卡片仍排在最前，结束卡片仍排在最后。
+- 关: 场景始终按相同的顺序出现。
+
+## 音乐 | 开或关，默认 关
+在有圣诞颂歌的场景里演奏这首颂歌，用三个简单的方波声部，也就是 20 世纪 80 年代家用电脑的声音。打开音乐后，这样的场景会持续到颂歌结束，而不是按“场景时长”的设置，圣诞树上的灯会随着旋律的音符闪烁。没有颂歌的场景保持安静。它一开始是关闭的，这样屏幕保护程序就不会突然发出声音吓到人。在屏幕保护程序设置的小预览里从不播放。有多台显示器时，音乐配合主显示器上的画面。
+
+## 音量 | 静音 至 100%，默认 40%
+音乐的音量。
+
+## 按钮
+- 默认值: 将所有设置恢复为默认值。在按下“确定”之前不会保存任何内容。
+- 确定: 保存设置。设置将在屏幕保护程序下次启动时生效。
+- 取消: 不保存并关闭。
+
+## 感谢原作
+这个屏幕保护程序里的每一幅画都是由它自己的代码画出来的，没有任何复制的内容。但这个创意并不是我们的。一张贺卡、一连串场景、一张结束卡片，然后从头再来，在商店橱窗里不停地播放：这就是 20 世纪 80 年代和 90 年代的圣诞演示程序和电子圣诞贺卡。这个屏幕保护程序是对它们的作者的感谢。
+
+尤其要感谢两部作品。整场演出的结构来自 Seasons Greetings from Commodore，这是 1982 年圣诞节寄给经销商的 Commodore 64 演示程序：音乐 Wayne Eastwood，画面和精灵 H. Rex Boucher，设计和编程 Stephen Murri。画面风格来自 Sierra On-Line 为 PC 制作的圣诞贺卡，尤其是 1988 年的那一张：320 x 200，16 色，用抖动表现明暗。
+
+## 圣诞演示程序和贺卡，1979 年至 1995 年
+下面是我们知道的作品，从最早的开始：作者、年份和计算机。有些年份并不确定。
+- Musical Christmas Tree: CURSOR, 1979, Commodore PET
+- Merry Christmas Demo: 1981, Atari 8-bit
+- Seasons Greetings from Commodore: Commodore, 1982, Commodore 64
+- XMASCARD: Greetingware, 1984-1986, DOS
+- IBM Chaplin Christmas Card: IBM, 1985, DOS
+- Jingle Disk: Thoughtware, 1985-1986, Commodore 64, Apple II, DOS
+- Deluxe Paint: Electronic Arts, 1985, Amiga
+- Audio Light Christmas Demo: 1985, Atari ST
+- Computer Christmas Card: Virgin Games, 1985, ZX Spectrum
+- A Computer Christmas: Sierra On-Line, 1986, DOS, Tandy, PCjr
+- A Christmas Album: Underground SID Network (Kermit Woodall), 1986, Commodore 64
+- Gallery of Christmas Images and Sounds: Ken Costello, 1986, Amiga
+- Cheer!: Prentice Associates, 1986-1987, Apple II
+- Ziggy Christmas Card: American Greetings, 1986, Apple II
+- 'Twas the Night Before Christmas: Simon and Schuster, 1987, DOS
+- Radio Shack Christmas Card: Radio Shack, 1987, DOS
+- Santa Claus no Takarabako: 1987, Famicom Disk System
+- A Twisted Christmas: Underground SID Network, 1987-1989, Commodore 64
+- Sierra Christmas Card: Sierra On-Line, 1988, 1992, DOS
+- The Ghost of X-mas: Triangle (Jesper Juul), 1989, Commodore 64
+- Comfort and Joy: Amiga Computing, 1989, Amiga
+- Electronic Christmas Card: John Allen Jr., Big Blue Disk 29, 1989-1990, DOS
+- The Seasoned Professional: Sierra On-Line, 1990, DOS
+- Xmas Demo: Cascada, 1990, DOS
+- FTA XMAS Demo: FTA, 1990, Apple IIgs
+- Xmas Lemmings: 1991-1994, DOS
+- X-Mas '92: Cascada, 1992, DOS
+- Xmas '92: Razor 1911, 1992, DOS
+- Christmas for Windows: Sygenex, 1992, Windows 3.1
+- xmas93: Robert Sundling, 1993, DOS
+- Xsnow, WinSnow: Rick Jansen, 1984-1995, X11, Windows
+
+还有两类没有找到标题的作品：Atari ST 上带 MIDI 音乐的圣诞颂歌幻灯片（1987 年和 1989 年），以及一个名为 Xmas Display 的 HyperCard 堆栈。
+
+## 今天仍在延续
+- C64ChristmasWeb: TroZ。把 1982 年的 Commodore 演示程序重新做成可以在网页浏览器里运行的版本。
+- A Comm-Adore Christmas: 一场老式风格的新演出，共 15 个场景，每个场景配一首圣诞颂歌。
+- 8-Bit Boyz: 把 1982 年的 Commodore 演示程序做成了 Windows 屏幕保护程序。
+>>>

@@ -9,7 +9,7 @@
 //! Usage:
 //!   cargo run --release --example snapshot -- <saver> <width> <height> <seconds> <out-prefix> [index=value ...]
 //!
-//!   saver        skyline | orions | storm | gotham | lunar
+//!   saver        skyline | orions | storm | gotham | lunar | xmas
 //!   width,height picture size in cells
 //!   seconds      how long to simulate
 //!   out-prefix   writes <prefix>-last.bmp (the final frame),
@@ -24,7 +24,7 @@
 
 use std::io::Write;
 
-use retrosaver::savers::{gotham, lunar, orions, skyline, storm};
+use retrosaver::savers::{gotham, lunar, orions, skyline, storm, xmas};
 use retrosaver::settings::Settings;
 
 /// Write 0x00RRGGBB pixels as a 32-bit BMP.
@@ -64,6 +64,7 @@ fn main() {
         "storm" => &storm::SPEC,
         "gotham" => &gotham::SPEC,
         "lunar" => &lunar::SPEC,
+        "xmas" => &xmas::SPEC,
         other => {
             eprintln!("unknown saver '{other}'");
             std::process::exit(2);

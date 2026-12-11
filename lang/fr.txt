@@ -380,3 +380,82 @@ Les trains sur la voie ferrée aérienne et les voitures sur la voie express sur
 ## À propos
 Gotham Skyline est un hommage au style des décors urbains des films d'animation des années 1990. Chaque immeuble, chaque pont et chaque nuage est créé par l'économiseur d'écran lui-même. Il n'est affilié ni à DC Comics ni à Warner Bros., et n'est pas approuvé par eux.
 >>>
+
+# ---- Retro PC Christmas -------------------------------------------------------------
+RetroPCChristmas.label.SceneSeconds = Durée des scènes
+RetroPCChristmas.label.Snow = Neige
+RetroPCChristmas.label.Shuffle = Scènes en ordre aléatoire
+RetroPCChristmas.label.Music = Musique
+RetroPCChristmas.label.Volume = Volume
+
+RetroPCChristmas.help <<<
+# Retro PC Christmas : le rôle de chaque réglage
+L'économiseur d'écran présente une série de scènes de Noël dessinées comme le faisait un PC de la fin des années 1980, en 16 couleurs : une carte de vœux, une rue la nuit, un vitrail, un sapin aux lumières clignotantes, un bonhomme de neige, une cheminée et une carte de fin, l'une après l'autre, puis de nouveau depuis le début.
+
+## Durée des scènes | 15 s à 180 s, 45 s par défaut
+Le temps pendant lequel chaque scène reste affichée avant de céder la place à la suivante. Les cartes d'ouverture et de fin restent affichées un peu plus de la moitié de ce temps.
+
+## Neige | Aucun à 300 %, 100 % par défaut
+La quantité de neige qui tombe dans les scènes où il neige. Avec « Aucun », il ne neige plus.
+
+## Scènes en ordre aléatoire | activé ou désactivé, désactivé par défaut
+- Activé : les scènes se succèdent dans un ordre différent à chaque démarrage de l'économiseur d'écran. La carte d'ouverture reste la première et la carte de fin la dernière.
+- Désactivé : les scènes se succèdent toujours dans le même ordre.
+
+## Musique | activé ou désactivé, désactivé par défaut
+Joue un chant de Noël avec chaque scène qui en a un, à trois voix simples en onde carrée : le son d'un ordinateur familial des années 1980. Avec la musique, une telle scène dure le temps de son chant et non la durée réglée sous « Durée des scènes », et les lumières du sapin clignotent sur les notes de la mélodie. Une scène sans chant reste silencieuse. Elle est désactivée au départ, pour qu'un économiseur d'écran ne surprenne jamais personne avec du bruit. Elle ne joue jamais dans le petit aperçu des paramètres de l'économiseur d'écran. Avec plusieurs écrans, la musique accompagne l'image de l'écran principal.
+
+## Volume | Muet à 100 %, 40 % par défaut
+Le volume de la musique.
+
+## Les boutons
+- Par défaut : remet chaque réglage à sa valeur par défaut. Rien n'est enregistré tant que vous n'avez pas cliqué sur OK.
+- OK : enregistre les réglages. Ils seront utilisés au prochain démarrage de l'économiseur d'écran.
+- Annuler : ferme sans enregistrer.
+
+## Merci aux originaux
+Chaque image de cet économiseur d'écran est dessinée par son propre code, et rien n'y est copié. Mais l'idée n'est pas de nous. Une carte de vœux, une suite de scènes, une carte de fin, puis on recommence, en boucle dans une vitrine : c'est la démo de Noël et la carte de Noël électronique des années 1980 et 1990. Cet économiseur d'écran est un remerciement à celles et ceux qui les ont créées.
+
+À deux d'entre elles surtout. La structure du spectacle vient de Seasons Greetings from Commodore, la démo pour Commodore 64 envoyée aux revendeurs pour Noël 1982 : musique de Wayne Eastwood, écrans et sprites de H. Rex Boucher, conception et programmation de Stephen Murri. L'aspect vient des cartes de Noël que Sierra On-Line a réalisées pour le PC, celle de 1988 surtout : 320 sur 200 en 16 couleurs, ombrées par tramage.
+
+## Les démos et cartes de Noël, de 1979 à 1995
+Celles que nous connaissons, de la plus ancienne à la plus récente : qui a fait chacune, quand et pour quel ordinateur. Certaines dates sont incertaines.
+- Musical Christmas Tree : CURSOR, 1979, Commodore PET
+- Merry Christmas Demo : 1981, Atari 8-bit
+- Seasons Greetings from Commodore : Commodore, 1982, Commodore 64
+- XMASCARD : Greetingware, 1984-1986, DOS
+- IBM Chaplin Christmas Card : IBM, 1985, DOS
+- Jingle Disk : Thoughtware, 1985-1986, Commodore 64, Apple II, DOS
+- Deluxe Paint : Electronic Arts, 1985, Amiga
+- Audio Light Christmas Demo : 1985, Atari ST
+- Computer Christmas Card : Virgin Games, 1985, ZX Spectrum
+- A Computer Christmas : Sierra On-Line, 1986, DOS, Tandy, PCjr
+- A Christmas Album : Underground SID Network (Kermit Woodall), 1986, Commodore 64
+- Gallery of Christmas Images and Sounds : Ken Costello, 1986, Amiga
+- Cheer! : Prentice Associates, 1986-1987, Apple II
+- Ziggy Christmas Card : American Greetings, 1986, Apple II
+- 'Twas the Night Before Christmas : Simon and Schuster, 1987, DOS
+- Radio Shack Christmas Card : Radio Shack, 1987, DOS
+- Santa Claus no Takarabako : 1987, Famicom Disk System
+- A Twisted Christmas : Underground SID Network, 1987-1989, Commodore 64
+- Sierra Christmas Card : Sierra On-Line, 1988, 1992, DOS
+- The Ghost of X-mas : Triangle (Jesper Juul), 1989, Commodore 64
+- Comfort and Joy : Amiga Computing, 1989, Amiga
+- Electronic Christmas Card : John Allen Jr., Big Blue Disk 29, 1989-1990, DOS
+- The Seasoned Professional : Sierra On-Line, 1990, DOS
+- Xmas Demo : Cascada, 1990, DOS
+- FTA XMAS Demo : FTA, 1990, Apple IIgs
+- Xmas Lemmings : 1991-1994, DOS
+- X-Mas '92 : Cascada, 1992, DOS
+- Xmas '92 : Razor 1911, 1992, DOS
+- Christmas for Windows : Sygenex, 1992, Windows 3.1
+- xmas93 : Robert Sundling, 1993, DOS
+- Xsnow, WinSnow : Rick Jansen, 1984-1995, X11, Windows
+
+Et deux genres dont nous n'avons pas trouvé les titres : des diaporamas de chants de Noël avec musique MIDI pour l'Atari ST (1987 et 1989) et une pile HyperCard appelée Xmas Display.
+
+## Toujours en vie aujourd'hui
+- C64ChristmasWeb : TroZ. La démo Commodore de 1982, reconstruite pour fonctionner dans un navigateur web.
+- A Comm-Adore Christmas : un nouveau spectacle de 15 scènes à l'ancienne, avec un chant de Noël pour chacune.
+- 8-Bit Boyz : la démo Commodore de 1982 en économiseur d'écran pour Windows.
+>>>
